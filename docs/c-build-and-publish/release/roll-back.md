@@ -96,7 +96,7 @@ Choose one:
   4. Preview the page and check it.
   5. Publish it. **Restoring alone doesn't change the live site.**
 
-- **Unpublish the page.** Use this when the page should not be public at all. Visitors will then see "page not found", so consider a redirect.
+- **Unpublish the page.** Use this when the page should not be public at all. Visitors will then see "page not found", so consider a redirect. See [Unpublish or delete a page](../publishing/unpublish-a-page.md).
 
 ## Roll back a shared fragment
 

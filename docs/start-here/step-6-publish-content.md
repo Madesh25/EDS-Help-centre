@@ -28,7 +28,7 @@ Merge the code before you publish content that needs it. Otherwise visitors see 
 1. Use the paper plane button, then **Preview**.
 2. Check the page at `https://main--<repo>--<owner>.aem.page/`.
 3. If it looks right, use the paper plane button again, then **Publish**.
-4. Delete the `notice-test` page. If you published it, unpublish it first.
+4. Remove the `notice-test` page. See [Unpublish or delete a page](../c-build-and-publish/publishing/unpublish-a-page.md).
 
 </TabItem>
 <TabItem value="universal-editor" label="Universal Editor">
