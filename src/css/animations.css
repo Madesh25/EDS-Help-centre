@@ -1,0 +1,138 @@
+/*
+ * All movement on the site lives here, so it can be tuned or removed in one place.
+ * CSS only. Readers who ask their device for reduced motion get none of it.
+ */
+@media screen and (prefers-reduced-motion: no-preference) {
+  @keyframes help-rise {
+    from {
+      opacity: 0;
+      translate: 0 1.25rem;
+    }
+  }
+
+  @keyframes help-bob {
+    50% {
+      translate: 0 0.3rem;
+    }
+  }
+
+  @keyframes help-progress {
+    to {
+      scale: 1 1;
+    }
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Page content rises in when a page opens. */
+  .theme-doc-markdown,
+  .generated-index-page h1,
+  .pagination-nav {
+    animation: help-rise 0.45s ease-out backwards;
+  }
+
+  .pagination-nav {
+    animation-delay: 0.15s;
+  }
+
+  /* Home page outline: panels, then their boxes, appear as they scroll into view. */
+  .help-stage,
+  .help-section {
+    animation: help-rise 0.5s ease-out backwards;
+  }
+
+  @supports (animation-timeline: view()) {
+    .help-stage,
+    .help-section {
+      animation: help-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 70%;
+    }
+
+    .help-section:nth-child(2) {
+      animation-range: entry 10% entry 90%;
+    }
+
+    .help-section:nth-child(3) {
+      animation-range: entry 20% entry 110%;
+    }
+
+    .help-section:nth-child(4) {
+      animation-range: entry 30% entry 130%;
+    }
+
+    /* Reading progress line under the top bar. */
+    .navbar::after {
+      content: '';
+      position: absolute;
+      inset: auto 0 0;
+      height: 3px;
+      background: #8fe0b2;
+      transform-origin: left;
+      /* Stays hidden on pages too short to scroll. */
+      scale: 0 1;
+      animation: help-progress linear both;
+      animation-timeline: scroll(root);
+    }
+  }
+
+  /* Only while pointing at a panel: endless movement would fail WCAG 2.2.2. */
+  .help-stage:hover::before {
+    animation: help-bob 1s ease-in-out infinite;
+  }
+
+  /* Boxes and buttons lift under the pointer. */
+  .help-section > a,
+  .card,
+  .pagination-nav__link,
+  main a[rel='tag'] {
+    transition: translate 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  }
+
+  .help-section > a:is(:hover, :focus-visible),
+  .card:hover,
+  .pagination-nav__link:hover {
+    translate: 0 -4px;
+    box-shadow: 0 8px 18px rgb(20 102 59 / 18%);
+  }
+
+  main a[rel='tag']:hover {
+    translate: 0 -2px;
+  }
+
+  /* Contents tree: links nudge right, and the current page gets a green marker. */
+  .menu__link {
+    transition: padding-left 0.2s ease, background 0.2s ease, color 0.2s ease, box-shadow 0.25s ease;
+  }
+
+  .menu__list-item-collapsible .menu__link:hover,
+  .menu__link:not(.menu__link--active):hover {
+    padding-left: calc(var(--ifm-menu-link-padding-horizontal) + 0.3rem);
+  }
+
+  /* Top bar: underline grows under the pointer. */
+  .navbar__items > .navbar__link {
+    background: linear-gradient(currentcolor, currentcolor) center bottom / 0 2px no-repeat;
+    transition: background-size 0.25s ease, color 0.2s ease;
+  }
+
+  .navbar__items > .navbar__link:not(.navbar__link--active):hover {
+    background-size: calc(100% - 1.5rem) 2px;
+  }
+
+  .navbar__logo {
+    transition: rotate 0.3s ease, scale 0.3s ease;
+  }
+
+  .navbar__brand:hover .navbar__logo {
+    rotate: -8deg;
+    scale: 1.08;
+  }
+}
+
+/* The marker itself is not movement, so everyone sees it. */
+.theme-doc-sidebar-menu .menu__link--active:not(.menu__link--sublist) {
+  box-shadow: inset 3px 0 0 var(--ifm-color-primary);
+}

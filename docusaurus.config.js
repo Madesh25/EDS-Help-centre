@@ -32,7 +32,7 @@ const config = {
           tagsBasePath: 'a-z-index',
         },
         blog: false,
-        theme: {customCss: './src/css/custom.css'},
+        theme: {customCss: ['./src/css/custom.css', './src/css/animations.css']},
       }),
     ],
   ],
