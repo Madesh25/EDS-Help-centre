@@ -1,0 +1,10 @@
+{
+  "theme.tags.tagsPageTitle": {
+    "message": "Index",
+    "description": "The title of the tag list page, used here as the A–Z index"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Index terms:",
+    "description": "The label alongside a tag list"
+  }
+}

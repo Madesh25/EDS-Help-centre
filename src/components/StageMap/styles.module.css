@@ -1,0 +1,66 @@
+.stages,
+.sections {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.stage {
+  position: relative;
+  padding: 1rem;
+  border: 1px solid var(--help-tint-border);
+  border-radius: 10px;
+  background: var(--help-tint);
+}
+
+.stage + .stage {
+  margin-top: 2.25rem;
+}
+
+/* Arrow between stages. */
+.stage + .stage::before {
+  content: '↓';
+  position: absolute;
+  top: -2.1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.25rem;
+  color: var(--ifm-color-primary);
+}
+
+.stageTitle {
+  margin-bottom: 0.75rem;
+  font-size: 1.1rem;
+  color: var(--ifm-color-primary);
+}
+
+.sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr));
+  gap: 0.75rem;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  height: 100%;
+  padding: 0.85rem 0.75rem;
+  border: 1px solid var(--help-tint-border);
+  border-radius: 8px;
+  background: var(--ifm-background-surface-color);
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--ifm-font-color-base);
+}
+
+.section:hover {
+  border-color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+}
+
+/* The theme adds a top margin between list items, which misaligns the grid. */
+.sections > li {
+  margin: 0;
+}
