@@ -1,3 +1,4 @@
+import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import {useDocsSidebar} from '@docusaurus/plugin-content-docs/client';
 import Heading from '@theme/Heading';
@@ -9,13 +10,13 @@ export default function StageMap() {
   return (
     <ol className={styles.stages}>
       {stages.map((stage) => (
-        <li key={stage.label} className={styles.stage}>
+        <li key={stage.label} className={clsx(styles.stage, 'help-stage')}>
           <Heading as="h3" id={stage.href.split('/').pop()} className={styles.stageTitle}>
             {stage.label}
           </Heading>
           <ul className={styles.sections}>
             {stage.items.map((section) => (
-              <li key={section.href}>
+              <li key={section.href} className="help-section">
                 <Link to={section.href} className={styles.section}>
                   <strong>{section.label}</strong>
                   <span>{section.customProps?.summary}</span>
