@@ -44,7 +44,7 @@ By default, anyone who knows a preview or live address can open it. You can requ
 4. Sign in through Sidekick, and check that the page opens.
 
 :::danger[Protecting the live site can take production down]
-Your CDN reads from the live site. If you protect it, your CDN must send a token with every request. Set up the token in the CDN **first**, and test it on a stage domain.
+Your CDN reads from the live site. If you protect it, your CDN must send a token with every request. Set up the token in the CDN **first**, and test it on a stage domain. See [Protect the live site](../../d-govern-and-launch/go-live/cdn/cloudflare-protection-and-caching.md#protect-the-live-site).
 :::
 
 ## Add response headers

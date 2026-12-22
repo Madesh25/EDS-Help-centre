@@ -57,4 +57,4 @@ Write each problem down using the [defect template](../../e-support-and-improve/
 
 ## Next step
 
-[Prepare the CDN](./prepare-the-cdn.md)
+[Set up the CDN](./cdn/index.md)

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>Two ways to use more than one CDN</title>
+<desc>Failover keeps a second CDN ready. Load sharing uses both all the time.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1000" height="300" rx="12" fill="#fff"/>
+<text x="20" y="30" font-size="17" fill="#14663a" text-anchor="start" font-weight="700">Failover (active-passive)</text>
+<rect x="20" y="115" width="120" height="80" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="80.0" y="152.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">DNS</text>
+<text x="80.0" y="172.0" font-size="13.5" fill="#46554c" text-anchor="middle">chooses</text>
+<rect x="195" y="60" width="140" height="80" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="265.0" y="97.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">CDN A</text>
+<text x="265.0" y="117.0" font-size="13.5" fill="#46554c" text-anchor="middle">all visitors</text>
+<rect x="195" y="175" width="140" height="80" rx="9" fill="#fdf2e8" stroke="#c57a2c" stroke-width="1.8"/>
+<text x="265.0" y="212.0" font-size="16" fill="#8f5313" text-anchor="middle" font-weight="700">CDN B</text>
+<text x="265.0" y="232.0" font-size="13.5" fill="#46554c" text-anchor="middle">only if A fails</text>
+<rect x="390" y="115" width="95" height="80" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="437.5" y="152.0" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">EDS</text>
+<text x="437.5" y="172.0" font-size="13.5" fill="#46554c" text-anchor="middle">live site</text>
+<polyline points="140,155 167,155 167,100 191,100" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="335,100 362,100 362,155 386,155" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="140,155 167,155 167,215 191,215" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="335,215 362,215 362,155 386,155" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="520" y="30" font-size="17" fill="#14663a" text-anchor="start" font-weight="700">Load sharing (active-active)</text>
+<rect x="520" y="115" width="120" height="80" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="580.0" y="152.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">DNS</text>
+<text x="580.0" y="172.0" font-size="13.5" fill="#46554c" text-anchor="middle">chooses</text>
+<rect x="695" y="60" width="140" height="80" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="765.0" y="97.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">CDN A</text>
+<text x="765.0" y="117.0" font-size="13.5" fill="#46554c" text-anchor="middle">some visitors</text>
+<rect x="695" y="175" width="140" height="80" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="765.0" y="212.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">CDN B</text>
+<text x="765.0" y="232.0" font-size="13.5" fill="#46554c" text-anchor="middle">the other visitors</text>
+<rect x="890" y="115" width="95" height="80" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="937.5" y="152.0" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">EDS</text>
+<text x="937.5" y="172.0" font-size="13.5" fill="#46554c" text-anchor="middle">live site</text>
+<polyline points="640,155 667,155 667,100 691,100" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="835,100 862,100 862,155 886,155" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="640,155 667,155 667,215 691,215" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="835,215 862,215 862,155 886,155" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+</svg>

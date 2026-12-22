@@ -43,6 +43,11 @@ tags: [Glossary]
 | **Boilerplate** | Adobe's starter repository for a new project. |
 | **Decorate** | To turn the simple HTML that EDS sends into the finished markup. Each block has a `decorate` function. |
 | **CDN** | Content delivery network: servers around the world that keep copies of your pages close to visitors. |
+| **PoP** | Point of presence: one of a CDN's locations. |
+| **TTL** | Time to live: how long a stored copy stays fresh. |
+| **WAF** | Web application firewall: rules that block harmful requests. |
+| **Worker** | A small program that Cloudflare runs for each request. |
+| **Site token** | A secret that lets your CDN read a protected EDS site. |
 | **Origin** | The server a CDN fetches pages from. For EDS, this is the live site. |
 | **Push invalidation** | Clearing your CDN's old copy as soon as a page is published. |
 | **Configuration service** | Where Adobe keeps your site's settings. You change them with the tools at tools.aem.live. |

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="1000" height="330" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>How a CDN answers a visitor</title>
+<desc>The visitor asks for a page, DNS finds the nearest CDN location, and the CDN sends its stored copy or fetches the page from EDS first.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1000" height="330" rx="12" fill="#fff"/>
+<rect x="20" y="60" width="210" height="100" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="125.0" y="98.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">Visitor</text>
+<text x="125.0" y="118.0" font-size="13.5" fill="#fff" text-anchor="middle">asks for</text>
+<text x="125.0" y="136.0" font-size="13.5" fill="#fff" text-anchor="middle">www.example.com</text>
+<rect x="270" y="60" width="210" height="100" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="375.0" y="98.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">DNS</text>
+<text x="375.0" y="118.0" font-size="13.5" fill="#46554c" text-anchor="middle">finds the nearest</text>
+<text x="375.0" y="136.0" font-size="13.5" fill="#46554c" text-anchor="middle">CDN location</text>
+<rect x="520" y="60" width="210" height="100" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="625.0" y="98.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">CDN location</text>
+<text x="625.0" y="118.0" font-size="13.5" fill="#46554c" text-anchor="middle">is there a</text>
+<text x="625.0" y="136.0" font-size="13.5" fill="#46554c" text-anchor="middle">fresh copy?</text>
+<rect x="770" y="60" width="210" height="100" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="875.0" y="107.0" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">EDS live site</text>
+<text x="875.0" y="127.0" font-size="13.5" fill="#46554c" text-anchor="middle">the origin</text>
+<polyline points="230,110 266,110" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="480,110 516,110" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="730,95 766,95" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="770,130 734,130" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="750" y="190" font-size="13.5" fill="#1f5fa8" text-anchor="middle" font-weight="700">No (a miss): fetch the page,</text>
+<text x="750" y="208" font-size="13.5" fill="#1f5fa8" text-anchor="middle" font-weight="700">and keep a copy</text>
+<polyline points="570,160 570,260 125,260 125,164" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="348" y="286" font-size="13.5" fill="#14663a" text-anchor="middle" font-weight="700">Yes (a hit): send the copy straight away</text>
+<circle cx="125" cy="36" r="15" fill="#14663b"/>
+<text x="125" y="41.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<circle cx="375" cy="36" r="15" fill="#14663b"/>
+<text x="375" y="41.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<circle cx="625" cy="36" r="15" fill="#14663b"/>
+<text x="625" y="41.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<circle cx="875" cy="36" r="15" fill="#14663b"/>
+<text x="875" y="41.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+</svg>
