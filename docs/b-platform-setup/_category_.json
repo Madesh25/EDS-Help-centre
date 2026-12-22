@@ -1,0 +1,10 @@
+{
+  "label": "Stage B: Platform setup",
+  "position": 2,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "slug": "/b-platform-setup",
+    "description": "Create the code repository, connect it to Edge Delivery and prepare authoring."
+  }
+}

@@ -1,0 +1,21 @@
+/* Purple follows the SOP outline image. */
+:root {
+  --ifm-color-primary: #4b3fa7;
+  --ifm-color-primary-dark: #443996;
+  --ifm-color-primary-darker: #40368e;
+  --ifm-color-primary-darkest: #352c75;
+  --ifm-color-primary-light: #5346b8;
+  --ifm-color-primary-lighter: #5b4ebd;
+  --ifm-color-primary-lightest: #7469c8;
+  --docusaurus-highlighted-code-line-bg: rgb(0 0 0 / 10%);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #b3abf0;
+  --ifm-color-primary-dark: #9a90ea;
+  --ifm-color-primary-darker: #8e83e7;
+  --ifm-color-primary-darkest: #695bde;
+  --ifm-color-primary-light: #ccc6f6;
+  --ifm-color-primary-lighter: #d8d3f9;
+  --ifm-color-primary-lightest: #fdfdff;
+}

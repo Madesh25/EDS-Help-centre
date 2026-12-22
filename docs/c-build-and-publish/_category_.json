@@ -1,0 +1,10 @@
+{
+  "label": "Stage C: Build and publish",
+  "position": 3,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "slug": "/c-build-and-publish",
+    "description": "Build blocks, release code, write content and publish it."
+  }
+}
