@@ -64,3 +64,9 @@
   background: var(--help-tint);
   color: var(--ifm-color-primary);
 }
+
+/* Topic cards: show the whole title and description instead of cutting them off. */
+.card .text--truncate {
+  overflow: visible;
+  white-space: normal;
+}

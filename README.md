@@ -20,7 +20,7 @@ Set `SITE_URL` and `BASE_URL` when building for a real address.
 One pull request each, in this order. The highest-risk sections come first.
 
 - [x] Site and 20-section outline
-- [ ] 5. Code repository
+- [x] 5. Code repository
 - [ ] 6. Repo link
 - [ ] 10. Release
 - [ ] 12. Publishing
