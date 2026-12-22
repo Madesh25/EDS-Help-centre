@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 270" width="1000" height="270" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>From published pages to listings and search engines</title>
+<desc>Publishing a page adds it to the query index, which feeds listings, site search and the sitemap.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1000" height="270" rx="12" fill="#fff"/>
+<rect x="20" y="86" width="200" height="96" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="120.0" y="122.0" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">Published pages</text>
+<text x="120.0" y="142.0" font-size="13.5" fill="#46554c" text-anchor="middle">title, description,</text>
+<text x="120.0" y="160.0" font-size="13.5" fill="#46554c" text-anchor="middle">image, date</text>
+<rect x="300" y="86" width="220" height="96" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="410.0" y="122.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Query index</text>
+<text x="410.0" y="142.0" font-size="13.5" fill="#46554c" text-anchor="middle">/query-index.json</text>
+<text x="410.0" y="160.0" font-size="13.5" fill="#46554c" text-anchor="middle">updated by EDS</text>
+<polyline points="220,134 296,134" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="620" y="20" width="200" height="90" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="720.0" y="62.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Listings and search</text>
+<text x="720.0" y="82.0" font-size="13.5" fill="#46554c" text-anchor="middle">built by your blocks</text>
+<polyline points="520,134 570,134 570,65 616,65" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="620" y="150" width="200" height="90" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="720.0" y="192.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Sitemap</text>
+<text x="720.0" y="212.0" font-size="13.5" fill="#46554c" text-anchor="middle">/sitemap.xml</text>
+<polyline points="520,134 570,134 570,195 616,195" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="880" y="20" width="100" height="90" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="930.0" y="70.5" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Visitors</text>
+<rect x="880" y="150" width="100" height="90" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="930.0" y="191.5" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Search</text>
+<text x="930.0" y="211.5" font-size="13.5" fill="#fff" text-anchor="middle">engines</text>
+<polyline points="820,65 876,65" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="820,195 876,195" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+</svg>
