@@ -26,7 +26,7 @@ One pull request each, in this order. The highest-risk sections come first.
 - [x] 2. Solution overview
 - [x] 4. Prerequisites
 - [x] 6. Repo link
-- [ ] 10. Release
+- [x] 10. Release
 - [ ] 12. Publishing
 - [ ] 7. EDS configuration
 - [ ] 8. AEM author setup

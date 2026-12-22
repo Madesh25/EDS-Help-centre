@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>Which rollback to use</title>
+<desc>Decide whether the code, one page or a shared fragment is at fault, then undo that part.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1000" height="400" rx="12" fill="#fff"/>
+<rect x="330" y="20" width="340" height="76" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="500.0" y="55.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">What went wrong?</text>
+<text x="500.0" y="75.0" font-size="13.5" fill="#46554c" text-anchor="middle">undo only the part at fault</text>
+<rect x="20" y="140" width="290" height="90" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="165.0" y="173.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Code</text>
+<text x="165.0" y="193.0" font-size="13.5" fill="#46554c" text-anchor="middle">broken on every page</text>
+<text x="165.0" y="211.0" font-size="13.5" fill="#46554c" text-anchor="middle">that uses the block</text>
+<rect x="20" y="280" width="290" height="96" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="165.0" y="316.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">Revert</text>
+<text x="165.0" y="336.0" font-size="13.5" fill="#fff" text-anchor="middle">the pull request,</text>
+<text x="165.0" y="354.0" font-size="13.5" fill="#fff" text-anchor="middle">then merge the revert</text>
+<polyline points="165,230 165,276" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="500,118 165,118 165,136" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="355" y="140" width="290" height="90" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="500.0" y="173.0" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">One page</text>
+<text x="500.0" y="193.0" font-size="13.5" fill="#46554c" text-anchor="middle">wrong or missing</text>
+<text x="500.0" y="211.0" font-size="13.5" fill="#46554c" text-anchor="middle">content</text>
+<rect x="355" y="280" width="290" height="96" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="500.0" y="316.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">Restore</text>
+<text x="500.0" y="336.0" font-size="13.5" fill="#fff" text-anchor="middle">an earlier version,</text>
+<text x="500.0" y="354.0" font-size="13.5" fill="#fff" text-anchor="middle">then publish it</text>
+<polyline points="500,230 500,276" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="500,96 500,136" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="690" y="140" width="290" height="90" rx="9" fill="#fdf2e8" stroke="#c57a2c" stroke-width="1.8"/>
+<text x="835.0" y="173.0" font-size="16" fill="#8f5313" text-anchor="middle" font-weight="700">Shared content</text>
+<text x="835.0" y="193.0" font-size="13.5" fill="#46554c" text-anchor="middle">header, footer or</text>
+<text x="835.0" y="211.0" font-size="13.5" fill="#46554c" text-anchor="middle">another fragment</text>
+<rect x="690" y="280" width="290" height="96" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="835.0" y="316.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">Restore</text>
+<text x="835.0" y="336.0" font-size="13.5" fill="#fff" text-anchor="middle">the fragment,</text>
+<text x="835.0" y="354.0" font-size="13.5" fill="#fff" text-anchor="middle">then publish it</text>
+<polyline points="835,230 835,276" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="500,118 835,118 835,136" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+</svg>
