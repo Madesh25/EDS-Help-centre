@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 190" width="1000" height="190" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>How a change reaches production</title>
+<desc>Ask, agree, build or write, check, approve, release, record.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1000" height="190" rx="12" fill="#fff"/>
+<rect x="20.0" y="56" width="114.9" height="110" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="77.45" y="98.5" font-size="15" fill="#1f5290" text-anchor="middle" font-weight="700">Ask</text>
+<text x="77.45" y="118.5" font-size="13.5" fill="#46554c" text-anchor="middle">one ticket</text>
+<text x="77.45" y="136.5" font-size="13.5" fill="#46554c" text-anchor="middle">per change</text>
+<circle cx="77.4" cy="32" r="15" fill="#14663b"/>
+<text x="77.4" y="37.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<polyline points="134.9,111 156.9,111" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="160.9" y="56" width="114.9" height="110" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="218.35000000000002" y="98.5" font-size="15" fill="#1f5290" text-anchor="middle" font-weight="700">Agree</text>
+<text x="218.35000000000002" y="118.5" font-size="13.5" fill="#46554c" text-anchor="middle">value, size</text>
+<text x="218.35000000000002" y="136.5" font-size="13.5" fill="#46554c" text-anchor="middle">and risk</text>
+<circle cx="218.3" cy="32" r="15" fill="#14663b"/>
+<text x="218.3" y="37.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<polyline points="275.8,111 297.8,111" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="301.7" y="56" width="114.9" height="110" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="359.15" y="98.5" font-size="15" fill="#14663b" text-anchor="middle" font-weight="700">Make</text>
+<text x="359.15" y="118.5" font-size="13.5" fill="#46554c" text-anchor="middle">code or</text>
+<text x="359.15" y="136.5" font-size="13.5" fill="#46554c" text-anchor="middle">content</text>
+<circle cx="359.1" cy="32" r="15" fill="#14663b"/>
+<text x="359.1" y="37.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<polyline points="416.6,111 438.6,111" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="442.6" y="56" width="114.9" height="110" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="500.05" y="98.5" font-size="15" fill="#14663b" text-anchor="middle" font-weight="700">Check</text>
+<text x="500.05" y="118.5" font-size="13.5" fill="#46554c" text-anchor="middle">preview and</text>
+<text x="500.05" y="136.5" font-size="13.5" fill="#46554c" text-anchor="middle">tests</text>
+<circle cx="500.0" cy="32" r="15" fill="#14663b"/>
+<text x="500.0" y="37.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<polyline points="557.5,111 579.5,111" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="583.4" y="56" width="114.9" height="110" rx="9" fill="#fdf2e8" stroke="#c57a2c" stroke-width="1.8"/>
+<text x="640.85" y="98.5" font-size="15" fill="#8f5313" text-anchor="middle" font-weight="700">Approve</text>
+<text x="640.85" y="118.5" font-size="13.5" fill="#46554c" text-anchor="middle">by the</text>
+<text x="640.85" y="136.5" font-size="13.5" fill="#46554c" text-anchor="middle">right person</text>
+<circle cx="640.8" cy="32" r="15" fill="#14663b"/>
+<text x="640.8" y="37.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+<polyline points="698.3,111 720.3,111" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="724.3" y="56" width="114.9" height="110" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="781.75" y="98.5" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Release</text>
+<text x="781.75" y="118.5" font-size="13.5" fill="#fff" text-anchor="middle">merge or</text>
+<text x="781.75" y="136.5" font-size="13.5" fill="#fff" text-anchor="middle">publish</text>
+<circle cx="781.7" cy="32" r="15" fill="#14663b"/>
+<text x="781.7" y="37.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">6</text>
+<polyline points="839.2,111 861.2,111" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="865.1" y="56" width="114.9" height="110" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="922.5500000000001" y="98.5" font-size="15" fill="#14663b" text-anchor="middle" font-weight="700">Record</text>
+<text x="922.5500000000001" y="118.5" font-size="13.5" fill="#46554c" text-anchor="middle">release</text>
+<text x="922.5500000000001" y="136.5" font-size="13.5" fill="#46554c" text-anchor="middle">note</text>
+<circle cx="922.5" cy="32" r="15" fill="#14663b"/>
+<text x="922.5" y="37.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">7</text>
+</svg>
