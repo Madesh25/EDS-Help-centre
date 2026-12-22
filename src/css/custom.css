@@ -1,21 +1,66 @@
-/* Purple follows the SOP outline image. */
+/* Green and white theme. */
 :root {
-  --ifm-color-primary: #4b3fa7;
-  --ifm-color-primary-dark: #443996;
-  --ifm-color-primary-darker: #40368e;
-  --ifm-color-primary-darkest: #352c75;
-  --ifm-color-primary-light: #5346b8;
-  --ifm-color-primary-lighter: #5b4ebd;
-  --ifm-color-primary-lightest: #7469c8;
+  --ifm-color-primary: #1a7a48;
+  --ifm-color-primary-dark: #176e41;
+  --ifm-color-primary-darker: #16683d;
+  --ifm-color-primary-darkest: #125532;
+  --ifm-color-primary-light: #1d864f;
+  --ifm-color-primary-lighter: #1e8c53;
+  --ifm-color-primary-lightest: #229f5e;
   --docusaurus-highlighted-code-line-bg: rgb(0 0 0 / 10%);
+  --help-tint: #f1f9f4;
+  --help-tint-border: #b9dcc8;
+  --help-bar: #14663b;
 }
 
 [data-theme='dark'] {
-  --ifm-color-primary: #b3abf0;
-  --ifm-color-primary-dark: #9a90ea;
-  --ifm-color-primary-darker: #8e83e7;
-  --ifm-color-primary-darkest: #695bde;
-  --ifm-color-primary-light: #ccc6f6;
-  --ifm-color-primary-lighter: #d8d3f9;
-  --ifm-color-primary-lightest: #fdfdff;
+  --ifm-color-primary: #6fd19b;
+  --ifm-color-primary-dark: #55c989;
+  --ifm-color-primary-darker: #48c580;
+  --ifm-color-primary-darkest: #35a668;
+  --ifm-color-primary-light: #89d9ad;
+  --ifm-color-primary-lighter: #96ddb6;
+  --ifm-color-primary-lightest: #bdead1;
+  --help-tint: #18261e;
+  --help-tint-border: #34553f;
+  --help-bar: #0f4a2b;
+}
+
+.navbar--dark {
+  --ifm-navbar-background-color: var(--help-bar);
+  --ifm-navbar-link-color: #e3f3ea;
+  --ifm-navbar-link-hover-color: #fff;
+}
+
+.navbar__link--active {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.4rem;
+}
+
+.menu {
+  --ifm-menu-color-background-active: var(--help-tint);
+  --ifm-menu-color-background-hover: var(--help-tint);
+}
+
+/* Phone menu: green header, then the same plain menu as on desktop. */
+.navbar .navbar-sidebar {
+  background: var(--ifm-background-surface-color);
+}
+
+.navbar-sidebar__brand {
+  background: var(--help-bar);
+}
+
+.navbar-sidebar .menu {
+  --ifm-menu-color: var(--ifm-color-emphasis-700);
+}
+
+[data-theme='light'] .navbar-sidebar .menu {
+  --ifm-menu-link-sublist-icon-filter: none;
+}
+
+.navbar-sidebar__back {
+  background: var(--help-tint);
+  color: var(--ifm-color-primary);
 }

@@ -47,9 +47,10 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      colorMode: {respectPrefersColorScheme: true},
+      colorMode: {defaultMode: 'light'},
       docs: {sidebar: {hideable: true}},
       navbar: {
+        style: 'dark',
         title: 'EDS Help Centre',
         logo: {alt: '', src: 'img/logo.svg'},
         items: [

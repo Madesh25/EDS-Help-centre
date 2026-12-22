@@ -8,9 +8,9 @@
 .stage {
   position: relative;
   padding: 1rem;
-  border: 1px solid var(--ifm-color-emphasis-300);
+  border: 1px solid var(--help-tint-border);
   border-radius: 10px;
-  background: var(--ifm-background-surface-color);
+  background: var(--help-tint);
 }
 
 .stage + .stage {
@@ -25,12 +25,13 @@
   left: 50%;
   transform: translateX(-50%);
   font-size: 1.25rem;
-  color: var(--ifm-color-emphasis-700);
+  color: var(--ifm-color-primary);
 }
 
 .stageTitle {
   margin-bottom: 0.75rem;
   font-size: 1.1rem;
+  color: var(--ifm-color-primary);
 }
 
 .sections {
@@ -45,8 +46,9 @@
   gap: 0.25rem;
   height: 100%;
   padding: 0.85rem 0.75rem;
-  border: 1px solid var(--ifm-color-emphasis-400);
+  border: 1px solid var(--help-tint-border);
   border-radius: 8px;
+  background: var(--ifm-background-surface-color);
   text-align: center;
   font-size: 0.9rem;
   color: var(--ifm-font-color-base);
