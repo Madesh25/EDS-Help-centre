@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>How main is protected</title>
+<desc>A pull request needs a passing build check and an approval. A direct push is rejected.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1000" height="300" rx="12" fill="#fff"/>
+<rect x="20" y="50" width="190" height="80" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="115.0" y="87.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Feature branch</text>
+<text x="115.0" y="107.0" font-size="13.5" fill="#46554c" text-anchor="middle">your change</text>
+<rect x="260" y="50" width="170" height="80" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="345.0" y="87.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Pull request</text>
+<text x="345.0" y="107.0" font-size="13.5" fill="#46554c" text-anchor="middle">with a preview URL</text>
+<rect x="490" y="24" width="210" height="56" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="595.0" y="49.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">Build check passes</text>
+<text x="595.0" y="69.0" font-size="13.5" fill="#46554c" text-anchor="middle">linting</text>
+<rect x="490" y="100" width="210" height="56" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="595.0" y="125.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">One approval</text>
+<text x="595.0" y="145.0" font-size="13.5" fill="#46554c" text-anchor="middle">from a reviewer</text>
+<rect x="780" y="50" width="200" height="80" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="880.0" y="87.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">main</text>
+<text x="880.0" y="107.0" font-size="13.5" fill="#fff" text-anchor="middle">production code</text>
+<polyline points="210,90 256,90" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="430,78 460,78 460,52 486,52" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="430,102 460,102 460,128 486,128" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="700,52 740,52 740,78 776,78" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="700,128 740,128 740,102 776,102" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="20" y="200" width="190" height="70" rx="9" fill="#fdecec" stroke="#c43d3d" stroke-width="1.8"/>
+<text x="115.0" y="232.0" font-size="16" fill="#a02c2c" text-anchor="middle" font-weight="700">Direct push</text>
+<text x="115.0" y="252.0" font-size="13.5" fill="#46554c" text-anchor="middle">skips review</text>
+<polyline points="210,235 596,235" fill="none" stroke="#c43d3d" stroke-width="2.4" marker-end="url(#r)"/>
+<rect x="600" y="200" width="250" height="70" rx="9" fill="#fdecec" stroke="#c43d3d" stroke-width="1.8"/>
+<text x="725.0" y="232.0" font-size="16" fill="#a02c2c" text-anchor="middle" font-weight="700">Rejected</text>
+<text x="725.0" y="252.0" font-size="13.5" fill="#46554c" text-anchor="middle">by the ruleset</text>
+</svg>

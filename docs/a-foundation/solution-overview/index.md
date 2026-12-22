@@ -1,19 +1,24 @@
 ---
 title: 2. Solution overview
 sidebar_position: 2
-description: Architecture, lifecycle
+description: How Edge Delivery Services fits together, and how a change travels through it.
 sidebar_custom_props:
   summary: Architecture, lifecycle
-tags: [Architecture, Lifecycle, Universal Editor, Document-based authoring]
+tags: [Architecture]
 ---
 
-:::info[Not written yet]
-This page is part of the outline. Its content will arrive in a later update.
-:::
+import DocCardList from '@theme/DocCardList';
 
-This section will cover:
+Edge Delivery Services (EDS) turns authored content into fast web pages and serves them from a content delivery network (CDN). Content and code are kept apart: authors work in an authoring tool, developers work in GitHub, and EDS brings the two together.
 
-- How content, code and visitors reach Edge Delivery
-- What happens when a page loads
-- Choosing an authoring approach
-- The end-to-end lifecycle
+<Figure caption="Content, code and visitor paths in Edge Delivery Services.">
+
+![Content goes from the author through the authoring tool to Edge Delivery. Code goes from the developer through Git and AEM Code Sync to Edge Delivery. Visitors reach the page through your CDN.](./img/how-eds-works.png)
+
+</Figure>
+
+**Read this section if** you are new to EDS, or need to explain it to someone else.
+
+## Topics in this section
+
+<DocCardList />

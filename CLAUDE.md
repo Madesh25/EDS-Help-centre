@@ -16,3 +16,4 @@ Docusaurus site for the AEM Edge Delivery Services SOP. See `README.md` for comm
 - Give notice boxes a title in square brackets: `:::note[Title]`.
 - Write in plain British English. Link to Adobe's documentation rather than copying it.
 - This repository is public: no client names, credentials or internal URLs.
+- Explain a process or structure with a picture where it helps. Wrap it in `<Figure caption="…">`, with a blank line either side of the Markdown image and full alt text. Diagrams are SVG in the site's green, blue and orange.

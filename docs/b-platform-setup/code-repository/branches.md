@@ -15,9 +15,11 @@ This simple flow works for most teams:
 feature/<ticket>-<short-name>  →  pull request  →  main
 ```
 
+<Figure caption="From a feature branch to production.">
+
 ![Flow from a feature branch, through git push, branch preview and pull request, to main and then production](./img/branch-flow.png)
 
-*From a feature branch to production.*
+</Figure>
 
 Every pushed branch gets its own preview URL, so you don't need extra servers for testing:
 
@@ -34,11 +36,18 @@ Larger teams can add integration branches, for example `feature` → `develop` �
 | New feature | `feature/<ticket>-<short-name>` | `feature/123-hero` |
 | Urgent production fix | `hotfix/<ticket>-<short-name>` | `hotfix/131-menu` |
 
-- Use lower-case letters, digits and hyphens. The only slash is the one after the type, and it shows as a hyphen in the preview URL: `feature-123-hero--<repo>--<owner>.aem.page`.
+- Use lower-case letters, digits and hyphens. The only slash is the one after the type.
+- Preview addresses can't contain a slash, so `feature/123-hero` should open at `feature-123-hero--<repo>--<owner>.aem.page`. Check this with your first branch. If the address doesn't open, name branches `feature-123-hero` instead.
 - Don't use two hyphens together. `--` separates the parts of the URL.
 - Keep names short. The branch, repository and owner share one part of the web address, which can't be longer than 63 characters, including the `--` separators.
 
 ## Protect main
+
+<Figure caption="Changes reach main only through a checked and approved pull request.">
+
+![A pull request needs a passing build check and one approval before it reaches main. A direct push is rejected.](./img/protect-main.svg)
+
+</Figure>
 
 Set this up before the first feature branch. You need admin access to the repository.
 

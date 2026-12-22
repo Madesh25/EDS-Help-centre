@@ -7,6 +7,12 @@ tags: [Repository, Blocks]
 
 Both boilerplates share the same basic layout. Universal Editor projects add files that describe the fields authors fill in.
 
+<Figure caption="What you edit, what you leave alone, and what only Universal Editor projects have.">
+
+![Edit blocks, scripts.js, styles, fonts, icons, head.html and .hlxignore. Leave aem.js and the three combined component files alone. Universal Editor projects also have block and shared field models, which build the combined files.](./img/repository-map.svg)
+
+</Figure>
+
 ## Folders and files
 
 | Folder or file | What it holds |
