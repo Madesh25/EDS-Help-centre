@@ -13,7 +13,13 @@ npm start
 
 `npm run build` creates the finished site in `build/` and fails on broken links. Search works only in the finished site, so use `npm run build` and then `npm run serve` to try it.
 
-Set `SITE_URL` and `BASE_URL` when building for a real address.
+## Publishing
+
+Every merge to `main` publishes the site to <https://madesh25.github.io/EDS-Help-centre/>. The **Publish** workflow does this, and sets the address for you.
+
+It needs one setting, once: **Settings > Pages > Source: GitHub Actions**. To publish again by hand, open **Actions > Publish** and select **Run workflow**.
+
+To use another host, set `SITE_URL` and `BASE_URL` when you build.
 
 ## Content plan
 
