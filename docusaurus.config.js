@@ -7,7 +7,7 @@ const config = {
   tagline: 'Standard operating procedure, from first idea to live website',
   favicon: 'img/logo.svg',
 
-  // Set SITE_URL and BASE_URL when the hosting address is decided.
+  // The Publish workflow sets these for GitHub Pages.
   url: process.env.SITE_URL || 'http://localhost:3000',
   baseUrl: process.env.BASE_URL || '/',
 
