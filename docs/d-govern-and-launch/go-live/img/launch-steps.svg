@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 190" width="1000" height="190" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>Launching the site</title>
+<desc>Check quality, prepare the CDN, rehearse, decide, switch the domain, then watch.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1000" height="190" rx="12" fill="#fff"/>
+<rect x="20.0" y="56" width="138.3" height="110" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="89.15" y="98.5" font-size="15" fill="#14663b" text-anchor="middle" font-weight="700">Check</text>
+<text x="89.15" y="118.5" font-size="13.5" fill="#46554c" text-anchor="middle">quality and</text>
+<text x="89.15" y="136.5" font-size="13.5" fill="#46554c" text-anchor="middle">content</text>
+<circle cx="89.2" cy="32" r="15" fill="#14663b"/>
+<text x="89.2" y="37.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<polyline points="158.3,111 180.3,111" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="184.3" y="56" width="138.3" height="110" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="253.45000000000002" y="98.5" font-size="15" fill="#14663b" text-anchor="middle" font-weight="700">Prepare</text>
+<text x="253.45000000000002" y="118.5" font-size="13.5" fill="#46554c" text-anchor="middle">CDN and</text>
+<text x="253.45000000000002" y="136.5" font-size="13.5" fill="#46554c" text-anchor="middle">certificate</text>
+<circle cx="253.5" cy="32" r="15" fill="#14663b"/>
+<text x="253.5" y="37.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<polyline points="322.6,111 344.6,111" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="348.7" y="56" width="138.3" height="110" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="417.85" y="98.5" font-size="15" fill="#14663b" text-anchor="middle" font-weight="700">Rehearse</text>
+<text x="417.85" y="118.5" font-size="13.5" fill="#46554c" text-anchor="middle">on a stage</text>
+<text x="417.85" y="136.5" font-size="13.5" fill="#46554c" text-anchor="middle">domain</text>
+<circle cx="417.9" cy="32" r="15" fill="#14663b"/>
+<text x="417.9" y="37.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<polyline points="487.0,111 509.0,111" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="513.0" y="56" width="138.3" height="110" rx="9" fill="#fdf2e8" stroke="#c57a2c" stroke-width="1.8"/>
+<text x="582.15" y="98.5" font-size="15" fill="#8f5313" text-anchor="middle" font-weight="700">Decide</text>
+<text x="582.15" y="118.5" font-size="13.5" fill="#46554c" text-anchor="middle">go, or</text>
+<text x="582.15" y="136.5" font-size="13.5" fill="#46554c" text-anchor="middle">not yet</text>
+<circle cx="582.2" cy="32" r="15" fill="#14663b"/>
+<text x="582.2" y="37.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<polyline points="651.3,111 673.3,111" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="677.3" y="56" width="138.3" height="110" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="746.4499999999999" y="98.5" font-size="15" fill="#1f5290" text-anchor="middle" font-weight="700">Switch</text>
+<text x="746.4499999999999" y="118.5" font-size="13.5" fill="#46554c" text-anchor="middle">DNS to the</text>
+<text x="746.4499999999999" y="136.5" font-size="13.5" fill="#46554c" text-anchor="middle">new site</text>
+<circle cx="746.5" cy="32" r="15" fill="#14663b"/>
+<text x="746.5" y="37.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+<polyline points="815.6,111 837.6,111" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="841.7" y="56" width="138.3" height="110" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="910.85" y="98.5" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Watch</text>
+<text x="910.85" y="118.5" font-size="13.5" fill="#fff" text-anchor="middle">test, fix</text>
+<text x="910.85" y="136.5" font-size="13.5" fill="#fff" text-anchor="middle">and support</text>
+<circle cx="910.9" cy="32" r="15" fill="#14663b"/>
+<text x="910.9" y="37.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">6</text>
+</svg>

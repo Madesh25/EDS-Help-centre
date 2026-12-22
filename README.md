@@ -29,22 +29,21 @@ One pull request each, in this order. The highest-risk sections come first.
 - [x] 10. Release
 - [x] 12. Publishing
 - [x] 7. EDS configuration
-- [ ] 8. AEM author setup
-- [ ] 9. Dev standards
-- [ ] 11. Content authoring
-- [ ] 13–16. SEO, Security, Go-live, Monitoring
-- [ ] 17–19. Incidents, Change control, Training
-- [ ] 3 and 20. Roles, Appendices
+- [x] 8. AEM author setup
+- [x] 9. Dev standards
+- [x] 11. Content authoring
+- [x] 13–16. SEO, Security, Go-live, Monitoring
+- [x] 17–19. Incidents, Change control, Training
+- [x] 3 and 20. Roles, Appendices
 
-### Topics the Word SOP does not cover
+### Before you rely on this SOP
 
-Add these to their sections, and confirm the details with the team where they depend on company policy.
+The Word SOP doesn't cover these points, so the pages contain suggestions. Confirm or replace them:
 
-- **8. AEM author setup:** translation and multiple sites
-- **12. Publishing:** confirm the suggested approval table with the content owners
-- **14. Security:** security headers, access reviews, privacy and cookie policy
-- **15. Go-live:** cutover plan, who decides to go or stop, support after launch
-- **16. Monitoring:** uptime checks, alerts, regular health audits
-- **17. Incidents:** severity levels, response times, who to contact, raising an Adobe ticket
-- **18. Change control:** who approves each type of change
-- **19. Training:** learning paths for authors and developers
+- **12. Publishing:** who approves each type of content
+- **14. Security:** headers, consent rules and access reviews, with the security and privacy teams
+- **15. Go-live:** who decides, and what would make you go back
+- **17. Incidents:** severity levels, response times and the Adobe support route
+- **18. Change control:** who approves each type of change, and quiet periods
+
+Also follow the steps once on a real EDS site, and correct any button names that differ.

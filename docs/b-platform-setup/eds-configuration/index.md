@@ -17,7 +17,7 @@ Your code and content are connected. This section sets up what belongs to the si
 |---|---|---|
 | Access, content source, CDN, response headers | Site tools at [tools.aem.live](https://tools.aem.live/) | As soon as you save |
 | Metadata, redirects, placeholders | Sheets, next to your content | Preview, then publish the sheet |
-| Query index and sitemap | Files in the GitHub repository, or the site tools | Merge to `main`, or save |
+| Query index and sitemap | Site tools, or files in the repository for Universal Editor | Save, or merge to `main`, then reindex |
 
 A **sheet** is a spreadsheet that EDS turns into data.
 
