@@ -27,6 +27,8 @@ tags: [Glossary]
 | **Universal Editor** | A visual editor for pages kept in AEM Sites as a Cloud Service. Projects that use it are often called **xwalk** projects. |
 | **Content source** | The place EDS reads pages from: a document folder or an AEM author environment. |
 | **Sidekick** | A browser extension that authors use to preview, publish and unpublish pages. |
+| **Sheet** | A spreadsheet that EDS turns into data, such as the list of redirects. |
+| **Snapshot** | A frozen set of pages that can be reviewed and published together. |
 | **Preview** | The site on `.aem.page`. It shows previewed content, for checking. |
 | **Live** | The site on `.aem.live`. It shows published content, and your CDN reads from it. |
 

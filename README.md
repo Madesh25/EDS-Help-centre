@@ -27,7 +27,7 @@ One pull request each, in this order. The highest-risk sections come first.
 - [x] 4. Prerequisites
 - [x] 6. Repo link
 - [x] 10. Release
-- [ ] 12. Publishing
+- [x] 12. Publishing
 - [ ] 7. EDS configuration
 - [ ] 8. AEM author setup
 - [ ] 9. Dev standards
@@ -42,7 +42,7 @@ Add these to their sections, and confirm the details with the team where they de
 
 - **7. EDS configuration:** who can change settings, protecting the preview site, custom headers, backing up the configuration
 - **8. AEM author setup:** translation and multiple sites
-- **12. Publishing:** who approves, scheduled publishing
+- **12. Publishing:** confirm the suggested approval table with the content owners
 - **14. Security:** security headers, access reviews, privacy and cookie policy
 - **15. Go-live:** cutover plan, who decides to go or stop, support after launch
 - **16. Monitoring:** uptime checks, alerts, regular health audits

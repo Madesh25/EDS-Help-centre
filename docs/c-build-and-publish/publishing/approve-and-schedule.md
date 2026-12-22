@@ -1,0 +1,72 @@
+---
+title: Approve and schedule
+sidebar_position: 4
+description: Agree who approves content, and publish it at a chosen time.
+tags: [Publish, Roles, Change control]
+---
+
+EDS lets anyone with permission publish straight away. Your team has to decide when a second person must check first.
+
+## Agree who approves
+
+This table is a starting point. Change it to match your organisation's rules.
+
+| Type of change | Suggested approval |
+|---|---|
+| Spelling, or a broken link | None. The author checks the preview. |
+| New page, or new wording | Another member of the content team |
+| Prices, offers, legal or regulated wording | The content owner, and legal or compliance |
+| Header, footer or another shared fragment | The site owner |
+| Redirects, or removing a page | The site owner, with whoever looks after SEO |
+
+## Ask for approval
+
+1. Preview the page.
+2. Send the approver a message. This template covers what they need:
+
+   ```text
+   Page to approve: https://main--<repo>--<owner>.aem.page/<page>
+   Page now live:
+   What changed:
+   Publish date and time:
+   Reply needed by:
+   ```
+
+3. Keep the reply with the ticket, so that there is a record.
+4. Publish the approved version. If it changed after approval, ask again.
+
+## Make approval compulsory
+
+A message works for most teams. If your rules need more control:
+
+- **Limit who can publish.** Ask the site administrator to give authors a role that can preview but not publish, and approvers one that can publish.
+- **Use snapshots for a group of pages.** A snapshot freezes a set of pages for review. Approving it publishes them all together. See Adobe's [Snapshots and reviews](https://www.aem.live/docs/snapshots-reviews).
+- **Use AEM workflows**, if your pages are kept in AEM Sites. Ask your AEM administrator.
+
+## Publish at a chosen time
+
+| Where you write | How to schedule |
+|---|---|
+| AEM Sites and Universal Editor | In the Sites console, select the page, then **Manage Publication**. Choose **Live** and set the time. |
+| Document Authoring and other documents | Use Adobe's scheduling feature, for a page or a snapshot. An administrator may need to turn it on, or ask Adobe to. See [Scheduling](https://www.aem.live/docs/scheduling). |
+
+Before you rely on a schedule:
+
+1. Check the time zone.
+2. Try it with a page that doesn't matter.
+3. Make sure that fragments, sheets and code the page needs are already live.
+4. Name someone to check the live page at that time, who can also publish by hand.
+
+## Check it worked
+
+- [ ] The approval is saved with the ticket.
+- [ ] The live page matches the version that was approved.
+- [ ] Scheduled pages went live at the right time.
+
+## If something is wrong
+
+| What you see | What to do |
+|---|---|
+| A scheduled page didn't go live | Publish it by hand, then check the time zone and whether scheduling is turned on for your site. |
+| A page went live without approval | If it is wrong, [roll it back](../release/roll-back.md#roll-back-content). Then check who has permission to publish. |
+| You need to know who published a page | Ask the site administrator to look in the [audit log](https://www.aem.live/docs/auditlog). |
