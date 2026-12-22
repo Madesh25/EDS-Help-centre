@@ -185,7 +185,7 @@ Universal Editor needs to know which fields to show authors.
    npm run build:json
    ```
 
-The warning style needs an extra field for authors, so leave it for later.
+To let authors choose the warning style, and to keep the text editable on the page, continue with [Universal Editor fields](../b-platform-setup/aem-author-setup/universal-editor-fields.md) when you finish this guide.
 
 </TabItem>
 </Tabs>
