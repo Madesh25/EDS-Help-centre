@@ -6,7 +6,9 @@ import styles from './styles.module.css';
 
 /** Draws the SOP outline (stages and their sections) from the contents tree. */
 export default function StageMap() {
-  const stages = useDocsSidebar().items.filter((item) => item.type === 'category');
+  const stages = useDocsSidebar().items.filter(
+    (item) => item.type === 'category' && !item.customProps?.guide,
+  );
   return (
     <ol className={styles.stages}>
       {stages.map((stage) => (
