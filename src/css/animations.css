@@ -16,9 +16,22 @@
     }
   }
 
+  /*
+   * Fills while reading, then fades at the end. Browsers treat a page too short
+   * to scroll as being at the end, so the line stays hidden there.
+   */
   @keyframes help-progress {
-    to {
+    0% {
+      scale: 0 1;
+    }
+
+    95% {
       scale: 1 1;
+      opacity: 1;
+    }
+
+    100% {
+      opacity: 0;
     }
   }
 
@@ -71,8 +84,6 @@
       height: 3px;
       background: #8fe0b2;
       transform-origin: left;
-      /* Stays hidden on pages too short to scroll. */
-      scale: 0 1;
       animation: help-progress linear both;
       animation-timeline: scroll(root);
     }
