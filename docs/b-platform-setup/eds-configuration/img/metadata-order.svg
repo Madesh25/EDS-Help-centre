@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>Which metadata wins</title>
+<desc>The page metadata block beats the metadata sheet, and lower rows in the sheet beat higher rows.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1000" height="230" rx="12" fill="#fff"/>
+<rect x="20" y="70" width="215" height="96" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="127.5" y="115.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">Sheet: broad row</text>
+<text x="127.5" y="135.0" font-size="13.5" fill="#46554c" text-anchor="middle">/** for every page</text>
+<polyline points="235,118 261,118" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="265" y="70" width="215" height="96" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="372.5" y="115.0" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">Sheet: specific row</text>
+<text x="372.5" y="135.0" font-size="13.5" fill="#46554c" text-anchor="middle">/blog/** for one area</text>
+<polyline points="480,118 506,118" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="510" y="70" width="215" height="96" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="617.5" y="115.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Metadata on the page</text>
+<text x="617.5" y="135.0" font-size="13.5" fill="#46554c" text-anchor="middle">for that page only</text>
+<polyline points="725,118 786,118" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="790" y="70" width="190" height="96" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="885.0" y="115.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">Final value</text>
+<text x="885.0" y="135.0" font-size="13.5" fill="#fff" text-anchor="middle">in the HTML head</text>
+<text x="500" y="206" font-size="15" fill="#14663b" text-anchor="middle" font-weight="700">Each step to the right replaces the one before it, for the same property</text>
+</svg>

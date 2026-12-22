@@ -28,7 +28,7 @@ One pull request each, in this order. The highest-risk sections come first.
 - [x] 6. Repo link
 - [x] 10. Release
 - [x] 12. Publishing
-- [ ] 7. EDS configuration
+- [x] 7. EDS configuration
 - [ ] 8. AEM author setup
 - [ ] 9. Dev standards
 - [ ] 11. Content authoring
@@ -40,7 +40,6 @@ One pull request each, in this order. The highest-risk sections come first.
 
 Add these to their sections, and confirm the details with the team where they depend on company policy.
 
-- **7. EDS configuration:** who can change settings, protecting the preview site, custom headers, backing up the configuration
 - **8. AEM author setup:** translation and multiple sites
 - **12. Publishing:** confirm the suggested approval table with the content owners
 - **14. Security:** security headers, access reviews, privacy and cookie policy
