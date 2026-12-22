@@ -18,7 +18,7 @@ Find what you see, then try the fixes in order.
 | What you see | Likely cause | What to do |
 |---|---|---|
 | Page not found (404) | Not previewed or published, or a wrong address | Preview and publish it, then check the address |
-| Old content on production | The CDN has an old copy | Check push invalidation, then publish again |
+| Old content on production | The CDN has an old copy | Publish again, then see [Test the CDN](../../d-govern-and-launch/go-live/cdn/test-the-cdn.md) |
 | The header or footer is empty | `nav` or `footer` isn't published | Publish them |
 | A redirect doesn't work | The sheet isn't published, or a column name is wrong | See [Redirects](../../b-platform-setup/eds-configuration/redirects-and-placeholders.md) |
 | Error 401 or 403 | The site is protected | Sign in, or check the CDN's token |

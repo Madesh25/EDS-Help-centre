@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>What Cloudflare does with a request</title>
+<desc>A request passes the security rules, then the worker, which adds headers and reads from the Cloudflare cache or the EDS live site.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1000" height="250" rx="12" fill="#fff"/>
+<rect x="20" y="50" width="165" height="95" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="102.5" y="94.5" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">Visitor</text>
+<text x="102.5" y="114.5" font-size="13.5" fill="#fff" text-anchor="middle">www.example.com</text>
+<rect x="215" y="50" width="165" height="95" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="297.5" y="94.5" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">DNS record</text>
+<text x="297.5" y="114.5" font-size="13.5" fill="#46554c" text-anchor="middle">must be Proxied</text>
+<rect x="410" y="50" width="165" height="95" rx="9" fill="#fdf2e8" stroke="#c57a2c" stroke-width="1.8"/>
+<text x="492.5" y="85.5" font-size="16" fill="#8f5313" text-anchor="middle" font-weight="700">Security rules</text>
+<text x="492.5" y="105.5" font-size="13.5" fill="#46554c" text-anchor="middle">block unwanted</text>
+<text x="492.5" y="123.5" font-size="13.5" fill="#46554c" text-anchor="middle">requests</text>
+<rect x="605" y="50" width="165" height="95" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="687.5" y="85.5" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Worker</text>
+<text x="687.5" y="105.5" font-size="13.5" fill="#46554c" text-anchor="middle">adds the headers</text>
+<text x="687.5" y="123.5" font-size="13.5" fill="#46554c" text-anchor="middle">and the token</text>
+<rect x="800" y="50" width="165" height="95" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="882.5" y="85.5" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">EDS live site</text>
+<text x="882.5" y="105.5" font-size="13.5" fill="#46554c" text-anchor="middle">main--site--org</text>
+<text x="882.5" y="123.5" font-size="13.5" fill="#46554c" text-anchor="middle">.aem.live</text>
+<polyline points="185,97 211,97" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="380,97 406,97" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="575,97 601,97" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="770,97 796,97" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="605" y="185" width="165" height="50" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="687.5" y="216.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">Cache</text>
+<polyline points="687,145 687,181" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="785" y="215" font-size="13.5" fill="#47564d" text-anchor="start">answers from here if it can</text>
+</svg>

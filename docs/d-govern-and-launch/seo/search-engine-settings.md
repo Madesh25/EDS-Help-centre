@@ -53,6 +53,6 @@ Expect some movement in search rankings for a few weeks.
 | What you see | What to do |
 |---|---|
 | Google doesn't list the site | Check `robots.txt` on the production domain, then inspect a page in Search Console. |
-| Every page says `noindex` on production | Your CDN isn't identifying itself to EDS. Check the headers in [Prepare the CDN](../go-live/prepare-the-cdn.md). |
+| Every page says `noindex` on production | Your CDN is passing on the header that hides `.aem.live`. See [Test the CDN](../go-live/cdn/test-the-cdn.md). |
 | `.aem.live` pages appear in results | Check that links and canonical addresses use your own domain. |
 | Visits drop after a launch | Look for "not found" errors in Search Console, and add the missing redirects. |

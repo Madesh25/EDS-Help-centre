@@ -34,7 +34,7 @@ You can skip this step if you are only learning. For a real launch, involve whoe
 6. **Install the certificate** for your domain, so that `https` works.
 7. **Change the DNS records** to point your domain at the CDN.
 
-Each CDN has its own settings. Follow Adobe's guide for yours: [Set up your own CDN](https://www.aem.live/docs/byo-cdn-setup) or [Adobe-managed CDN](https://www.aem.live/docs/byo-cdn-adobe-managed).
+This is only a summary. For each step in full, with pictures, see [Set up the CDN](../d-govern-and-launch/go-live/cdn/index.md).
 
 ## Straight after launch
 
