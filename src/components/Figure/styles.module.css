@@ -1,0 +1,83 @@
+.figure {
+  margin: 1.5rem 0;
+}
+
+.frame {
+  overflow-x: auto;
+  border: 1px solid var(--help-tint-border);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.zoom {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+.zoom:focus-visible {
+  outline: 3px solid var(--ifm-color-primary);
+  outline-offset: -3px;
+}
+
+.frame p,
+.large p {
+  margin: 0;
+}
+
+.frame img {
+  display: block;
+  width: 100%;
+}
+
+/* On phones the picture scrolls sideways, so its labels stay readable. */
+@media (max-width: 600px) {
+  .zoom {
+    width: 42rem;
+  }
+}
+
+.caption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--ifm-color-emphasis-800);
+}
+
+.dialog {
+  width: min(96vw, 90rem);
+  max-width: none;
+  max-height: 94vh;
+  padding: 1rem;
+  border: 0;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.dialog::backdrop {
+  background: rgb(0 0 0 / 65%);
+}
+
+.large {
+  overflow: auto;
+}
+
+.large img {
+  display: block;
+  width: 100%;
+  min-width: 60rem;
+}
+
+.close {
+  display: block;
+  margin: 0 0 0.75rem auto;
+  padding: 0.35rem 0.9rem;
+  border: 0;
+  border-radius: 6px;
+  background: #14663b;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}

@@ -7,9 +7,15 @@ tags: [Repository, Boilerplate]
 
 Start every project from an Adobe boilerplate. It includes the core library, a set of common blocks and the linting setup.
 
+<Figure caption="The five steps, from boilerplate to a working copy on your computer.">
+
+![Choose the boilerplate, use the template, wait for the clean-up workflow, clone and install, then check that linting passes](./img/create-steps.svg)
+
+</Figure>
+
 ## Before you start
 
-- Decide how authors will work: documents or Universal Editor. See [Solution overview](../../a-foundation/solution-overview/index.md).
+- Decide how authors will work: documents or Universal Editor. See [Choose an authoring approach](../../a-foundation/solution-overview/authoring-approach.md).
 - Make sure you can create repositories in your GitHub organisation.
 - Choose a short repository name in lower-case letters, digits and hyphens. It becomes part of every preview URL.
 
@@ -39,9 +45,11 @@ The two boilerplates have different files and content models. Moving from one to
    npm install
    ```
 
+<Figure caption="The document-based boilerplate on GitHub. Use this template appears after you sign in.">
+
 ![The aem-boilerplate repository page on GitHub, marked as a public template](./img/boilerplate-repository.png)
 
-*The document-based boilerplate on GitHub. **Use this template** appears after you sign in.*
+</Figure>
 
 ## Check it worked
 

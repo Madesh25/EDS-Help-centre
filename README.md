@@ -21,7 +21,8 @@ One pull request each, in this order. The highest-risk sections come first.
 
 - [x] Site and 20-section outline
 - [x] 5. Code repository
-- [ ] 6. Repo link
+- [x] 2. Solution overview
+- [x] 6. Repo link
 - [ ] 10. Release
 - [ ] 12. Publishing
 - [ ] 7. EDS configuration
@@ -30,4 +31,4 @@ One pull request each, in this order. The highest-risk sections come first.
 - [ ] 11. Content authoring
 - [ ] 13–16. SEO, Security, Go-live, Monitoring
 - [ ] 17–19. Incidents, Change control, Training
-- [ ] 1–4 and 20. Foundation and Appendices
+- [ ] 1, 3, 4 and 20. Document control, Roles, Prerequisites, Appendices
