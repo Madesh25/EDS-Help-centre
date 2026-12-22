@@ -17,7 +17,7 @@ Edge Delivery Services (EDS) turns authored content into fast web pages and serv
 
 </Figure>
 
-**Read this section if** you are new to EDS, or need to explain it to someone else.
+**Read this section if** you want to understand how EDS works, or need to explain it to someone else. To learn by doing, begin with [Build your first site, end to end](../../start-here/index.md).
 
 ## Topics in this section
 

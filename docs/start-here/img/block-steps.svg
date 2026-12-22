@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>How a block is made</title>
+<desc>The author writes a table or fills in fields, Edge Delivery sends simple HTML, and your JavaScript and CSS turn it into the finished block.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1000" height="250" rx="12" fill="#fff"/>
+<rect x="20" y="70" width="170" height="110" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="105.0" y="113.0" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">Author writes</text>
+<text x="105.0" y="133.0" font-size="13.5" fill="#46554c" text-anchor="middle">a table, or fields</text>
+<text x="105.0" y="151.0" font-size="13.5" fill="#46554c" text-anchor="middle">in the editor</text>
+<circle cx="105" cy="44" r="15" fill="#14663b"/>
+<text x="105" y="49.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<polyline points="190,125 212,125" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="216" y="70" width="170" height="110" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="301.0" y="113.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">EDS sends</text>
+<text x="301.0" y="133.0" font-size="13.5" fill="#46554c" text-anchor="middle">simple HTML:</text>
+<text x="301.0" y="151.0" font-size="13.5" fill="#46554c" text-anchor="middle">rows and cells</text>
+<circle cx="301" cy="44" r="15" fill="#14663b"/>
+<text x="301" y="49.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<polyline points="386,125 408,125" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="412" y="70" width="170" height="110" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="497.0" y="113.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">notice.js</text>
+<text x="497.0" y="133.0" font-size="13.5" fill="#46554c" text-anchor="middle">turns it into</text>
+<text x="497.0" y="151.0" font-size="13.5" fill="#46554c" text-anchor="middle">clean markup</text>
+<circle cx="497" cy="44" r="15" fill="#14663b"/>
+<text x="497" y="49.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<polyline points="582,125 604,125" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="608" y="70" width="170" height="110" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="693.0" y="113.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">notice.css</text>
+<text x="693.0" y="133.0" font-size="13.5" fill="#46554c" text-anchor="middle">makes it look</text>
+<text x="693.0" y="151.0" font-size="13.5" fill="#46554c" text-anchor="middle">right</text>
+<circle cx="693" cy="44" r="15" fill="#14663b"/>
+<text x="693" y="49.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<polyline points="778,125 800,125" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="804" y="70" width="170" height="110" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="889.0" y="113.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">Visitor sees</text>
+<text x="889.0" y="133.0" font-size="13.5" fill="#fff" text-anchor="middle">the finished</text>
+<text x="889.0" y="151.0" font-size="13.5" fill="#fff" text-anchor="middle">block</text>
+<circle cx="889" cy="44" r="15" fill="#14663b"/>
+<text x="889" y="49.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+</svg>

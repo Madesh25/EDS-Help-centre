@@ -21,7 +21,10 @@ One pull request each, in this order. The highest-risk sections come first.
 
 - [x] Site and 20-section outline
 - [x] 5. Code repository
+- [x] Start here: an end-to-end guide for newcomers
+- [x] 1. Document control
 - [x] 2. Solution overview
+- [x] 4. Prerequisites
 - [x] 6. Repo link
 - [ ] 10. Release
 - [ ] 12. Publishing
@@ -31,4 +34,18 @@ One pull request each, in this order. The highest-risk sections come first.
 - [ ] 11. Content authoring
 - [ ] 13–16. SEO, Security, Go-live, Monitoring
 - [ ] 17–19. Incidents, Change control, Training
-- [ ] 1, 3, 4 and 20. Document control, Roles, Prerequisites, Appendices
+- [ ] 3 and 20. Roles, Appendices
+
+### Topics the Word SOP does not cover
+
+Add these to their sections, and confirm the details with the team where they depend on company policy.
+
+- **7. EDS configuration:** who can change settings, protecting the preview site, custom headers, backing up the configuration
+- **8. AEM author setup:** translation and multiple sites
+- **12. Publishing:** who approves, scheduled publishing
+- **14. Security:** security headers, access reviews, privacy and cookie policy
+- **15. Go-live:** cutover plan, who decides to go or stop, support after launch
+- **16. Monitoring:** uptime checks, alerts, regular health audits
+- **17. Incidents:** severity levels, response times, who to contact, raising an Adobe ticket
+- **18. Change control:** who approves each type of change
+- **19. Training:** learning paths for authors and developers
