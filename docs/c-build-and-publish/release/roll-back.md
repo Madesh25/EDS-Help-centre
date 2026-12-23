@@ -5,6 +5,9 @@ description: Reversal of code, content and shared fragments on the live site.
 tags: [Rollback, Release, Pull request, Fragments]
 ---
 
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
 A rollback returns the live site to its last known good state. Where visitors are affected, roll back before investigating the cause.
 
 ## Identify the cause
@@ -31,15 +34,30 @@ If content already uses the code you are about to remove, take that content off 
 
 You need write access to the repository.
 
+<Tabs groupId="ci-platform">
+<TabItem value="azure" label="Azure DevOps" default>
+
+1. In Azure DevOps, open the completed pull request that caused the problem.
+2. Select **Revert**. Azure DevOps creates a branch that reverses the change.
+3. Create a pull request from the revert branch, and describe the fault.
+4. Wait for build validation and obtain an approval.
+5. Complete the pull request. The previous code is synchronised to EDS.
+
+</TabItem>
+<TabItem value="github" label="GitHub">
+
 1. On GitHub, open the merged pull request that caused the problem.
 2. Select **Revert**, near the bottom of the page. GitHub prepares a new pull request that undoes the change.
 3. Create it, and describe the fault.
 4. Wait for the `build` check and get a quick approval.
 5. Merge it. AEM Code Sync sends the earlier code to EDS within minutes.
 
+</TabItem>
+</Tabs>
+
 ### If there is no Revert button
 
-The pull request may have been merged outside GitHub, or you may not have write access. With write access, revert the change from the command line:
+The pull request may have been merged from the command line, or you may not have write access. With write access, revert the change from the command line:
 
 1. Update your copy and create a branch:
 

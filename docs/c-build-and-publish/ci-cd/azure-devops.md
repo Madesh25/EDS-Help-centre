@@ -1,6 +1,6 @@
 ---
 title: CI/CD with Azure DevOps
-sidebar_position: 2
+sidebar_position: 1
 description: Azure Repos, Azure Pipelines, branch policies and code synchronisation to EDS.
 tags: [CI/CD, Azure DevOps, Cloud Manager]
 ---

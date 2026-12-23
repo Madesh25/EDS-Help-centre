@@ -23,6 +23,8 @@ The app publishes all code that it can read. Do not select **All repositories**.
 
 Where app installation is restricted to organisation owners, GitHub sends them an approval request. Synchronisation starts after approval.
 
+For repositories in Azure DevOps, install the app only on the GitHub mirror. It is not required with Cloud Manager. See [CI/CD with Azure DevOps](../../c-build-and-publish/ci-cd/azure-devops.md).
+
 ## Verification
 
 1. Create a branch with a short name, such as `test-sync`, and push a small change to it.

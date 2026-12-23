@@ -11,7 +11,7 @@ A **secret** is anything that gives access, such as a password, token or private
 
 - Never put a secret in a block, a script, a sheet or a page.
 - If a feature needs one, such as a form or a paid service, call a small service of your own that holds it.
-- In GitHub, open the repository's security settings and turn on **secret scanning** and **push protection**, if your plan has them.
+- Enable secret scanning on the code platform. See [Quality gates](../../c-build-and-publish/ci-cd/quality-gates.md#secret-scanning).
 
 **If a secret is committed,** deleting it is not sufficient, because it remains in the Git history.
 

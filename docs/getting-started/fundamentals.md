@@ -43,7 +43,7 @@ EDS resolves code by name. A block called **Notice** loads `blocks/notice/notice
 | `https://<branch>--<repo>--<owner>.aem.page` | The specified branch | Previewed |
 | `https://main--<repo>--<owner>.aem.live` | `main` | Published |
 
-`<owner>` is the GitHub organisation or user name, and `<repo>` is the repository name.
+`<owner>` is the EDS organisation, and `<repo>` is the EDS site. For GitHub projects, these are the GitHub organisation or user name and the repository name.
 
 ## Comparison with other platforms
 

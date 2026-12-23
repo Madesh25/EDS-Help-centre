@@ -35,8 +35,8 @@ For a complete implementation example, see the [quick start](../../getting-start
 
 | Placeholder | Value |
 |---|---|
-| `<owner>` | GitHub organisation or user name |
-| `<repo>` | Repository name |
+| `<owner>` | EDS organisation. On GitHub, the organisation or user name. |
+| `<repo>` | EDS site. On GitHub, the repository name. |
 | `<branch>` | Branch name |
 | `example.com` | Production domain |
 
@@ -44,7 +44,7 @@ For a complete implementation example, see the [quick start](../../getting-start
 
 | Version | Date | Change |
 |---|---|---|
-| 1.1 | 23 December 2026 | CI/CD section added for GitHub and Azure DevOps. Editorial revision. |
+| 1.1 | 23 December 2026 | CI/CD section added for GitHub and Azure DevOps. Azure DevOps steps added to setup, review and rollback procedures. Editorial revision. |
 | 1.0 | 22 December 2026 | First public version |
 
 Review the SOP after each major release. To suggest a change, open a pull request.

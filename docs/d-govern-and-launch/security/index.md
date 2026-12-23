@@ -24,7 +24,7 @@ These pages describe good practice for EDS. Confirm additional requirements, suc
 ## Section checklist
 
 - [ ] The repository contains no secrets, and scanning for them is turned on.
-- [ ] Two-step sign-in is required for GitHub, Adobe, the CDN and DNS.
+- [ ] Two-step sign-in is required for Azure DevOps or GitHub, Adobe, the CDN and DNS.
 - [ ] Access has been reviewed in the last three months.
 - [ ] Security headers are set on the production domain.
 - [ ] No tracking loads before the visitor agrees, where the law requires it.

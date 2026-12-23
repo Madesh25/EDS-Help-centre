@@ -19,12 +19,12 @@
 <text x="85.0" y="233.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Developer</text>
 <text x="85.0" y="253.0" font-size="13.5" fill="#46554c" text-anchor="middle">writes code</text>
 <rect x="185" y="194" width="160" height="84" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
-<text x="265.0" y="224.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">GitHub repository</text>
+<text x="265.0" y="224.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Code repository</text>
 <text x="265.0" y="244.0" font-size="13.5" fill="#46554c" text-anchor="middle">blocks, scripts,</text>
 <text x="265.0" y="262.0" font-size="13.5" fill="#46554c" text-anchor="middle">styles</text>
 <polyline points="150,236 181,236" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
 <polyline points="345,236 496,236" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
-<text x="410" y="226" font-size="13" fill="#14663b" text-anchor="middle" font-weight="700">AEM Code Sync</text>
+<text x="410" y="226" font-size="13" fill="#14663b" text-anchor="middle" font-weight="700">Code sync</text>
 <rect x="20" y="324" width="130" height="84" rx="9" fill="#fdf2e8" stroke="#c57a2c" stroke-width="1.8"/>
 <text x="85.0" y="363.0" font-size="16" fill="#8f5313" text-anchor="middle" font-weight="700">Administrator</text>
 <text x="85.0" y="383.0" font-size="13.5" fill="#46554c" text-anchor="middle">sets up the site</text>

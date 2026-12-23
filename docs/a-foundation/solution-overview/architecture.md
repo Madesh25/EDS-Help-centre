@@ -9,7 +9,7 @@ EDS receives content, code and configuration through independent routes. Each is
 
 <Figure caption="Authors, developers and administrators each have their own route into Edge Delivery Services.">
 
-![Authors publish to the content and media buses, developers push to the code bus through AEM Code Sync, and administrators change settings in the config bus. Edge Delivery serves a preview site and a live site. Your CDN sits between the live site and visitors.](./img/architecture.svg)
+![Authors publish to the content and media buses, developers push to the code bus through code synchronisation, and administrators change settings in the config bus. Edge Delivery serves a preview site and a live site. Your CDN sits between the live site and visitors.](./img/architecture.svg)
 
 </Figure>
 

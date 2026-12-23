@@ -30,23 +30,23 @@ Linting applies ESLint to JavaScript and JSON, and Stylelint to CSS. It is inclu
 Universal Editor projects commit three generated files. This gate rebuilds them and fails if the committed versions are outdated. Add it as the final pipeline step.
 
 <Tabs groupId="ci-platform">
-<TabItem value="github" label="GitHub" default>
-
-```yaml title=".github/workflows/main.yaml"
-      - name: Check generated files
-        run: |
-          npm run build:json
-          git diff --exit-code -- component-definition.json component-filters.json component-models.json
-```
-
-</TabItem>
-<TabItem value="azure" label="Azure DevOps">
+<TabItem value="azure" label="Azure DevOps" default>
 
 ```yaml title=".azuredevops/ci.yml"
   - script: |
       npm run build:json
       git diff --exit-code -- component-definition.json component-filters.json component-models.json
     displayName: Check generated files
+```
+
+</TabItem>
+<TabItem value="github" label="GitHub">
+
+```yaml title=".github/workflows/main.yaml"
+      - name: Check generated files
+        run: |
+          npm run build:json
+          git diff --exit-code -- component-definition.json component-filters.json component-models.json
 ```
 
 </TabItem>
@@ -57,14 +57,14 @@ To resolve a failure, run `npm run build:json` locally and commit the generated 
 ## Secret scanning
 
 <Tabs groupId="ci-platform">
-<TabItem value="github" label="GitHub" default>
-
-Enable **secret scanning** and **push protection** in the security settings of the repository. Availability depends on the GitHub plan.
-
-</TabItem>
-<TabItem value="azure" label="Azure DevOps">
+<TabItem value="azure" label="Azure DevOps" default>
 
 Enable **GitHub Secret Protection for Azure DevOps** in the repository settings, where it is licensed. Otherwise, include a secret review in the pull request checklist.
+
+</TabItem>
+<TabItem value="github" label="GitHub">
+
+Enable **secret scanning** and **push protection** in the security settings of the repository. Availability depends on the GitHub plan.
 
 </TabItem>
 </Tabs>

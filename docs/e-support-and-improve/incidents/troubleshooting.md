@@ -28,7 +28,7 @@ tags: [Troubleshooting]
 |---|---|---|
 | A block shows as plain text | Its name does not match the folder, or the JavaScript has an error | Check the name, then the console |
 | A style is not applied | The selector is wrong, or another rule wins | Right-click the element, choose **Inspect** and review the applied styles |
-| Unstyled text | AEM Code Sync is not sending the code | See [Verify the connection](../../b-platform-setup/repo-link/check-the-connection.md) |
+| Unstyled text | The code has not synchronised to EDS | See [Verify the connection](../../b-platform-setup/repo-link/check-the-connection.md) |
 | A link to a heading does not scroll | The ID has changed | Copy the ID from the page |
 | It works locally, but not on the branch | Capital letters in a file name | Make the names match exactly |
 

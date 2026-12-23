@@ -37,8 +37,10 @@ import DocCardList from '@theme/DocCardList';
 
 ## Platform selection
 
-- **GitHub** is the standard integration and requires the least configuration. Use it where company policy permits.
-- **Azure DevOps** is appropriate where Azure Repos is the mandated source control platform.
+Run CI/CD on the platform that hosts the code:
+
+- **Azure DevOps:** the code, pull requests and pipelines remain in Azure DevOps. Synchronisation to EDS requires Cloud Manager or a GitHub mirror.
+- **GitHub:** the code, pull requests and workflows remain in GitHub. Synchronisation to EDS uses the AEM Code Sync app.
 
 | Platform | Procedure |
 |---|---|

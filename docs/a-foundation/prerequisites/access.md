@@ -11,8 +11,9 @@ Submit access requests early. Approval lead times often exceed the setup time.
 
 | Access | Developer | Author | Site administrator | Granted by |
 |---|---|---|---|---|
-| GitHub repository | Write | None | Admin | GitHub organisation owner |
-| Permission to install GitHub apps | No | No | Yes, or by request | GitHub organisation owner |
+| Code repository (Azure DevOps or GitHub) | Write | None | Admin | Azure DevOps project administrator or GitHub organisation owner |
+| GitHub only: permission to install apps | No | No | Yes, or by request | GitHub organisation owner |
+| Azure DevOps only: Cloud Manager, or a GitHub mirror | No | No | Yes | Adobe product administrator or GitHub organisation owner |
 | Content source: document folder or AEM author | Read | Write | Admin | Content owner or AEM administrator |
 | Site configuration at tools.aem.live | None | Author or publish role | Admin role | The first site administrator |
 | Sidekick browser extension | Optional | Yes, for document-based authoring | Yes | Company IT, if extensions are restricted |
