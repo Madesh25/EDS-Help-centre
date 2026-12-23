@@ -1,7 +1,7 @@
 ---
 title: Unpublish or delete a page
 sidebar_position: 3
-description: Take a page off the live site without leaving visitors with an error.
+description: Controlled removal of a page from the live site.
 toc_max_heading_level: 2
 tags: [Unpublish, Redirects, Sidekick]
 ---
@@ -9,16 +9,16 @@ tags: [Unpublish, Redirects, Sidekick]
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
-## Choose the right action
+## Select the action
 
-| You want to | Use |
+| Requirement | Action |
 |---|---|
-| Hide a page from visitors, and perhaps bring it back later | **Unpublish** |
-| Remove a page for good | **Delete** |
-| Correct a mistake | Neither. Fix the page and publish it, or [restore an earlier version](../release/roll-back.md#roll-back-content). |
+| Remove a page temporarily | **Unpublish** |
+| Remove a page permanently | **Delete** |
+| Correct an error | Neither. Fix the page and publish it, or [restore an earlier version](../release/roll-back.md#roll-back-content). |
 
-:::warning[There is no undo button]
-You can't undo either action. After unpublishing, you can publish the page again from its source. After deleting the source, you may not be able to get it back.
+:::warning[These actions cannot be reversed]
+Neither action has an undo function. After unpublishing, you can publish the page again from its source. After deleting the source, you may not be able to get it back.
 :::
 
 ## Prepare
@@ -40,7 +40,7 @@ You need permission to publish.
 2. Open AEM Sidekick and sign in.
 3. Open the **…** menu and select **Unpublish**.
 
-If you don't see **Unpublish**, your role may not allow it, or your site may show it only after the source document has been removed. Check with the site administrator before you remove anything.
+If you do not see **Unpublish**, your role may not allow it, or your site may show it only after the source document has been removed. Check with the site administrator before you remove anything.
 
 </TabItem>
 <TabItem value="universal-editor" label="Universal Editor">
@@ -57,32 +57,32 @@ The page leaves the live site. It stays on the preview site, and its source stay
 
 ## Delete the page
 
-Only delete a page when you are sure that nobody needs it.
+Delete a page only after confirming that it is no longer required.
 
-1. Unpublish it first, and check that nothing has broken.
+1. Unpublish the page and confirm that dependent pages are unaffected.
 2. Keep a copy if your records policy requires one.
 3. Delete the source page or document.
 4. If the page is still on the preview site, open it there and choose **Delete** from Sidekick's **…** menu. Type `DELETE` to confirm.
 
-## Check it worked
+## Verification
 
-Open the old address on your own domain, in a private browser window. You should see one of these:
+Open the old address on the production domain, in a private browser window. The expected result is one of the following:
 
 - the new page, if you published a redirect
-- "page not found", if you didn't
+- "page not found", if you did not
 
 Then check that the page has gone from menus, listings and the site's own search.
 
-## If something is wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Symptom | Resolution |
 |---|---|
 | The page is still on your domain | Refresh with `Ctrl + F5`. If it has gone from `.aem.live`, ask the site administrator to clear the CDN's copy. |
 | It still appears in a listing | Listings can take a few minutes. After that, check whether the list was typed by hand. |
-| You unpublished the wrong page | Open its source, preview it, check it and publish it again. If you added a redirect, remove that too. |
+| The wrong page was unpublished | Open its source, preview it, check it and publish it again. If you added a redirect, remove that too. |
 | It still appears in Google | Search engines take time to update. For something urgent, use the removals tool in Google Search Console. |
 
-**Private information published by mistake?** Unpublish the page and any image or file on it straight away, then tell your security or privacy team. Copies may already exist elsewhere.
+**Accidental publication of confidential information:** unpublish the page and any related images or files immediately, then notify the security or privacy team. Copies may already exist elsewhere.
 
 ## Next step
 

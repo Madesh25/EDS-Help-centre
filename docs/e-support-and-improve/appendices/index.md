@@ -1,7 +1,7 @@
 ---
-title: 20. Appendices
+title: 21. Appendices
 sidebar_position: 4
-description: Commands, addresses, tools and links in one place.
+description: Reference for commands, URLs, tools and templates.
 sidebar_custom_props:
   summary: Commands, links
 tags: [Commands, References]
@@ -11,7 +11,7 @@ tags: [Commands, References]
 
 Run these in the repository folder.
 
-| Command | What it does |
+| Command | Purpose |
 |---|---|
 | `npm install` | Installs the project's tools |
 | `aem up` | Starts the site at `http://localhost:3000` |
@@ -23,11 +23,11 @@ Run these in the repository folder.
 | `npm run build:json` | Universal Editor: rebuilds the combined field files |
 | `curl <address>.plain.html` | Shows the raw HTML of a page. In PowerShell, use `curl.exe`. |
 
-## Addresses
+## URLs
 
-| Address | What it shows |
+| URL | Content |
 |---|---|
-| `http://localhost:3000` | The site on your computer |
+| `http://localhost:3000` | Local development site |
 | `https://<branch>--<repo>--<owner>.aem.page` | One branch, with previewed content |
 | `https://main--<repo>--<owner>.aem.page` | Preview |
 | `https://main--<repo>--<owner>.aem.live` | Live |
@@ -38,26 +38,29 @@ Run these in the repository folder.
 
 ## Tools
 
-| Tool | Use it to |
+| Tool | Purpose |
 |---|---|
-| [tools.aem.live](https://tools.aem.live/) | Change access, settings, index and sitemap |
-| [da.live](https://da.live/) | Write in Document Authoring |
-| [AEM Code Sync](https://github.com/apps/aem-code-sync) | Connect a GitHub repository |
-| [PageSpeed Insights](https://pagespeed.web.dev/) | Measure speed |
-| [Google Search Console](https://search.google.com/search-console) | See how Google finds your site |
-| [Adobe status](https://status.adobe.com/) | Check whether Adobe has a problem |
+| [tools.aem.live](https://tools.aem.live/) | Site access, settings, index and sitemap |
+| [da.live](https://da.live/) | Document Authoring |
+| [AEM Code Sync](https://github.com/apps/aem-code-sync) | Code synchronisation from GitHub |
+| [Cloud Manager](https://my.cloudmanager.adobe.com/) | Code synchronisation from Azure DevOps, domains and CDN pipelines |
+| [PageSpeed Insights](https://pagespeed.web.dev/) | Performance measurement |
+| [Google Search Console](https://search.google.com/search-console) | Search visibility and indexing |
+| [Adobe status](https://status.adobe.com/) | Adobe service status |
 
 ## Checklists and templates in this SOP
 
-| You need | Go to |
+| Item | Location |
 |---|---|
 | Reviewer checklist | [Review and merge](../../c-build-and-publish/release/review-and-merge.md#reviewer-check-the-change) |
-| Release note | [Release a change](../../c-build-and-publish/release/release-a-change.md#write-a-release-note) |
-| Approval message | [Approve and schedule](../../c-build-and-publish/publishing/approve-and-schedule.md#ask-for-approval) |
+| Release note | [Release a change](../../c-build-and-publish/release/release-a-change.md#record-the-release) |
+| Approval message | [Approve and schedule](../../c-build-and-publish/publishing/approve-and-schedule.md#request-approval) |
 | Quality checklist | [Quality checks](../../d-govern-and-launch/go-live/quality-checks.md) |
-| Go or no-go questions | [Launch day](../../d-govern-and-launch/go-live/launch-day.md#decide-go-or-no-go) |
-| Defect report | [Report a problem](../incidents/handle-an-incident.md#report-a-problem) |
-| Change request | [Ask for a change](../change-control/index.md#ask-for-a-change) |
+| Go or no-go questions | [Launch plan](../../d-govern-and-launch/go-live/launch-day.md#go-or-no-go-decision) |
+| Defect report | [Report a defect](../incidents/handle-an-incident.md#report-a-defect) |
+| Change request | [Submit a change request](../change-control/index.md#submit-a-change-request) |
+| Azure pipeline and branch policies | [CI/CD with Azure DevOps](../../c-build-and-publish/ci-cd/azure-devops.md) |
+| GitHub workflow and ruleset | [CI/CD with GitHub](../../c-build-and-publish/ci-cd/github.md) |
 | Definition of done | [Change control](../change-control/index.md#definition-of-done) |
 
 ## Adobe's documentation

@@ -1,32 +1,32 @@
 ---
-title: Arrange access
+title: Access requirements
 sidebar_position: 2
-description: Who needs access to what, and who can grant it.
+description: Required access by role, and the approver for each system.
 tags: [Planning, Roles, Access]
 ---
 
-Ask for access early. Company approvals can take longer than the setup itself.
+Submit access requests early. Approval lead times often exceed the setup time.
 
-## Who needs what
+## Access matrix
 
-| Access | Developer | Author | Site administrator | Who usually grants it |
+| Access | Developer | Author | Site administrator | Granted by |
 |---|---|---|---|---|
 | GitHub repository | Write | None | Admin | GitHub organisation owner |
 | Permission to install GitHub apps | No | No | Yes, or by request | GitHub organisation owner |
 | Content source: document folder or AEM author | Read | Write | Admin | Content owner or AEM administrator |
 | Site configuration at tools.aem.live | None | Author or publish role | Admin role | The first site administrator |
-| Sidekick browser extension | Useful | Yes, for documents | Yes | Company IT, if extensions are restricted |
+| Sidekick browser extension | Optional | Yes, for document-based authoring | Yes | Company IT, if extensions are restricted |
 | CDN and DNS | No | No | At launch | Network or infrastructure team |
 
-## Requests to send first
+## Priority requests
 
-1. Ask the GitHub organisation owner to approve the **AEM Code Sync** app for the new repository.
-2. Ask IT whether developers can install Git, Node.js and the AEM CLI.
-3. For Universal Editor, ask the AEM administrator for author access, and for help creating the site.
-4. Tell the team that runs your domain and CDN the planned launch date.
+1. **GitHub organisation owner:** approval of the AEM Code Sync app for the new repository. For Azure DevOps, request the access listed in [CI/CD with Azure DevOps](../../c-build-and-publish/ci-cd/azure-devops.md#prerequisites).
+2. **IT:** permission to install Git, Node.js and the AEM CLI on developer workstations.
+3. **AEM administrator:** author access and site creation, for Universal Editor projects.
+4. **Network team:** notification of the planned launch date.
 
-## Keep access tidy
+## Access governance
 
-- Name at least two site administrators, so that one absence doesn't block you.
-- Give people the lowest access that lets them do their job.
-- Remove access on the day someone leaves the project.
+- Assign at least two site administrators.
+- Apply the principle of least privilege.
+- Revoke access on the day a team member leaves the project.

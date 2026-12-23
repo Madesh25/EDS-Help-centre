@@ -1,7 +1,7 @@
 ---
 title: Plan the content model
 sidebar_position: 2
-description: Agree how authors will write each block before a developer builds it.
+description: Definition and approval of block structures before development.
 tags: [Content modelling, Blocks, Document-based authoring]
 ---
 
@@ -9,16 +9,16 @@ A **content model** is the agreed structure of a block: which rows, cells or fie
 
 ## Principles
 
-- **Make it easy to write.** Use few fields, clear names and sensible defaults.
-- **Use default content where you can.** Headings, text and images don't need a block unless they behave in a special way.
+- **Minimise authoring effort.** Use few fields, clear names and appropriate defaults.
+- **Prefer default content.** Headings, text and images do not need a block unless they behave in a special way.
 - **Use a variant, not a new block,** when only the look changes. For example, **Cards (dark)**.
 - **Use a fragment** for anything repeated on many pages.
-- **Keep it flat.** Avoid blocks inside blocks.
-- **Expect gaps.** Decide what happens when a field is left empty.
+- **Avoid nesting.** Do not place blocks inside blocks.
+- **Define empty states.** Specify the behaviour of each empty field.
 
-Adobe explains the thinking behind these rules in [David's Model](https://www.aem.live/docs/davidsmodel).
+The rationale for these principles is described in Adobe's [David's Model](https://www.aem.live/docs/davidsmodel).
 
-## From table to finished block
+## Block structure example
 
 In a document, a block is a table. The first row holds its name, and the rows below hold its content:
 
@@ -48,27 +48,27 @@ In Universal Editor, authors fill in fields instead of a table. EDS turns both i
 3. Write down each row, cell or field.
 4. Say which ones are required, and what happens if the others are empty.
 5. List the variants.
-6. Ask an author to fill in an example with real content, without your help.
-7. Change the model if they got stuck, then save the example as a test page.
+6. Validate the model with an author, using production content and no assistance.
+7. Revise the model where required, and retain the example as a test page.
 
-## Write it down
+## Documentation
 
-Keep one short table for each block, next to its test page:
+Maintain a specification for each block alongside its test page:
 
 | Field | Type | Required? | If it is empty |
 |---|---|---|---|
 | Image | Image | No | The card shows text only |
 | Title | Heading | Yes | The card is not shown |
 | Description | Text | No | Nothing is shown |
-| Link | Link | No | The card can't be clicked |
+| Link | Link | No | The card cannot be clicked |
 
 **Variants:** `dark`. **Limit:** works best with 2 to 6 cards.
 
-## Changing a model later
+## Changes to an existing model
 
-Published pages keep the old structure until somebody edits them. Follow [Make the code safe for existing pages](../../c-build-and-publish/release/release-a-change.md#make-the-code-safe-for-existing-pages).
+Published pages keep the old structure until they are edited. Follow [Ensure backward compatibility](../../c-build-and-publish/release/release-a-change.md#ensure-backward-compatibility).
 
 ## Next step
 
 - Universal Editor: [Universal Editor fields](./universal-editor-fields.md)
-- Document-based: [Build a block](../../c-build-and-publish/dev-standards/build-a-block.md)
+- Document-based: [Block development standard](../../c-build-and-publish/dev-standards/build-a-block.md)

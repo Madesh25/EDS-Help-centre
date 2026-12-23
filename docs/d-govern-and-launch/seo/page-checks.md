@@ -1,11 +1,11 @@
 ---
-title: SEO for each page
+title: Page-level SEO
 sidebar_position: 1
-description: What authors check on every page, and how to keep content up to date.
+description: Page checks, canonical URLs and content reviews.
 tags: [SEO, Metadata, Pages]
 ---
 
-## Check every page
+## Page checklist
 
 - [ ] **Title:** different from every other page, with the main subject first.
 - [ ] **Description:** one or two sentences that say what the visitor will find.
@@ -18,15 +18,15 @@ tags: [SEO, Metadata, Pages]
 
 To see the title and description that EDS sends, open the page and press `Ctrl + U`.
 
-## Pages with the same content
+## Duplicate content
 
 If two addresses show the same content, search engines may choose the wrong one. The **canonical** address tells them which one is the original. EDS sets it to the page's own address. If a page is a copy, set `Canonical` in its [metadata](../../b-platform-setup/eds-configuration/metadata.md) to the original.
 
-The canonical address must open directly. It shouldn't redirect or lead to an error.
+The canonical address must open directly. It should not redirect or lead to an error.
 
-## Look after your content
+## Content governance
 
-Old content harms trust and search results. For each page, record:
+Outdated content reduces trust and search performance. Record the following for each page:
 
 | Record | Example |
 |---|---|

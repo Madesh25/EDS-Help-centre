@@ -1,11 +1,11 @@
 ---
 title: Publish shared content
 sidebar_position: 2
-description: Publish fragments and sheets, which affect many pages at once.
+description: Publication of fragments and sheets that affect several pages.
 tags: [Publish, Fragments, Metadata, Redirects]
 ---
 
-Some content is used by the whole site. It needs publishing too, and people often forget it.
+Shared content is published separately from the pages that use it.
 
 - A **fragment** is a page whose content appears inside other pages, such as the footer.
 - A **sheet** is a spreadsheet that EDS turns into data, such as the list of redirects.
@@ -16,9 +16,9 @@ Some content is used by the whole site. It needs publishing too, and people ofte
 
 </Figure>
 
-## What to publish
+## Shared content types
 
-| Item | What it controls | If you forget to publish it |
+| Item | Scope | Effect if not published |
 |---|---|---|
 | `nav` | The header and menu | The header is empty or out of date |
 | `footer` | The footer | The footer is empty or out of date |
@@ -32,10 +32,10 @@ Some content is used by the whole site. It needs publishing too, and people ofte
 1. Edit the fragment, such as `footer`.
 2. Preview it.
 3. Open **a page that uses it** on the preview site. Check it on a phone and on a computer.
-4. Ask for approval. A fragment can change the whole site, so it deserves a careful look.
-5. Publish the fragment. You don't need to publish the pages again.
+4. Ask for approval. Fragment changes can affect the entire site and require a full review.
+5. Publish the fragment. You do not need to publish the pages again.
 
-**New fragment?** Publish it before the page that uses it.
+Publish a new fragment before the pages that use it.
 
 ## Publish a sheet
 
@@ -52,29 +52,29 @@ These steps use redirects as the example.
    `Source` is always a path on your site. `Destination` can be a path, or a full address on another site.
 
 4. Preview the sheet.
-5. Open the old address on the preview site. You should arrive at the new page.
+5. Open the old address on the preview site. Confirm that it redirects to the new page.
 6. Publish the sheet.
 
 If the workbook has several tabs, EDS reads redirects only from the one called `helix-default`.
 
 :::warning[A redirect hides the page]
-If a page exists at the `Source` address, visitors are sent to the `Destination` instead. Check that you aren't redirecting a page you still need.
+If a page exists at the `Source` address, visitors are sent to the `Destination` instead. Confirm that the source page is no longer required.
 :::
 
-## Check it worked
+## Verification
 
-- [ ] Two or three pages show the new fragment on your own domain.
-- [ ] Each new redirect goes to the right page.
+- [ ] Two or three pages show the new fragment on the production domain.
+- [ ] Each new redirect resolves to the correct page.
 - [ ] Nothing else on those pages has changed.
 
-## If something is wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Symptom | Resolution |
 |---|---|
-| The fragment doesn't appear | Check that it is published, and that the page links to its exact path. |
+| The fragment does not appear | Check that it is published, and that the page links to its exact path. |
 | It is right on preview, but old on live | Publish the fragment itself, not just the page. |
-| A redirect doesn't work | Check the column names and the tab name, then publish the sheet again. |
-| A page sends visitors back and forth | Two redirects point at each other. Remove one. |
+| A redirect does not work | Check the column names and the tab name, then publish the sheet again. |
+| A redirect loop occurs | Two redirects point at each other. Remove one. |
 
 ## Next step
 

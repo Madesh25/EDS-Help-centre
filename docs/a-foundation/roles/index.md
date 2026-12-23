@@ -1,13 +1,13 @@
 ---
 title: 3. Roles
 sidebar_position: 3
-description: Who does what on an EDS project, and how to share the work on a small team.
+description: Project roles, responsibilities and separation of duties.
 sidebar_custom_props:
   summary: Responsibilities by phase
 tags: [Roles, Responsibility matrix]
 ---
 
-Name one person for each role before the project starts. One person can hold several roles.
+Assign a named owner to each role before the project starts. One person can hold several roles.
 
 ## Roles and responsibilities
 
@@ -16,15 +16,15 @@ Name one person for each role before the project starts. One person can hold sev
 | Product owner | Writes stories and acceptance criteria, sets priorities, approves releases |
 | Designer | Delivers designs for every breakpoint, using the design system and its tokens |
 | Developer | Agrees content models, builds blocks and styles, adds tracking, opens pull requests |
-| Content author | Creates and looks after pages, fragments, metadata and images; previews and publishes |
+| Content author | Creates and maintains pages, fragments, metadata and images; previews and publishes |
 | Analyst | Decides which events and values to track, and checks them |
 | Tester (QA) | Tests function, layout, accessibility, speed and tracking |
-| Reviewer or tech lead | Reviews and approves code, and keeps the team to this SOP |
+| Reviewer or tech lead | Reviews and approves code, and enforces this SOP |
 | Release manager | Coordinates code and content releases, go-live and rollback |
 
-You also need a **site administrator**, who gives people access and changes the site's settings. The tech lead often does this. See [Site settings and access](../../b-platform-setup/eds-configuration/site-settings.md).
+A **site administrator** is also required to manage access and site settings. The tech lead often holds this role. See [Site settings and access](../../b-platform-setup/eds-configuration/site-settings.md).
 
-## Who leads each phase
+## Phase ownership
 
 <Figure caption="Main responsibilities across the lifecycle. A filled circle leads, and an open circle supports.">
 
@@ -32,23 +32,23 @@ You also need a **site administrator**, who gives people access and changes the 
 
 </Figure>
 
-For what each phase involves, see [Lifecycle](../solution-overview/lifecycle.md).
+For a description of each phase, see [Lifecycle](../solution-overview/lifecycle.md).
 
-## On a small team
+## Combining roles
 
-These roles combine well:
+The following roles can be combined on small teams:
 
 - product owner and release manager
 - developer and site administrator
-- author and tester, for pages somebody else wrote
+- author and tester, for pages written by another author
 
-Keep these apart:
+The following duties must remain separate:
 
-- **Developer and reviewer of the same change.** Nobody should approve their own code.
+- **Developer and reviewer of the same change.** Self-approval is not permitted.
 - **Author and approver of sensitive content**, such as prices or legal wording.
 
 ## Section checklist
 
 - [ ] Every role has a named person.
-- [ ] The release manager and site administrators each have a stand-in.
-- [ ] Everyone knows who approves code, content and releases.
+- [ ] The release manager and site administrators each have a deputy.
+- [ ] Approvers for code, content and releases are documented.

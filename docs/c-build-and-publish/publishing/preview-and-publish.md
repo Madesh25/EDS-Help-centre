@@ -1,7 +1,7 @@
 ---
 title: Preview and publish a page
 sidebar_position: 1
-description: Check a page on the preview site, then put it live.
+description: Preview, review and publication of a page.
 toc_max_heading_level: 2
 tags: [Preview, Publish, Sidekick, Universal Editor]
 ---
@@ -9,7 +9,7 @@ tags: [Preview, Publish, Sidekick, Universal Editor]
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
-Use these steps for a new page and for every change to an existing one.
+This procedure applies to new pages and to changes to existing pages.
 
 ## Preview the page
 
@@ -46,16 +46,16 @@ https://main--<repo>--<owner>.aem.page/<page>
 
 - [ ] The text is correct and the headings are in order.
 - [ ] Every image appears and has a description (alt text).
-- [ ] Links go to the right place. None of them point to an `.aem.page` address.
+- [ ] Links resolve to the correct destination. None of them point to an `.aem.page` address.
 - [ ] The page title and description are filled in.
 - [ ] The page works on a phone as well as a computer.
 - [ ] The header and footer appear.
 
-## Ask for a review
+## Request a review
 
-Send the preview address, not a screenshot, to the person who approves the content. Say what changed and when it should go live. See [Approve and schedule](./approve-and-schedule.md).
+Send the preview URL to the content approver, with a description of the change and the publication date. See [Approve and schedule](./approve-and-schedule.md).
 
-If you edit the page after it is approved, preview it and ask again.
+Changes made after approval require a new preview and approval.
 
 ## Publish the page
 
@@ -69,7 +69,7 @@ If you edit the page after it is approved, preview it and ask again.
 <TabItem value="universal-editor" label="Universal Editor">
 
 - **From the editor:** select **Publish** and choose **Live**.
-- **From the AEM Sites console:** select the page, then **Quick Publish**. This goes straight to the live site.
+- **From the AEM Sites console:** select the page, then **Quick Publish**. This publishes directly to the live site.
 - **To choose the destination or a time:** in the console, use **Manage Publication**.
 
 </TabItem>
@@ -77,33 +77,33 @@ If you edit the page after it is approved, preview it and ask again.
 
 If the page uses a new or changed fragment or sheet, publish that first. See [Publish shared content](./publish-shared-content.md).
 
-## Check it worked
+## Verification
 
-1. Open the page on your own domain, in a private browser window.
-2. If you don't have a domain yet, use `https://main--<repo>--<owner>.aem.live/<page>`.
+1. Open the page on the production domain, in a private browser window.
+2. If you do not have a domain yet, use `https://main--<repo>--<owner>.aem.live/<page>`.
 3. Check that your change is there.
 4. For a new page, check that it appears in any listing or menu it should be in.
 
-## Publish many pages at once
+## Bulk publishing
 
-For more than a few pages, publish them in bulk:
+To publish several pages:
 
 - **Document Authoring:** use the **Bulk operations** app. Paste the list of addresses, run a preview, check a sample, then run the publish.
 - **AEM Sites:** select several pages in the console, then **Manage Publication**.
 
-Check the list twice. Previewing in bulk picks up any unfinished edits on those pages, and publishing then sends them live.
+Validate the list before proceeding. Bulk preview includes any unfinished edits on the listed pages.
 
-## If something is wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Symptom | Resolution |
 |---|---|
-| Page not found (404) on preview | The page hasn't been previewed, or the address is wrong. Use lower-case letters and hyphens. |
+| Page not found (404) on preview | The page has not been previewed, or the address is wrong. Use lower-case letters and hyphens. |
 | Page not found (404) on live | It was previewed but not published. |
-| The old version is still on your domain | Refresh with `Ctrl + F5`. If `.aem.live` is right and your domain is wrong, ask the site administrator to check the CDN's push invalidation. |
+| The previous version is still displayed on your domain | Refresh with `Ctrl + F5`. If `.aem.live` is right and your domain is wrong, ask the site administrator to check the CDN's push invalidation. |
 | There is no **Publish** button | Sign in first. If it is still missing, ask the site administrator for permission to publish. |
 | Publishing fails with an error | Read the message, then check the images. Very large image files can stop a page from publishing, so make them smaller and try again. |
-| AEM reports success, but the page doesn't change | AEM can skip pages that EDS isn't set up to receive. Ask the site administrator to check the path mapping. |
-| The header or footer is missing | The `nav` or `footer` fragment isn't published. |
+| AEM reports success, but the page does not change | AEM can skip pages that EDS is not set up to receive. Ask the site administrator to check the path mapping. |
+| The header or footer is missing | The `nav` or `footer` fragment is not published. |
 
 ## Next step
 

@@ -1,28 +1,28 @@
 ---
-title: Build a block
+title: Block development standard
 sidebar_position: 1
-description: A repeatable way to build any block, from its raw HTML to a tested result.
+description: Standard procedure for developing and testing a block.
 tags: [Blocks, AEM CLI, Quality assurance]
 ---
 
-## Before you start
+## Prerequisites
 
 - The content model is agreed. See [Plan the content model](../../b-platform-setup/aem-author-setup/content-modelling.md).
-- The site runs on your computer. See [Step 3: Run it on your computer](../../start-here/step-3-run-it-locally.md).
+- The local development server is running. See [Local development](../../getting-started/local-development.md).
 
-## 1. Look for one that exists
+## 1. Review existing blocks
 
-Check your own `blocks` folder, then Adobe's [Block Collection](https://www.aem.live/developer/block-collection). Copying a tested block and changing its style is quicker and safer than starting again.
+Check the project `blocks` folder, then Adobe's [Block Collection](https://www.aem.live/developer/block-collection). Adapting a tested block is preferable to new development.
 
-## 2. Read the raw HTML
+## 2. Inspect the source HTML
 
-Create a sample page, or a test file in `drafts/`. Then add `.plain.html` to its address to see what EDS sends **before** your code runs:
+Create a sample page, or a test file in `drafts/`. Then add `.plain.html` to its address to view the HTML that EDS delivers **before** decoration:
 
 ```bash
 curl http://localhost:3000/<page>.plain.html
 ```
 
-On Windows PowerShell, type `curl.exe` instead of `curl`.
+In Windows PowerShell, use `curl.exe`.
 
 <Figure caption="The raw HTML of a page: sections, default content and blocks, before any JavaScript runs.">
 
@@ -43,9 +43,9 @@ blocks/<name>/<name>.css
 
 The folder, both files and the block's name in the content must match. Use lower-case letters and hyphens. **Related Articles** in a document becomes `related-articles`.
 
-## 4. Write the JavaScript
+## 4. Implement the JavaScript
 
-Every block has one `decorate` function. Follow this order:
+Each block exports one `decorate` function with the following structure:
 
 ```js
 /**
@@ -62,16 +62,16 @@ export default async function decorate(block) {
 
 - Move existing elements instead of copying their text. This keeps links and formatting.
 - Find content by what it is, such as `querySelector('picture')`, not only by its position.
-- Check that something exists before you use it.
+- Check that an element exists before using it.
 - For step 3, see [Keep blocks editable](../../b-platform-setup/aem-author-setup/universal-editor-fields.md#keep-blocks-editable).
 
-## 5. Write the CSS
+## 5. Implement the CSS
 
-Style the smallest screen first, then add larger ones. See [Styling and fonts](./styling-and-fonts.md).
+Use a mobile-first approach. See [Styling and fonts](./styling-and-fonts.md).
 
-## 6. Test it
+## 6. Test the block
 
-Put all of these on one test page, and keep it for next time:
+Maintain a test page that covers the following cases:
 
 - [ ] typical content
 - [ ] very long text, and very short text
@@ -80,20 +80,20 @@ Put all of these on one test page, and keep it for next time:
 - [ ] two of the same block on one page
 - [ ] each variant
 
-Then check it with a keyboard, on a phone-sized screen, and with the browser's console open.
+Validate keyboard operation, mobile layout and the browser console.
 
-## Check it worked
+## Verification
 
-Push the branch and open the test page on its preview address. It should look the same as on your computer, with no red errors in the console.
+Push the branch and open the test page on its preview address. The output matches the local version, with no console errors.
 
-## If something is wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Symptom | Resolution |
 |---|---|
-| The block shows as plain rows of text | Its name doesn't match the folder, or the JavaScript has an error. Check the console. |
-| It works once, but the second one on the page is wrong | You used `document.querySelector`. Use `block.querySelector` instead. |
-| It works locally, but not on the branch | Check capital letters in file names. Windows and Mac ignore them, but the web doesn't. |
-| Styles spill into other blocks | A selector doesn't start with the block's name. |
+| The block shows as plain rows of text | Its name does not match the folder, or the JavaScript has an error. Check the console. |
+| It works once, but the second instance fails | You used `document.querySelector`. Use `block.querySelector` instead. |
+| It works locally, but not on the branch | Check the case of file names. EDS URLs are case-sensitive, unlike Windows and macOS file systems. |
+| Styles spill into other blocks | A selector does not start with the block's name. |
 
 ## Next step
 

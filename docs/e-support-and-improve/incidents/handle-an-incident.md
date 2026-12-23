@@ -1,7 +1,7 @@
 ---
-title: Handle an incident
+title: Incident response
 sidebar_position: 1
-description: Get the site working first, then find the cause and learn from it.
+description: Classification, diagnosis, service restoration and post-incident review.
 tags: [Defects, Rollback, Monitoring]
 ---
 
@@ -11,24 +11,24 @@ tags: [Defects, Rollback, Monitoring]
 
 </Figure>
 
-## 1. Judge how serious it is
+## 1. Classify the severity
 
-These levels and times are a starting point. Agree your own with the business.
+The following levels are a recommended baseline. Agree the final values with the business.
 
-| Level | Example | Start work within | Update people every |
+| Level | Example | Response time | Update frequency |
 |---|---|---|---|
 | Critical | The site is down, or personal information is exposed | 15 minutes | 30 minutes |
 | High | A main form or journey fails for many visitors | 1 hour | 2 hours |
 | Medium | A block is broken, but there is another way | 1 working day | When it changes |
 | Low | A small layout or spelling problem | Next planned release | When fixed |
 
-If you can't decide between two, choose the more serious one.
+Where the severity is unclear, assign the higher level.
 
-## 2. Put one person in charge
+## 2. Assign an incident lead
 
-For critical and high incidents, one person leads. They decide what to do and keep the notes, while others investigate.
+Critical and high incidents require one incident lead, who makes decisions and maintains the incident log while others investigate.
 
-## 3. Find where it fails
+## 3. Isolate the fault
 
 Open the same page in these places, in this order:
 
@@ -39,18 +39,18 @@ Open the same page in these places, in this order:
 | `.aem.page` and `.aem.live` | One page only | That page's content |
 | `.aem.page` and `.aem.live` | Many pages | Code on `main`, or site settings |
 
-Then ask what changed: code merged, pages published, settings, the tag manager, the CDN, or another company's service.
+Then identify recent changes: code merged, pages published, settings, the tag manager, the CDN, or another company's service.
 
 ## 4. Restore the site
 
-- **Something was just released:** [roll it back](../../c-build-and-publish/release/roll-back.md). Don't wait to understand why.
+- **Something was just released:** [roll it back](../../c-build-and-publish/release/roll-back.md). Investigate the cause afterwards.
 - **A third-party script is the cause:** turn it off in the tag manager.
-- **A setting was changed:** put back the old value from [your record](../../b-platform-setup/eds-configuration/site-settings.md#keep-a-record).
+- **A setting was changed:** put back the old value from [your record](../../b-platform-setup/eds-configuration/site-settings.md#maintain-a-configuration-record).
 - **Adobe may have a problem:** check [Adobe's status page](https://status.adobe.com/), then contact Adobe.
 
-## 5. Tell people
+## 5. Communicate
 
-Say what is affected, what you are doing and when you will write again. Don't guess the cause. For example:
+State the impact, the current action and the time of the next update. Do not speculate about the cause. Example:
 
 ```text
 Since 10:15, the application form has not been working for some visitors.
@@ -58,30 +58,30 @@ We are restoring the previous version now.
 Next update: 11:00.
 ```
 
-## 6. Learn from it
+## 6. Post-incident review
 
-Within a week of a critical or high incident, write one page:
+Complete a written review within one week of a critical or high incident:
 
-- what happened, with times
-- how you found out
-- what fixed it
-- the cause
+- timeline of events
+- method of detection
+- resolution
+- root cause
 - two or three actions, each with an owner and a date
 
-Look at what made the mistake possible, not at who made it.
+The review addresses process and system causes, not individual fault.
 
 ## Contact list
 
-Copy this to a private place, and fill it in. This site is public, so **don't add names or numbers here**.
+Maintain the completed list in a private location. This site is public, so **do not add names or numbers here**.
 
 | Contact | When to use it |
 |---|---|
 | Release manager | Any critical or high incident |
-| Tech lead, and a stand-in | Code or settings |
+| Tech lead and deputy | Code or settings |
 | Content lead | Wrong or missing content |
 | Network team | CDN, DNS or certificate |
 | Security and privacy teams | Personal information, or a leaked secret |
-| Adobe support | EDS or AEM isn't working |
+| Adobe support | EDS or AEM is not working |
 
 ## Contact Adobe
 
@@ -93,17 +93,17 @@ Your support route depends on your contract, so check it before you need it. Inc
 - how many visitors are affected
 - what you have already tried
 
-## Report a problem
+## Report a defect
 
-For defects that aren't urgent, create a ticket with this template:
+Record non-urgent defects in a ticket with the following template:
 
 ```text
 Page address:
 Environment (branch, preview, live or production):
 Device and browser:
-Steps to see the problem:
-What I expected:
-What happened:
-How often (always or sometimes):
+Steps to reproduce:
+Expected result:
+Actual result:
+Frequency:
 Screenshot or console message:
 ```

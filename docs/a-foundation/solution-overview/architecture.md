@@ -1,11 +1,11 @@
 ---
 title: Architecture
 sidebar_position: 1
-description: The parts of the platform, what each one stores, and how they connect.
+description: Platform components, storage and delivery flow.
 tags: [Architecture, AEM Code Sync, CDN]
 ---
 
-Three groups of people feed EDS, each through their own route. EDS keeps what they send in separate stores, called buses, and combines them when a page is requested.
+EDS receives content, code and configuration through independent routes. Each is held in a separate store, called a bus, and combined when a page is requested.
 
 <Figure caption="Authors, developers and administrators each have their own route into Edge Delivery Services.">
 
@@ -13,17 +13,17 @@ Three groups of people feed EDS, each through their own route. EDS keeps what th
 
 </Figure>
 
-## The three routes
+## Delivery routes
 
-| Route | How it travels |
+| Route | Flow |
 |---|---|
 | **Content** | Author → authoring tool → preview or publish → EDS |
-| **Code** | Developer → Git branch → AEM Code Sync → EDS branch URL. A pull request then takes it to `main`. |
+| **Code** | Developer → Git branch → code synchronisation → EDS branch URL. An approved pull request releases it to `main`. |
 | **Visitor** | Browser → your CDN → EDS live site |
 
-## What each store holds
+## Storage
 
-| Store | What it holds | Who changes it |
+| Store | Contents | Managed by |
 |---|---|---|
 | Content bus | Previewed and published pages, sheets and redirects | Authors |
 | Media bus | Images and videos. Each file is stored once. | Authors, by using images in pages |
@@ -36,18 +36,18 @@ Three groups of people feed EDS, each through their own route. EDS keeps what th
 |---|---|---|
 | Preview | `https://main--<repo>--<owner>.aem.page` | Content that has been previewed, for review |
 | Live | `https://main--<repo>--<owner>.aem.live` | Published content. Your CDN reads from here. |
-| Production | `https://www.example.com` | The live site on your own domain |
+| Production | `https://www.example.com` | The live site on the production domain |
 
-## Why it is built this way
+## Design principles
 
-- **Authors and developers don't block each other.** Publishing a page needs no code release, and releasing code needs no content freeze.
-- **Testing is simple.** Every branch has its own address, so there are no test servers to manage.
-- **Pages are fast.** Visitors get ready-made HTML from a nearby server.
+- **Independent release cycles.** Publishing content requires no code release, and releasing code requires no content freeze.
+- **Branch environments.** Every branch has a dedicated URL, which removes the need for test servers.
+- **Edge performance.** Pre-rendered HTML is served from the nearest location.
 
-:::warning[Code and content go live separately]
+:::warning[Code and content are released independently]
 Merging code does not publish content, and publishing content does not release code. Release code first, then publish the content that uses it.
 :::
 
-## Learn more
+## References
 
 - [Architecture](https://www.aem.live/docs/architecture), in Adobe's documentation

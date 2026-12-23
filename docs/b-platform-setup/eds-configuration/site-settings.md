@@ -1,21 +1,21 @@
 ---
 title: Site settings and access
 sidebar_position: 2
-description: Who can change the site, how to protect it, and how to change settings safely.
+description: User roles, site protection, response headers and change records.
 tags: [Access, Roles, Environments]
 ---
 
-The **configuration service** is where Adobe stores your site's settings. You change them with the tools at [tools.aem.live](https://tools.aem.live/).
+The **configuration service** stores the site settings, which are managed at [tools.aem.live](https://tools.aem.live/).
 
-:::warning[Changes apply straight away]
-Settings have no preview, no pull request and no undo button. Before you change one, copy the current value and save it with the ticket.
+:::warning[Changes take effect immediately]
+Settings have no preview, review or undo function. Record the current value in the change ticket before making a change.
 :::
 
-## Give people access
+## Manage user access
 
-EDS uses roles. These are the ones you need most:
+The principal EDS roles are:
 
-| Role | Can do | Give it to |
+| Role | Permissions | Assign to |
 |---|---|---|
 | `author` | Edit and preview | Authors whose work must be approved |
 | `publish` | Everything above, and publish or unpublish | Approvers and trusted authors |
@@ -24,26 +24,26 @@ EDS uses roles. These are the ones you need most:
 
 1. Sign in at [tools.aem.live](https://tools.aem.live/) and open the user admin tool.
 2. Enter your organisation and site.
-3. Check that **your own email address is listed as an administrator**. If it isn't, add it first, or you could lock yourself out.
+3. Check that **your own email address is listed as an administrator**. If it is not, add it first to avoid losing administrative access.
 4. Add each person's email address with the lowest role they need.
-5. Ask one of them to sign in to Sidekick and try to preview a page.
+5. Confirm access by asking one user to sign in to Sidekick and preview a page.
 
-:::note[Adding the first role can lock others out]
-Once a site has roles, only the people listed can use its authoring actions. Add everyone in one go, and tell the team first.
+:::note[Impact of the first role assignment]
+Once a role is assigned, authoring actions are restricted to listed users. Add all users in one operation and notify the team in advance.
 :::
 
-GitHub access and AEM author access are separate. Set those up too. See [Arrange access](../../a-foundation/prerequisites/access.md).
+GitHub access and AEM author access are managed separately. See [Access requirements](../../a-foundation/prerequisites/access.md).
 
 ## Protect the site
 
-By default, anyone who knows a preview or live address can open it. You can require a sign-in instead, for the preview site, the live site or both.
+By default, preview and live URLs are publicly accessible. Authentication can be required for the preview site, the live site or both.
 
-1. Decide what to protect. Protecting preview is enough for most teams.
+1. Define the scope of protection. Protecting the preview site is sufficient for most projects.
 2. Follow Adobe's guide to [site authentication](https://www.aem.live/docs/authentication-setup-site).
-3. Open the address in a private browser window. You should be refused.
+3. Open the URL in a private browser window and confirm that access is denied.
 4. Sign in through Sidekick, and check that the page opens.
 
-:::danger[Protecting the live site can take production down]
+:::danger[Risk of production outage]
 Your CDN reads from the live site. If you protect it, your CDN must send a token with every request. Set up the token in the CDN **first**, and test it on a stage domain. See [Protect the live site](../../d-govern-and-launch/go-live/cdn/cloudflare-protection-and-caching.md#protect-the-live-site).
 :::
 
@@ -53,27 +53,27 @@ Response headers are instructions sent to the browser with each page or file. Yo
 
 1. Agree the headers with your security team.
 2. Add them with the site tools, following Adobe's guide to [custom response headers](https://www.aem.live/docs/custom-headers).
-3. Open a page, press `F12`, choose the **Network** tab, refresh, and select the first item in the list. Your header should be there.
+3. Open a page, press `F12`, choose the **Network** tab, refresh, and select the first item in the list. Confirm that the header is present.
 
-Don't allow every site to read your content with `access-control-allow-origin: *` on a protected site.
+Do not allow every site to read your content with `access-control-allow-origin: *` on a protected site.
 
-## Keep a record
+## Maintain a configuration record
 
-EDS doesn't store your settings in GitHub, so changes are easy to lose track of. Keep one page with:
+Site settings are not version-controlled. Maintain a record that contains:
 
 - who the administrators are
 - a copy of the current settings, without any tokens or passwords
 - the date, reason and owner of each change
 
-## If something is wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Symptom | Resolution |
 |---|---|
-| "Not authorised" in the site tools | You aren't an administrator. Ask one of the people on your record. |
+| "Not authorised" in the site tools | The user is not an administrator. Contact a listed administrator. |
 | No administrator can sign in | Contact Adobe support. |
 | An author can preview but not publish | They have the `author` role. Give them `publish` if the team agrees. |
-| AEM can't publish | Check that AEM's technical account is in the list. See [Step 2: Create the site](../../start-here/step-2-create-the-site.md). |
-| Production shows an error after you protected the site | The CDN isn't sending the token. Remove the protection from the live site, then set up the CDN. |
+| AEM cannot publish | Check that AEM's technical account is in the list. See [Site provisioning](../../getting-started/site-provisioning.md). |
+| Production shows an error after you protected the site | The CDN is not sending the token. Remove the protection from the live site, then set up the CDN. |
 
 ## Next step
 

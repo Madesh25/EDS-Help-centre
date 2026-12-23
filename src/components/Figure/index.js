@@ -24,7 +24,7 @@ export default function Figure({caption, children}) {
           {children}
         </button>
       </div>
-      <figcaption className={styles.caption}>{caption} Select the picture to enlarge it.</figcaption>
+      <figcaption className={styles.caption}>{caption} Select the image to enlarge it.</figcaption>
       {open && (
         <dialog
           ref={dialog}

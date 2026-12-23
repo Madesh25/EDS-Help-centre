@@ -1,7 +1,7 @@
 ---
 title: 6. Repo link
 sidebar_position: 2
-description: Connect your GitHub repository and your content source to Edge Delivery Services.
+description: Connection of the code repository and content source to Edge Delivery Services.
 sidebar_custom_props:
   summary: GitHub to EDS
 tags: [AEM Code Sync]
@@ -9,7 +9,9 @@ tags: [AEM Code Sync]
 
 import DocCardList from '@theme/DocCardList';
 
-A new site needs two connections. AEM Code Sync brings in the code from GitHub, and the content source tells EDS where the pages are.
+A site requires two connections: code synchronisation from the Git repository, and a content source.
+
+This section covers GitHub, which uses the AEM Code Sync app. For Azure DevOps, see [CI/CD with Azure DevOps](../../c-build-and-publish/ci-cd/azure-devops.md).
 
 <Figure caption="The three steps: connect the code, connect the content, then check the site.">
 
@@ -17,13 +19,13 @@ A new site needs two connections. AEM Code Sync brings in the code from GitHub, 
 
 </Figure>
 
-**Who does this:** a developer with admin access to the GitHub repository. For Universal Editor, an AEM administrator helps.
+**Responsibility:** a developer with admin access to the GitHub repository. For Universal Editor, an AEM administrator helps.
 
-## Before you start
+## Prerequisites
 
 - The repository exists. See [Create the repository](../code-repository/create-the-repository.md).
-- You can install GitHub apps in your organisation, or know who can.
-- You know the address of your document folder or AEM author environment.
+- You have permission to install GitHub apps, or an approver is identified.
+- The URL of the document folder or AEM author environment is available.
 
 :::tip[Universal Editor projects]
 Set the content source address in the repository **before** you install AEM Code Sync, because the setup reads it. Do [Connect the content source](./connect-the-content-source.md) first.

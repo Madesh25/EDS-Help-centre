@@ -1,13 +1,13 @@
 ---
 title: Universal Editor fields
 sidebar_position: 3
-description: Define the fields authors see, and keep blocks editable on the page.
+description: Component definitions, field models and in-context editing.
 tags: [Universal Editor, Content modelling, Blocks]
 ---
 
-You can skip this page if authors write in documents.
+This page applies to Universal Editor projects only.
 
-Universal Editor needs to know which blocks authors can add, and which fields each one has. You describe this in a file next to the block's code, called `_<name>.json`.
+The available blocks and their fields are defined in a file named `_<name>.json`, stored with the block code.
 
 | Part | Purpose |
 |---|---|
@@ -17,9 +17,9 @@ Universal Editor needs to know which blocks authors can add, and which fields ea
 
 ## Example: the notice block with a style choice
 
-This builds on the block from [Step 4 of the beginner's guide](../../start-here/step-4-build-a-block.md). It adds a **Style** list, so that authors can choose the warning style.
+This example extends the block from [Block development](../../getting-started/block-development.md). It adds a **Style** list, so that authors can choose the warning style.
 
-1. Put this in the block's folder:
+1. Create the following file in the block folder:
 
    ```json title="blocks/notice/_notice.json"
    {
@@ -75,7 +75,7 @@ This builds on the block from [Step 4 of the beginner's guide](../../start-here/
    }
    ```
 
-   The name `classes` is special. AEM adds the chosen value to the block's CSS classes, so **Warning** becomes `class="notice warning"`.
+   `classes` is a reserved name. AEM adds the chosen value to the block's CSS classes, so **Warning** becomes `class="notice warning"`.
 
 2. Let authors place the block in a section. In `models/_section.json`, add `"notice"` to the `components` list under `filters`.
 3. Build the combined files:
@@ -96,9 +96,9 @@ Never edit the `component-*.json` files by hand. The build overwrites them.
 
 ## Keep blocks editable
 
-AEM marks each editable element with `data-aue-` attributes. If your JavaScript creates a new element in place of an old one, those markers are lost and authors can't select it on the page.
+AEM marks each editable element with `data-aue-` attributes. If your JavaScript creates a new element in place of an old one, those markers are lost and authors cannot select it on the page.
 
-Copy them across with `moveInstrumentation`, which the Universal Editor boilerplate provides:
+Transfer them with `moveInstrumentation`, which the Universal Editor boilerplate provides:
 
 ```js title="blocks/notice/notice.js"
 import { moveInstrumentation } from '../../scripts/scripts.js';
@@ -142,22 +142,22 @@ export default function decorate(block) {
 
 See Adobe's [content modelling guide](https://www.aem.live/developer/component-model-definitions) for the full list and naming rules.
 
-## Check it worked
+## Verification
 
 1. Open a page in Universal Editor, select a section and choose **Add**. **Notice** is in the list.
 2. Add it, type a message and choose **Warning**. The box changes colour.
 3. Select the message on the page. Its field opens in the panel.
 
-## If something is wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Symptom | Resolution |
 |---|---|
-| The block isn't in the **Add** menu | Add it to `models/_section.json`, build again, and check that the change is on `main`. |
-| A new field is missing | You didn't run `npm run build:json`, or didn't commit the result. |
-| You can't select the block's text on the page | The markers were lost. Use `moveInstrumentation`. |
-| The style doesn't change | Check that the option's `value` matches the class in your CSS. |
-| Linting fails on the JSON | Read the message. It names the field or rule that is wrong. |
+| The block is not in the **Add** menu | Add it to `models/_section.json`, build again, and check that the change is on `main`. |
+| A new field is missing | Run `npm run build:json` and commit the generated files. |
+| You cannot select the block's text on the page | The markers were lost. Use `moveInstrumentation`. |
+| The style does not change | Check that the option's `value` matches the class in your CSS. |
+| Linting fails on the JSON | The message identifies the invalid field or rule. |
 
 ## Next step
 
-[Build a block](../../c-build-and-publish/dev-standards/build-a-block.md)
+[Block development standard](../../c-build-and-publish/dev-standards/build-a-block.md)

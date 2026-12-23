@@ -1,11 +1,11 @@
 ---
 title: Adobe-managed CDN
 sidebar_position: 2
-description: Connect your domain to EDS in Cloud Manager, step by step.
+description: Domain, certificate, origin and rule configuration in Cloud Manager.
 tags: [CDN, Go-live]
 ---
 
-**Result:** your domain, certificate and EDS site are connected in Cloud Manager, and tested before visitors arrive.
+**Outcome:** your domain, certificate and EDS site are connected in Cloud Manager, and tested before launch.
 
 <Figure caption="The seven steps. Changing the DNS always comes last.">
 
@@ -13,7 +13,7 @@ tags: [CDN, Go-live]
 
 </Figure>
 
-## Before you start
+## Prerequisites
 
 - [ ] Your EDS site is listed in [Cloud Manager](https://my.cloudmanager.adobe.com/), under **Edge Delivery Sites**.
 - [ ] You have the **Business Owner** or **Deployment Manager** role. Adding a pipeline in step 5 needs **Deployment Manager**.
@@ -22,10 +22,10 @@ tags: [CDN, Go-live]
 
 | | Adobe-managed (DV) | Customer-managed (OV or EV) |
 |---|---|---|
-| **Proves** | You control the domain | Your company is real, too |
-| **Cost and renewal** | Free. Adobe renews it. | You buy it, install it and renew it |
+| **Proves** | You control the domain | The legal identity of the organisation as well |
+| **Cost and renewal** | Free, renewed by Adobe | Purchased, installed and renewed by the customer |
 | **Every subdomain at once** (`*.example.com`) | No | Yes |
-| **Choose it when** | Your company has no special rules | Your security team requires it |
+| **Recommended when** | No specific certificate policy applies | Required by security policy |
 
 ## 1. Add your domain
 
@@ -42,13 +42,13 @@ tags: [CDN, Go-live]
 4. Next to the domain, select **… > Verify**, and choose the certificate type.
 5. For an Adobe-managed certificate, Cloud Manager shows a DNS record. Ask your DNS team to add it, then select **Verify**.
 
-   :::warning[Is this domain already in use?]
-   Check with your DNS team exactly what the record does before they add it. Changing the main record of a domain that visitors already use sends them to the new site straight away.
+   :::warning[Domains already in use]
+   Check with your DNS team exactly what the record does before they add it. Changing the main record of a domain that visitors already use redirects them to the new site immediately.
    :::
 
 6. Repeat for each name. `example.com` and `www.example.com` are two separate domains.
 
-**You should see** a green tick and **Verified**. This can take from a few minutes to a few hours. With your own certificate, the domain is verified after step 2.
+**Expected result:** a green tick and **Verified**. Allow up to several hours. With a customer-managed certificate, the domain is verified after step 2.
 
 Keep the DNS record afterwards. Adobe needs it to renew the certificate.
 
@@ -57,7 +57,7 @@ Keep the DNS record afterwards. Adobe needs it to renew the certificate.
 1. Under **Services**, select **SSL Certificates**, then **Add SSL Certificate**.
 2. Choose the type:
    - **Adobe managed (DV):** enter a name, and select your verified domains.
-   - **Customer managed (OV/EV):** paste the certificate, private key and certificate chain. Don't include the certificate itself in the chain.
+   - **Customer managed (OV/EV):** paste the certificate, private key and certificate chain. Do not include the certificate itself in the chain.
 
    <Figure caption="An Adobe-managed certificate needs only a name and your verified domains.">
 
@@ -67,7 +67,7 @@ Keep the DNS record afterwards. Adobe needs it to renew the certificate.
 
 3. Select **Save**.
 
-**You should see** the certificate in the list as **Valid**. Allow a few days in your plan, in case there is a problem.
+**Expected result:** the certificate in the list as **Valid**. Allow a few days in your plan, in case there is a problem.
 
 The private key is a secret. Never send it by email or chat, or save it in the repository.
 
@@ -78,7 +78,7 @@ The private key is a secret. Never send it by email or chat, or save it in the r
 3. For **Origin**, choose **Sites** and select your EDS site. Then select the domain and the certificate.
 4. Select **Save**.
 
-**You should see** the status **Deployed**.
+**Expected result:** the status **Deployed**.
 
 ## 4. Turn on push invalidation
 
@@ -93,13 +93,13 @@ curl -X POST "https://admin.hlx.page/config/<org>/sites/<site>/cdn.json" \
   --data '{ "prod": { "host": "www.example.com", "type": "managed" } }'
 ```
 
-This replaces the CDN settings that are there now, so [save a copy first](../../../b-platform-setup/eds-configuration/site-settings.md#keep-a-record).
+This replaces the CDN settings that are there now, so [save a copy first](../../../b-platform-setup/eds-configuration/site-settings.md#maintain-a-configuration-record).
 
 Older projects keep these settings in a configuration sheet instead, as `cdn.prod.host` and `cdn.prod.type`.
 
 ## 5. Add rules (optional)
 
-You can start without rules. Add them later for redirects, security or headers.
+Rules for redirects, security and headers are optional and can be added at any time.
 
 1. In your repository, create a folder called `config`, with a file called `cdn.yaml`. This example sends `example.com` to `www.example.com`, blocks draft pages and adds a security header:
 
@@ -148,7 +148,7 @@ You can start without rules. Add them later for redirects, security or headers.
 
 2. Merge it to `main` through a pull request.
 3. In Cloud Manager, open **Pipelines** and select **Add Pipeline > Add Edge Delivery Pipeline**.
-4. Enter a name, and choose **Manual** so that nothing goes live by accident.
+4. Enter a name, and choose **Manual** to prevent unintended deployment.
 5. Select your repository, the `main` branch and the code location. `/` means the whole repository.
 6. Save it, then run it.
 
@@ -158,15 +158,15 @@ You can start without rules. Add them later for redirects, security or headers.
 
    </Figure>
 
-:::danger[These rules go straight to production]
+:::danger[Rules are deployed directly to production]
 EDS has no test stage for `cdn.yaml`. The rules apply to every domain connected to your EDS sites. To try a rule on one domain first, add a condition with `reqProperty: domain`.
 :::
 
-If **Add Edge Delivery Pipeline** is greyed out, you need at least one EDS site with a mapped domain. Adobe has offered this feature gradually, so ask Adobe if you can't see it.
+If **Add Edge Delivery Pipeline** is greyed out, you need at least one EDS site with a mapped domain. Adobe has offered this feature gradually, so ask Adobe if you cannot see it.
 
-## 6. Test before you change the DNS
+## 6. Test before the DNS change
 
-You can test the CDN while visitors still use the old site:
+The CDN can be tested while the existing site remains live:
 
 ```bash
 curl -svo /dev/null https://www.example.com --resolve www.example.com:443:151.101.3.10
@@ -174,29 +174,29 @@ curl -svo /dev/null https://www.example.com --resolve www.example.com:443:151.10
 
 This sends one request to Adobe's CDN, whatever your DNS says. The address is from [Adobe's guide](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/implementing/using-cloud-manager/domain-mappings/add-domain-mapping), so check there that it is still current.
 
-**You should see** `HTTP/2 200`, or a redirect you expect, and no certificate error. Then complete [Test the CDN](./test-the-cdn.md).
+**Expected result:** `HTTP/2 200`, or a redirect you expect, and no certificate error. Then complete [CDN validation](./test-the-cdn.md).
 
 ## 7. Point the DNS to the CDN
 
-This is the launch itself, so do it as part of [Launch day](../launch-day.md).
+Perform this step as part of [Launch plan](../launch-day.md).
 
 | Your address | Record |
 |---|---|
 | `www.example.com` | `CNAME` to `cdn.adobeaemcloud.com` |
 | `example.com` | `A` records to the addresses in [Adobe's guide](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/implementing/using-cloud-manager/custom-domain-names/add-custom-domain-name) |
 
-Always finish step 3 first. If DNS points to a CDN that doesn't know your domain, visitors see an error.
+Always finish step 3 first. If DNS points to a CDN that does not know your domain, visitors see an error.
 
-## If something is wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Symptom | Resolution |
 |---|---|
-| The domain isn't verified | Compare the DNS record with Cloud Manager, letter by letter. Then wait, and select **Verify** again. |
-| No domains to choose for the certificate | The domain must be verified first. Go back to step 1. |
-| "Too many certificates" | The free certificate supplier limits repeat requests. Wait seven days, and don't delete and add it again. |
+| The domain is not verified | Compare the DNS record with Cloud Manager, exactly. Allow time for propagation, then select **Verify** again. |
+| No domains to choose for the certificate | The domain must be verified first. Return to step 1. |
+| "Too many certificates" | The free certificate supplier limits repeat requests. Wait seven days, and do not delete and add it again. |
 | The pipeline fails at **Validation** | Check the spaces at the start of each line in `cdn.yaml`. Use spaces, not tabs. |
 | A new rule broke the site | Revert the change on `main`, then run the pipeline again. |
 
 ## Next step
 
-[Test the CDN](./test-the-cdn.md)
+[CDN validation](./test-the-cdn.md)

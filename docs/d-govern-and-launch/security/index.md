@@ -1,7 +1,7 @@
 ---
-title: 14. Security
+title: 15. Security
 sidebar_position: 2
-description: Protect the code, the site and visitors' personal information.
+description: Protection of code, site access and personal data.
 sidebar_custom_props:
   summary: Secrets, privacy
 tags: [Security]
@@ -9,13 +9,13 @@ tags: [Security]
 
 import DocCardList from '@theme/DocCardList';
 
-EDS has no server or database of your own to attack. The main risks are what you put in the repository, who has access, and which third-party code runs on your pages.
+EDS sites have no customer-managed server or database. The principal risks are exposed secrets, excessive access and third-party code.
 
-:::note[Your organisation's rules come first]
-These pages describe good practice for EDS. Ask your security and privacy teams what else you must do, such as penetration tests, supplier checks or record keeping.
+:::note[Organisational policy takes precedence]
+These pages describe good practice for EDS. Confirm additional requirements, such as penetration tests and supplier assessments, with the security and privacy teams.
 :::
 
-**Who does this:** the tech lead, with your security and privacy teams.
+**Responsibility:** the tech lead, with your security and privacy teams.
 
 ## Topics in this section
 

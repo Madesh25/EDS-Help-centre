@@ -1,11 +1,11 @@
 ---
 title: Repository layout
 sidebar_position: 2
-description: What each folder and file is for, and which ones to leave alone.
+description: Purpose of each folder and file, and files that must not be edited.
 tags: [Repository, Blocks]
 ---
 
-Both boilerplates share the same basic layout. Universal Editor projects add files that describe the fields authors fill in.
+Both boilerplates share a common structure. Universal Editor projects include additional field definition files.
 
 <Figure caption="What you edit, what you leave alone, and what only Universal Editor projects have.">
 
@@ -15,7 +15,7 @@ Both boilerplates share the same basic layout. Universal Editor projects add fil
 
 ## Folders and files
 
-| Folder or file | What it holds |
+| Folder or file | Contents |
 |---|---|
 | `blocks/<name>/` | One folder per block: `<name>.js` builds the markup and `<name>.css` styles it. |
 | `scripts/aem.js` | The core EDS library. **Do not edit.** |
@@ -38,7 +38,7 @@ Analytics, tag managers and chat widgets must load after the page is ready. The 
 | Document-based | `scripts/consented.js` | After `scripts/consent-check.js` confirms the visitor's consent |
 
 :::note[Replace the sample consent check]
-`consent-check.js` is only a stand-in: it declines consent by default. Connect it to your real consent tool before launch. Older document-based projects may still use `delayed.js`.
+`consent-check.js` is a placeholder that declines consent by default. Integrate the production consent management platform before launch. Older document-based projects may still use `delayed.js`.
 :::
 
 ### Universal Editor projects only
@@ -51,11 +51,11 @@ Analytics, tag managers and chat widgets must load after the page is ready. The 
 
 After changing a model, run `npm run build:json`. The boilerplate also does this when you commit a changed model file.
 
-:::danger[Leave aem.js alone]
-`scripts/aem.js` is replaced when you upgrade, so your changes would be lost. Put site-wide code in `scripts/scripts.js` instead.
+:::danger[Do not modify aem.js]
+`scripts/aem.js` is replaced during upgrades, and local changes are lost. Put site-wide code in `scripts/scripts.js` instead.
 :::
 
-## What visitors can see
+## Public file access
 
 EDS can serve any file in the repository to the public, unless `.hlxignore` excludes it.
 
@@ -63,7 +63,7 @@ EDS can serve any file in the repository to the public, unless `.hlxignore` excl
 - Add internal notes, test files and tool configuration to `.hlxignore`.
 - Optimise every image and icon before you commit it.
 
-Keep the lines that came with the boilerplate and add your own below them. For example, to exclude local test pages and internal notes:
+Retain the boilerplate entries and add project entries below them. For example, to exclude local test pages and internal notes:
 
 ```text title=".hlxignore"
 drafts/*

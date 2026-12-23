@@ -1,14 +1,14 @@
 ---
-title: "Step 4: Build a block"
+title: "4. Block development"
 sidebar_position: 5
-description: Create a small "notice" component and test it before any author uses it.
+description: Implementation and local testing of a sample block.
 tags: [Getting started, Blocks, AEM CLI]
 ---
 
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
-**Result:** a "notice" block that shows a message in a coloured box, with a second "warning" style.
+**Outcome:** a notice block that displays a highlighted message, with a warning variant.
 
 <Figure caption="The finished notice block, in its normal and warning styles.">
 
@@ -16,9 +16,9 @@ import TabItem from '@theme/TabItem';
 
 </Figure>
 
-## Create a branch
+## Create a feature branch
 
-Never work directly on `main`. Stop the local server with `Ctrl + C`, then run:
+Direct commits to `main` are not permitted. Stop the local server, then run:
 
 ```bash
 git checkout -b notice-block
@@ -26,10 +26,10 @@ git checkout -b notice-block
 
 ## Create a test page
 
-You can test a block before anyone writes content for it.
+Local test pages allow a block to be tested before content exists.
 
-1. Create a folder called `drafts` in the project.
-2. Inside it, create this file. It copies the simple HTML that EDS sends for a page: each block is a `div`, with a `div` for each row and another for each cell.
+1. Create a `drafts` folder in the project.
+2. Create the following file. It reproduces the HTML that EDS delivers: each block is a `div`, with a `div` for each row and another for each cell.
 
    ```html title="drafts/notice.plain.html"
    <div>
@@ -58,20 +58,20 @@ You can test a block before anyone writes content for it.
    </div>
    ```
 
-3. Open `.gitignore` and add `drafts/` on a new line, so that test pages stay on your computer.
+3. Open `.gitignore` and add `drafts/` on a new line to exclude test pages from the repository.
 4. Start the server with your test folder:
 
    ```bash
    aem up --html-folder drafts
    ```
 
-5. Open `http://localhost:3000/drafts/notice`. You see plain text, because the block has no code yet.
+5. Open `http://localhost:3000/drafts/notice`. The page displays unstyled text, because the block has no code.
 
-The last notice on the page is empty on purpose. Authors sometimes leave a block empty, so your code must cope.
+The last notice is empty by design. Blocks must handle missing content.
 
-## Write the JavaScript
+## Implement the JavaScript
 
-Create a folder called `notice` inside `blocks`, then create this file. EDS calls `decorate` once for every notice on the page.
+Create `blocks/notice/notice.js`. EDS calls `decorate` once for each instance of the block.
 
 ```js title="blocks/notice/notice.js"
 /**
@@ -98,7 +98,7 @@ export default function decorate(block) {
 }
 ```
 
-## Write the CSS
+## Implement the CSS
 
 ```css title="blocks/notice/notice.css"
 .notice .notice-content {
@@ -114,32 +114,32 @@ export default function decorate(block) {
 }
 ```
 
-Two rules to remember:
+Conventions:
 
-- Start every selector with the block's name, so that your styles can't affect other blocks.
-- Extra words in the block's name become extra classes. **Notice (warning)** becomes `class="notice warning"`. This is called a variant.
+- Start every selector with the block's name, to prevent side effects on other blocks.
+- Options in brackets after the block name become CSS classes. **Notice (warning)** becomes `class="notice warning"`. These options are called variants.
 
-## Look at the result
+## Verify the output
 
-Go back to `http://localhost:3000/drafts/notice`. You should see:
+Reload `http://localhost:3000/drafts/notice` and confirm:
 
 - [ ] one green box and one orange box
 - [ ] nothing for the empty notice
-- [ ] no red errors in the browser's console. Press `F12` to open it.
+- [ ] no errors in the browser console
 
-## Let authors use it
+## Enable the block for authors
 
 <Tabs groupId="authoring">
 <TabItem value="documents" label="Document-based" default>
 
-There is nothing more to do. Authors add a table whose first row says **Notice**, and EDS finds your code by name.
+No further configuration is required. Authors add a table with **Notice** in the first row, and EDS resolves the code by name.
 
 </TabItem>
 <TabItem value="universal-editor" label="Universal Editor">
 
-Universal Editor needs to know which fields to show authors.
+Universal Editor requires a definition of the authoring fields.
 
-1. Create this file:
+1. Create the following file:
 
    ```json title="blocks/notice/_notice.json"
    {
@@ -178,31 +178,31 @@ Universal Editor needs to know which fields to show authors.
    }
    ```
 
-2. Open `models/_section.json`. In the `filters` part, add `"notice"` to the end of the `components` list. This lets authors place the block in a section. Put a comma after the item before it.
+2. Open `models/_section.json`. In the `filters` part, add `"notice"` to the end of the `components` list. This allows the block to be added to a section.
 3. Build the combined files:
 
    ```bash
    npm run build:json
    ```
 
-To let authors choose the warning style, and to keep the text editable on the page, continue with [Universal Editor fields](../b-platform-setup/aem-author-setup/universal-editor-fields.md) when you finish this guide.
+To let authors choose the warning style, and to keep the text editable on the page, continue with [Universal Editor fields](../b-platform-setup/aem-author-setup/universal-editor-fields.md) after completing the quick start.
 
 </TabItem>
 </Tabs>
 
-## Check your code
+## Run linting
 
 ```bash
 npm run lint
 ```
 
-It should finish without errors. If it lists any, `npm run lint:fix` corrects many of them.
+The command must complete without errors. `npm run lint:fix` corrects many issues automatically.
 
-## If something is wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Symptom | Resolution |
 |---|---|
-| Still plain text | The folder, file and class names must all be exactly `notice`. |
-| A red error in the console | Compare your JavaScript with the example, line by line. |
+| The block remains unstyled | The folder, file and class names must all be exactly `notice`. |
+| A console error | Compare the JavaScript with the sample. |
 | Page not found at `/drafts/notice` | Start the server with `--html-folder drafts`, and check the file ends in `.plain.html`. |
-| Styles don't change | Save the file, then refresh with `Ctrl + F5`. |
+| Styles do not change | Save the file, then refresh with `Ctrl + F5`. |

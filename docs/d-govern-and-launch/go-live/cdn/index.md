@@ -1,29 +1,29 @@
 ---
-title: Set up the CDN
+title: CDN configuration
 sidebar_position: 2
-description: What a CDN does, how it works with EDS, and which page to follow.
+description: CDN concepts, integration with EDS and configuration procedures.
 tags: [CDN, Go-live]
 ---
 
 import DocCardList from '@theme/DocCardList';
 
-A **CDN** (content delivery network) is a group of servers around the world that keep copies of your pages. Visitors get the copy that is closest to them.
+A **CDN** (content delivery network) is a distributed network of servers that cache pages close to visitors.
 
-You need one for your own domain, for three reasons:
+A CDN is required for the production domain. It provides:
 
-- **Speed:** pages travel a shorter distance.
-- **Reliability:** most visits never reach the origin, so busy days cause less trouble.
-- **Control:** it is where you add the certificate, redirects and security rules.
+- **Performance:** content is served from the nearest location.
+- **Reliability:** caching reduces load on the origin during traffic peaks.
+- **Control:** certificates, redirects and security rules are managed at the edge.
 
 ## How it works
 
 <Figure caption="What happens when someone opens a page.">
 
-![One, the visitor asks for www.example.com. Two, DNS finds the nearest CDN location. Three, that location checks for a fresh copy, and sends it straight away if it has one. Four, if not, it fetches the page from the EDS live site and keeps a copy.](./img/request-flow.svg)
+![One, the visitor asks for www.example.com. Two, DNS finds the nearest CDN location. Three, that location checks for a fresh copy, and sends it immediately if it has one. Four, if not, it fetches the page from the EDS live site and keeps a copy.](./img/request-flow.svg)
 
 </Figure>
 
-| Word | Meaning |
+| Term | Meaning |
 |---|---|
 | **PoP** (point of presence) | One of the CDN's locations |
 | **Origin** | Where the CDN fetches pages from. For EDS, it is `main--<site>--<org>.aem.live` |
@@ -34,12 +34,12 @@ You need one for your own domain, for three reasons:
 In EDS addresses, `<site>` is usually your repository's name, and `<org>` is its GitHub owner.
 
 :::note[No Dispatcher for EDS pages]
-If you know AEM, you may expect a Dispatcher between the CDN and the origin. Only AEM Publish uses one. EDS pages don't.
+The Dispatcher applies to AEM Publish only. EDS pages are delivered without one.
 :::
 
-## How published changes appear
+## Cache invalidation
 
-The CDN would keep an old copy until its TTL ends. To avoid that, EDS tells the CDN to delete the copy when someone publishes. This is called **push invalidation**.
+When content is published, EDS instructs the CDN to remove the cached copy. This is called **push invalidation**. Without it, outdated content remains until its TTL expires.
 
 <Figure caption="Publishing a page clears the CDN's old copy.">
 
@@ -47,12 +47,12 @@ The CDN would keep an old copy until its TTL ends. To avoid that, EDS tells the 
 
 </Figure>
 
-## Follow these pages in order
+## Procedure
 
-1. [Choose a CDN](./choose-a-cdn.md).
+1. Complete the [CDN selection](./choose-a-cdn.md).
 2. Set it up: [Adobe-managed](./adobe-managed-cdn.md), or [Cloudflare](./cloudflare.md) and then [Cloudflare protection and caching](./cloudflare-protection-and-caching.md).
-3. [Test the CDN](./test-the-cdn.md) before you send visitors to it.
+3. [CDN validation](./test-the-cdn.md) before launch.
 
-**Who does this:** the network team, with a developer. Allow at least two weeks, because certificates and DNS changes often need approval.
+**Responsibility:** the network team, with a developer. Allow at least two weeks, because certificates and DNS changes often need approval.
 
 <DocCardList />

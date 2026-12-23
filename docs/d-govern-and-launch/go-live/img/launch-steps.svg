@@ -27,19 +27,19 @@
 <rect x="513.0" y="56" width="138.3" height="110" rx="9" fill="#fdf2e8" stroke="#c57a2c" stroke-width="1.8"/>
 <text x="582.15" y="98.5" font-size="15" fill="#8f5313" text-anchor="middle" font-weight="700">Decide</text>
 <text x="582.15" y="118.5" font-size="13.5" fill="#46554c" text-anchor="middle">go, or</text>
-<text x="582.15" y="136.5" font-size="13.5" fill="#46554c" text-anchor="middle">not yet</text>
+<text x="582.15" y="136.5" font-size="13.5" fill="#46554c" text-anchor="middle">no-go</text>
 <circle cx="582.2" cy="32" r="15" fill="#14663b"/>
 <text x="582.2" y="37.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">4</text>
 <polyline points="651.3,111 673.3,111" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
 <rect x="677.3" y="56" width="138.3" height="110" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
-<text x="746.4499999999999" y="98.5" font-size="15" fill="#1f5290" text-anchor="middle" font-weight="700">Switch</text>
+<text x="746.4499999999999" y="98.5" font-size="15" fill="#1f5290" text-anchor="middle" font-weight="700">Cutover</text>
 <text x="746.4499999999999" y="118.5" font-size="13.5" fill="#46554c" text-anchor="middle">DNS to the</text>
 <text x="746.4499999999999" y="136.5" font-size="13.5" fill="#46554c" text-anchor="middle">new site</text>
 <circle cx="746.5" cy="32" r="15" fill="#14663b"/>
 <text x="746.5" y="37.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">5</text>
 <polyline points="815.6,111 837.6,111" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
 <rect x="841.7" y="56" width="138.3" height="110" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
-<text x="910.85" y="98.5" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Watch</text>
+<text x="910.85" y="98.5" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Monitor</text>
 <text x="910.85" y="118.5" font-size="13.5" fill="#fff" text-anchor="middle">test, fix</text>
 <text x="910.85" y="136.5" font-size="13.5" fill="#fff" text-anchor="middle">and support</text>
 <circle cx="910.9" cy="32" r="15" fill="#14663b"/>

@@ -1,23 +1,23 @@
 ---
 title: Create the repository
 sidebar_position: 1
-description: Start from the Adobe boilerplate that matches your authoring approach.
+description: Boilerplate selection and repository creation.
 tags: [Repository, Boilerplate]
 ---
 
-Start every project from an Adobe boilerplate. It includes the core library, a set of common blocks and the linting setup.
+All projects start from an Adobe boilerplate, which includes the core library, a set of common blocks and the linting setup.
 
-<Figure caption="The five steps, from boilerplate to a working copy on your computer.">
+<Figure caption="The five steps, from boilerplate to a local working copy.">
 
 ![Choose the boilerplate, use the template, wait for the clean-up workflow, clone and install, then check that linting passes](./img/create-steps.svg)
 
 </Figure>
 
-## Before you start
+## Prerequisites
 
-- Decide how authors will work: documents or Universal Editor. See [Choose an authoring approach](../../a-foundation/solution-overview/authoring-approach.md).
-- Make sure you can create repositories in your GitHub organisation.
-- Choose a short repository name in lower-case letters, digits and hyphens. It becomes part of every preview URL.
+- The authoring approach is agreed. See [Choose an authoring approach](../../a-foundation/solution-overview/authoring-approach.md).
+- You have permission to create repositories in the GitHub organisation.
+- The repository name is agreed. Use a short name with lower-case letters, digits and hyphens, because it forms part of every preview URL.
 
 ## Choose the boilerplate
 
@@ -26,18 +26,20 @@ Start every project from an Adobe boilerplate. It includes the core library, a s
 | Document-based (Document Authoring, Google Docs, Word or SharePoint) | [`adobe/aem-boilerplate`](https://github.com/adobe/aem-boilerplate) |
 | Universal Editor (AEM Sites as a Cloud Service) | [`adobe-rnd/aem-boilerplate-xwalk`](https://github.com/adobe-rnd/aem-boilerplate-xwalk) |
 
-:::warning[Choose carefully]
-The two boilerplates have different files and content models. Moving from one to the other later means reworking your blocks.
+:::warning[Boilerplate selection]
+The boilerplates use different files and content models. Changing the boilerplate later requires blocks to be reworked.
 :::
 
-## Steps
+## Procedure
+
+These steps apply to GitHub. For Azure Repos, see [CI/CD with Azure DevOps](../../c-build-and-publish/ci-cd/azure-devops.md).
 
 1. Open the boilerplate on GitHub and sign in.
 2. Select **Use this template**, then **Create a new repository**.
 3. Choose your organisation as the owner and enter the repository name.
 4. Create the repository.
-5. Open the **Actions** tab and wait for the clean-up workflow to finish. It removes files you don't need and fills in your repository name.
-6. Clone the repository to your computer:
+5. Open the **Actions** tab and wait for the clean-up workflow to finish. It removes template files and sets the repository name.
+6. Clone the repository:
 
    ```bash
    git clone https://github.com/<owner>/<repo>.git
@@ -51,7 +53,7 @@ The two boilerplates have different files and content models. Moving from one to
 
 </Figure>
 
-## Check it worked
+## Verification
 
 - The repository has `blocks`, `scripts` and `styles` folders.
 - `npm run lint` finishes without errors.

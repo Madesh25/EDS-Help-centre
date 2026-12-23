@@ -25,31 +25,33 @@ To use another host, set `SITE_URL` and `BASE_URL` when you build.
 
 One pull request each, in this order. The highest-risk sections come first.
 
-- [x] Site and 20-section outline
+- [x] Site and 21-section outline
 - [x] 5. Code repository
-- [x] Start here: an end-to-end guide for newcomers
+- [x] Getting started: an end-to-end quick start
 - [x] 1. Document control
 - [x] 2. Solution overview
 - [x] 4. Prerequisites
 - [x] 6. Repo link
-- [x] 10. Release
-- [x] 12. Publishing
+- [x] 11. Release
+- [x] 13. Publishing
 - [x] 7. EDS configuration
 - [x] 8. AEM author setup
 - [x] 9. Dev standards
-- [x] 11. Content authoring
-- [x] 13–16. SEO, Security, Go-live, Monitoring
-- [x] 17–19. Incidents, Change control, Training
-- [x] 3 and 20. Roles, Appendices
+- [x] 12. Content authoring
+- [x] 14–17. SEO, Security, Go-live, Monitoring
+- [x] 18–20. Incidents, Change control, Training
+- [x] 3 and 21. Roles, Appendices
+- [x] 10. CI/CD, for GitHub and Azure DevOps
 
 ### Before you rely on this SOP
 
 The Word SOP doesn't cover these points, so the pages contain suggestions. Confirm or replace them:
 
-- **12. Publishing:** who approves each type of content
-- **14. Security:** headers, consent rules and access reviews, with the security and privacy teams
-- **15. Go-live:** who decides, and what would make you go back
-- **17. Incidents:** severity levels, response times and the Adobe support route
-- **18. Change control:** who approves each type of change, and quiet periods
+- **10. CI/CD:** the Azure DevOps procedures, on the project's own Cloud Manager program and Azure DevOps organisation
+- **13. Publishing:** who approves each type of content
+- **15. Security:** headers, consent rules and access reviews, with the security and privacy teams
+- **16. Go-live:** who decides, and what would make you go back
+- **18. Incidents:** severity levels, response times and the Adobe support route
+- **19. Change control:** who approves each type of change, and quiet periods
 
 Also follow the steps once on a real EDS site, and correct any button names that differ.

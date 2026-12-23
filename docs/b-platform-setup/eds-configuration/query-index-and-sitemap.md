@@ -1,7 +1,7 @@
 ---
 title: Query index and sitemap
 sidebar_position: 5
-description: Give your blocks and search engines an up-to-date list of pages.
+description: Configuration of the page index and XML sitemap.
 toc_max_heading_level: 2
 tags: [Query index, Sitemap, SEO]
 ---
@@ -82,7 +82,7 @@ The boilerplate has a file called `helix-query.yaml` in its top folder.
            value: parseTimestamp(headers["last-modified"], "ddd, DD MMM YYYY hh:mm:ss GMT")
    ```
 
-2. To test it, run `aem up --print-index`, open a page and read what the terminal prints.
+2. To test the configuration, run `aem up --print-index`, open a page and review the terminal output.
 3. Merge the file to `main` through a pull request.
 4. Open the Index Admin tool at [tools.aem.live](https://tools.aem.live/) and select **Reindex**.
 
@@ -91,17 +91,17 @@ If your site keeps its index in the configuration service, the file is ignored. 
 </TabItem>
 </Tabs>
 
-What the settings mean:
+Settings:
 
 - **Include** and **exclude** choose which pages are listed.
 - **Properties** are the details kept for each page. **Select** finds an element in the page's HTML, and **value** says what to take from it.
 - Keep `robots`. The sitemap needs it to leave out pages marked `noindex`.
 
-Every time you change these settings, reindex the site.
+Reindex the site after each configuration change.
 
 ## Set up the sitemap
 
-A **sitemap** tells search engines which pages exist. Without any setup, EDS makes one that lists your published pages. Set it up yourself when you want to build it from your own index, or when you have several languages.
+A **sitemap** tells search engines which pages exist. Without any setup, EDS makes one that lists your published pages. Custom configuration is required to use a specific index or to support several languages.
 
 - **Document-based:** use the sitemap settings at [tools.aem.live](https://tools.aem.live/).
 - **Universal Editor:** edit `helix-sitemap.yaml` in the repository and merge it to `main`.
@@ -124,31 +124,31 @@ sitemaps:
 
 Publish a page afterwards, so that the sitemap is rebuilt.
 
-## Leave a page out
+## Exclude a page
 
-| You want to | Do this |
+| Requirement | Action |
 |---|---|
 | Hide a page from search engines | Set `Robots` to `noindex` in its metadata, then publish the page |
 | Leave a page out of listings as well | Add its path to **exclude** in the index settings, then reindex |
 
-Neither one makes a page private. Anyone with the address can still open it.
+Neither option restricts access to the page.
 
-## Check it worked
+## Verification
 
 - [ ] `/query-index.json` lists your published pages, with titles and descriptions.
-- [ ] It doesn't list `nav`, `footer`, fragments or drafts.
-- [ ] `/sitemap.xml` opens, and its addresses start with your own domain.
+- [ ] It does not list `nav`, `footer`, fragments or drafts.
+- [ ] `/sitemap.xml` opens, and its addresses start with the production domain.
 
-## If something is wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Symptom | Resolution |
 |---|---|
-| `query-index.json` isn't found | Check that the index is saved in the Index Admin tool or, for a file, that it is on `main`. Then reindex. |
-| A page is missing | Check that it is published, and that **exclude** doesn't match it. Then publish it again. |
-| A property is empty | Open the page's source with `Ctrl + U` and check that the element in **select** is there. Your JavaScript hasn't run when EDS reads the page. |
-| You changed the properties but old pages didn't update | Select **Reindex** in the Index Admin tool. |
+| `query-index.json` is not found | Check that the index is saved in the Index Admin tool or, for a file, that it is on `main`. Then reindex. |
+| A page is missing | Check that it is published, and that **exclude** does not match it. Then publish it again. |
+| A property is empty | Open the page's source with `Ctrl + U` and check that the element in **select** is there. Your JavaScript has not run when EDS reads the page. |
+| You changed the properties but old pages did not update | Select **Reindex** in the Index Admin tool. |
 | The list stops early | EDS sends 1,000 rows at a time unless you ask for more. Your block must request the rest, for example with `?offset=1000&limit=1000`. |
 
-## Learn more
+## References
 
 - [Indexing](https://www.aem.live/developer/indexing) and [Sitemaps](https://www.aem.live/developer/sitemap), in Adobe's documentation

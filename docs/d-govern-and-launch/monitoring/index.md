@@ -1,7 +1,7 @@
 ---
-title: 16. Monitoring
+title: 17. Monitoring
 sidebar_position: 4
-description: Watch the live site, and measure what visitors do.
+description: Availability, performance and visitor analytics.
 sidebar_custom_props:
   summary: Real users, analytics
 tags: [Monitoring]
@@ -9,14 +9,14 @@ tags: [Monitoring]
 
 import DocCardList from '@theme/DocCardList';
 
-Monitoring answers two questions: **is the site working**, and **is it doing its job?** Set it up before the launch, so that you have something to compare with.
+Monitoring covers availability, performance and business outcomes. Configure it before launch to establish a baseline.
 
-| Question | Where to look | Who looks |
+| Area | Source | Owner |
 |---|---|---|
-| Can visitors open the site? | Uptime monitor | Support team |
-| Is it fast for real visitors? | Core Web Vitals | Developer |
-| Are there broken pages or errors? | "Not found" reports, Search Console | Author, developer |
-| What do visitors do? | Analytics | Analyst |
+| Availability | Uptime monitor | Support team |
+| Real-user performance | Core Web Vitals | Developer |
+| Broken pages and errors | "Not found" reports, Search Console | Author, developer |
+| Visitor behaviour | Analytics | Analyst |
 
 ## Topics in this section
 
@@ -24,7 +24,7 @@ Monitoring answers two questions: **is the site working**, and **is it doing its
 
 ## Section checklist
 
-- [ ] Someone is alerted when the site is down.
+- [ ] Outage alerts are configured and tested.
 - [ ] Every check has a named owner and a date.
 - [ ] Tracking matches the tracking plan.
 - [ ] Results are reviewed every month, and lead to action.
