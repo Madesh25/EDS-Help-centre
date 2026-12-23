@@ -4,14 +4,14 @@
 <defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
 <rect width="1000" height="330" rx="12" fill="#fff"/>
 <rect x="20" y="40" width="220" height="90" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
-<text x="130.0" y="82.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">GitHub repository</text>
+<text x="130.0" y="82.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Code repository</text>
 <text x="130.0" y="102.0" font-size="13.5" fill="#46554c" text-anchor="middle">your site&#x27;s code</text>
 <rect x="20" y="200" width="220" height="90" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
 <text x="130.0" y="233.0" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">Content source</text>
 <text x="130.0" y="253.0" font-size="13.5" fill="#46554c" text-anchor="middle">document folder</text>
 <text x="130.0" y="271.0" font-size="13.5" fill="#46554c" text-anchor="middle">or AEM author</text>
 <rect x="330" y="40" width="220" height="90" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
-<text x="440.0" y="82.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">AEM Code Sync</text>
+<text x="440.0" y="82.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Code sync</text>
 <text x="440.0" y="102.0" font-size="13.5" fill="#46554c" text-anchor="middle">runs on every push</text>
 <rect x="330" y="200" width="220" height="90" rx="9" fill="#fdf2e8" stroke="#c57a2c" stroke-width="1.8"/>
 <text x="440.0" y="233.0" font-size="16" fill="#8f5313" text-anchor="middle" font-weight="700">Site configuration</text>

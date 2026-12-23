@@ -31,7 +31,7 @@ Verify the connection before development starts.
 | Symptom | Likely cause | Resolution |
 |---|---|---|
 | Page not found (404) | The page has not been previewed, or the path is wrong | Preview the page and check the address. |
-| Text without styling | The code has not reached EDS | Check that AEM Code Sync has access to the repository, then push a small change. |
+| Text without styling | The code has not reached EDS | **GitHub:** check that AEM Code Sync has access to the repository, then push a commit. **Azure DevOps:** see [Troubleshooting](../../c-build-and-publish/ci-cd/azure-devops.md#troubleshooting). |
 | Styling without content, or Adobe's sample content | The content source is wrong | Check the address in [Connect the content source](./connect-the-content-source.md). |
 | Header or footer is empty | The navigation or footer page has not been previewed | Preview `/nav` and `/footer`. |
 | The branch address does not open | The name is too long or has characters that are not allowed | See [Branch naming](../code-repository/branches.md#branch-naming). |

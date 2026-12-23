@@ -31,7 +31,7 @@ A CDN is required for the production domain. It provides:
 | **TTL** (time to live) | How long a copy stays fresh |
 | **Purge** | Delete a stored copy before its time is up |
 
-In EDS addresses, `<site>` is usually your repository's name, and `<org>` is its GitHub owner.
+In EDS addresses, `<org>` and `<site>` are the names in the EDS configuration. On GitHub, they are normally the repository owner and name.
 
 :::note[No Dispatcher for EDS pages]
 The Dispatcher applies to AEM Publish only. EDS pages are delivered without one.

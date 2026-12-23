@@ -68,7 +68,7 @@ Rollback procedure:
 | Symptom | Resolution |
 |---|---|
 | The change is on `.aem.live` but not on your domain | Your CDN still has the old copy. Check that push invalidation is set up, then clear the CDN's cache for that address. |
-| The change is on neither | Check that the pull request was merged into `main`, and that AEM Code Sync still has access to the repository. |
+| The change is on neither | Check that the pull request was merged into `main`, and that code synchronisation is active. |
 | The new block shows as plain text | The code is not live, or the block's name does not match its folder. |
 | Older pages display incorrectly | The change is not backward compatible. Roll back the code. |
 | The page is right on preview but old on live | It was previewed but not published. |

@@ -71,12 +71,28 @@ The block is not available to authors until its field definitions are on `main`.
 
 ## Open a pull request
 
+<Tabs groupId="ci-platform">
+<TabItem value="azure" label="Azure DevOps" default>
+
+1. In Azure DevOps, open **Repos > Pull requests** and select **New pull request**.
+2. Select the `notice-block` branch as the source and `main` as the target.
+3. Describe the change, and include a preview URL that demonstrates it, or the screenshot.
+4. Assign a reviewer and create the pull request.
+5. Wait for build validation to succeed.
+6. After approval, select **Complete**, then select the option to delete the source branch.
+
+</TabItem>
+<TabItem value="github" label="GitHub">
+
 1. In the GitHub repository, select **Compare & pull request**.
 2. Describe the change and its purpose.
 3. Include a preview URL that demonstrates the change, or the screenshot.
 4. Create the pull request and wait for the automated checks to pass.
 5. Assign a reviewer.
 6. After approval, select **Merge pull request**, then **Delete branch**.
+
+</TabItem>
+</Tabs>
 
 :::warning[Merging releases your code]
 All code on `main` is live. Every merge requires a completed review.
@@ -98,4 +114,4 @@ git pull
 |---|---|
 | The branch address does not open | Confirm that the branch was pushed, and that the branch, repository and owner in the URL are correct. |
 | The build check fails | Review the check output, run `npm run lint` locally, correct the errors and push again. |
-| The merge is blocked | An approval or status check is outstanding. See [Protect main](../b-platform-setup/code-repository/branches.md#protect-main). |
+| The merge is blocked | An approval or status check is outstanding. On GitHub, see [Protect main](../b-platform-setup/code-repository/branches.md#protect-main). In Azure DevOps, see [Configure branch policies](../c-build-and-publish/ci-cd/azure-devops.md#3-configure-branch-policies). |

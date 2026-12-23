@@ -11,7 +11,7 @@ tags: [Getting started, AEM CLI]
 
 | Account | Purpose | Provisioning |
 |---|---|---|
-| GitHub | Source control and code review | [github.com](https://github.com/), with membership of the project organisation |
+| Azure DevOps or GitHub | Source control, code review and CI/CD | Access to the project in [Azure DevOps](https://dev.azure.com/), or membership of the [GitHub](https://github.com/) organisation |
 | Adobe | Content authoring and site administration | [adobe.com](https://www.adobe.com/), or corporate single sign-on |
 | AEM as a Cloud Service author access | Universal Editor projects | AEM administrator |
 

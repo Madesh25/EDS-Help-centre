@@ -18,9 +18,11 @@ The content source is the location from which EDS reads pages. Follow the proced
 
 1. [Install AEM Code Sync](./install-aem-code-sync.md) on the repository.
 2. Open [da.live/start](https://da.live/start) and sign in with your Adobe account.
-3. Paste the full address of your GitHub repository and continue.
+3. Paste the full address of the GitHub repository or mirror and continue.
 4. Select the demo content if sample pages are required.
 5. Open the `index` page, use the paper plane button, then **Preview**.
+
+These steps require a GitHub repository or mirror. Where Azure DevOps is connected through Cloud Manager, set the Document Authoring folder as the content source at [tools.aem.live](https://tools.aem.live/) instead.
 
 **SharePoint or Google Drive:**
 
@@ -32,7 +34,9 @@ New document-based projects keep this setting in the configuration service. Olde
 
 ## Universal Editor
 
-Do these steps **before** you install AEM Code Sync.
+These steps apply to GitHub repositories and mirrors. Complete them **before** installing AEM Code Sync.
+
+Where Azure DevOps is connected through Cloud Manager, set the same URL, type and suffix in the site configuration at [tools.aem.live](https://tools.aem.live/) instead.
 
 1. Open `fstab.yaml` in the repository.
 2. Replace the sample address with your own AEM author environment, repository owner and repository name:

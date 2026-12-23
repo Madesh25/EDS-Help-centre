@@ -11,16 +11,16 @@
 <text x="105" y="39.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">1</text>
 <polyline points="190,115 212,115" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
 <rect x="216" y="60" width="170" height="110" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
-<text x="301.0" y="103.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Use template</text>
-<text x="301.0" y="123.0" font-size="13.5" fill="#46554c" text-anchor="middle">to create your own</text>
-<text x="301.0" y="141.0" font-size="13.5" fill="#46554c" text-anchor="middle">repository</text>
+<text x="301.0" y="103.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Create</text>
+<text x="301.0" y="123.0" font-size="13.5" fill="#46554c" text-anchor="middle">an Azure DevOps or</text>
+<text x="301.0" y="141.0" font-size="13.5" fill="#46554c" text-anchor="middle">GitHub repository</text>
 <circle cx="301" cy="34" r="15" fill="#14663b"/>
 <text x="301" y="39.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">2</text>
 <polyline points="386,115 408,115" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
 <rect x="412" y="60" width="170" height="110" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
-<text x="497.0" y="103.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Wait</text>
-<text x="497.0" y="123.0" font-size="13.5" fill="#46554c" text-anchor="middle">for the clean-up</text>
-<text x="497.0" y="141.0" font-size="13.5" fill="#46554c" text-anchor="middle">workflow</text>
+<text x="497.0" y="103.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Clean up</text>
+<text x="497.0" y="123.0" font-size="13.5" fill="#46554c" text-anchor="middle">template</text>
+<text x="497.0" y="141.0" font-size="13.5" fill="#46554c" text-anchor="middle">files</text>
 <circle cx="497" cy="34" r="15" fill="#14663b"/>
 <text x="497" y="39.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">3</text>
 <polyline points="582,115 604,115" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>

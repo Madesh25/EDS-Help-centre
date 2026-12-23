@@ -5,6 +5,9 @@ description: Branching strategy, naming and protection of main.
 tags: [Branches, Pull request]
 ---
 
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
 `main` contains production code. All changes are made on short-lived branches and merged to `main` through a reviewed pull request.
 
 ## Branch flow
@@ -51,7 +54,26 @@ Larger teams can add integration branches, for example `feature` â†’ `develop` â
 
 Configure protection before the first feature branch is created. Admin access to the repository is required.
 
-These steps apply to GitHub. For Azure Repos, see [Branch policies](../../c-build-and-publish/ci-cd/azure-devops.md#3-configure-branch-policies).
+<Tabs groupId="ci-platform">
+<TabItem value="azure" label="Azure DevOps" default>
+
+1. Open **Project settings > Repositories**, select the repository, then open **Policies**.
+2. Under **Branch policies**, select `main`.
+3. Enable the following policies:
+
+   | Policy | Setting |
+   |---|---|
+   | Require a minimum number of reviewers | At least 1, without self-approval |
+   | Check for comment resolution | Required |
+   | Build Validation | The CI pipeline, triggered automatically and required |
+
+4. In the branch security settings, confirm that contributors cannot bypass policies or force push.
+5. Confirm that a direct push to `main` is rejected.
+
+For the full configuration, see [Configure branch policies](../../c-build-and-publish/ci-cd/azure-devops.md#3-configure-branch-policies).
+
+</TabItem>
+<TabItem value="github" label="GitHub">
 
 1. In GitHub, open **Settings**, then **Rules**, then **Rulesets**.
 2. Create a new branch ruleset, set it to **Active** and target the default branch.
@@ -70,6 +92,9 @@ These steps apply to GitHub. For Azure Repos, see [Branch policies](../../c-buil
 :::note[Private repositories]
 GitHub's free plan does not enforce rulesets on private repositories. Check your organisation's plan first.
 :::
+
+</TabItem>
+</Tabs>
 
 ## Next step
 

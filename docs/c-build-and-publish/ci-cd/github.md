@@ -1,6 +1,6 @@
 ---
 title: CI/CD with GitHub
-sidebar_position: 1
+sidebar_position: 2
 description: Code synchronisation, GitHub Actions, branch protection and release.
 tags: [CI/CD, GitHub, AEM Code Sync]
 ---

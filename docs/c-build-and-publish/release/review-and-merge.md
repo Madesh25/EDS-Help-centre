@@ -7,8 +7,6 @@ tags: [Pull request, Release, Linting]
 
 Merging to `main` releases code to the live site. Code review is the final control before release.
 
-The steps refer to GitHub. The same requirements apply to Azure Repos. See [CI/CD with Azure DevOps](../ci-cd/azure-devops.md).
-
 <Figure caption="From a feature branch to production.">
 
 ![Flow from a feature branch, through git push, branch preview and pull request, to main and then production](../../b-platform-setup/code-repository/img/branch-flow.png)
@@ -30,21 +28,21 @@ The steps refer to GitHub. The same requirements apply to Azure Repos. See [CI/C
    https://<branch>--<repo>--<owner>.aem.page/<page>
    ```
 
-4. On GitHub, open a pull request to `main`. Include:
+4. Open a pull request to `main` in Azure DevOps or GitHub. Include:
    - what changed and why
    - the story or ticket
    - screenshots at mobile and desktop size
    - **two addresses for the same page**: `main` for before, and your branch for after
    - anything authors must do once it is merged
 
-5. Wait for the automatic checks. The `build` check runs the same linting as step 1. See [Quality gates](../ci-cd/quality-gates.md) for additional checks.
+5. Wait for the automatic checks. The CI pipeline runs the same linting as step 1. See [Quality gates](../ci-cd/quality-gates.md) for additional checks.
 6. Assign a reviewer.
 
 Limit each pull request to one change to simplify review and rollback.
 
 ## Reviewer: check the change
 
-1. Read the description, then the code in the **Files changed** tab.
+1. Read the description, then the code in the **Files** tab (Azure DevOps) or **Files changed** tab (GitHub).
 2. Open the before and after addresses side by side.
 3. Test at mobile, tablet and desktop widths, and with the keyboard only.
 4. Open an **existing** page that uses the same block, on the branch address. It should still work.
@@ -60,27 +58,33 @@ Limit each pull request to one change to simplify review and rollback.
    - [ ] Images are optimised and there are no heavy new libraries.
    - [ ] Tracking is implemented for new interactive elements.
 
-7. Choose **Approve** or **Request changes**. If you request changes, say what must change and why.
+7. Submit the review. State the required changes and the reason for each.
+
+   | Outcome | Azure DevOps | GitHub |
+   |---|---|---|
+   | Accepted | **Approve** | **Approve** |
+   | Changes required | **Wait for author** or **Reject** | **Request changes** |
 
 ## Merge
 
 1. Check that the build has passed, the pull request is approved and there are no conflicts.
 2. Confirm the release is approved and that an owner is available to monitor the live site.
-3. Select **Merge pull request**. If your team keeps one commit per change, use **Squash and merge**.
-4. Delete the branch.
+3. Merge the pull request:
+   - **Azure DevOps:** select **Complete**, choose **Squash commit** where the project keeps one commit per change, and delete the source branch.
+   - **GitHub:** select **Merge pull request**, or **Squash and merge** where the project keeps one commit per change. Then delete the branch.
 
 ## Verification
 
-The pull request shows **Merged**, and the change is in the **Code** tab on `main`. Next, [check the live site](./release-a-change.md#check-the-live-site).
+The pull request status is **Completed** (Azure DevOps) or **Merged** (GitHub), and the change is present on `main`. Next, [check the live site](./release-a-change.md#check-the-live-site).
 
 ## Troubleshooting
 
 | Symptom | Resolution |
 |---|---|
-| The `build` check fails | Open the check and read the message. Run `npm run lint` locally, fix it and push again. |
+| The CI check fails | Open the check and read the message. Run `npm run lint` locally, fix it and push again. |
 | There are conflicts | Update your branch from `main`, fix the conflicts, then test again. |
 | Conflicts in the `component-*.json` files | Fix the files in `models/` and `blocks/` first, then run `npm run build:json` to create them again. |
-| The branch address does not show the change | Check the connection for AEM Code Sync, and that the page has been previewed. See [Verify the connection](../../b-platform-setup/repo-link/check-the-connection.md). |
+| The branch address does not show the change | Check that the code has synchronised to EDS, and that the page has been previewed. See [Verify the connection](../../b-platform-setup/repo-link/check-the-connection.md). |
 | The merge button is disabled | An approval or a check is missing. Do not bypass the rule. |
 
 ## Next step

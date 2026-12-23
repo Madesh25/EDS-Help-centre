@@ -43,7 +43,7 @@ Some stages differ by authoring approach. Select one approach and use the matchi
 For project decisions, see [Choose an authoring approach](../a-foundation/solution-overview/authoring-approach.md).
 
 :::note[Source control platform]
-This quick start uses GitHub. For Azure DevOps, complete [CI/CD with Azure DevOps](../c-build-and-publish/ci-cd/azure-devops.md) in place of the repository and code connection steps in stage 2, and use Azure Repos for stage 5.
+Procedures cover Azure DevOps and GitHub in separate tabs. The selected platform applies to all pages. For pipelines, branch policies and code synchronisation, see [CI/CD](../c-build-and-publish/ci-cd/index.md).
 :::
 
 For definitions, see [Key terms](../a-foundation/document-control/key-terms.md).
