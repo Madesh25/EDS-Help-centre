@@ -4,7 +4,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'AEM Edge Delivery Services Help Centre',
-  tagline: 'Standard operating procedure, from first idea to live website',
+  tagline: 'Standard operating procedures for Edge Delivery Services projects',
   favicon: 'img/logo.svg',
 
   // The Publish workflow sets these for GitHub Pages.

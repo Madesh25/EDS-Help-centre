@@ -4,8 +4,8 @@
 <defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
 <rect width="1000" height="400" rx="12" fill="#fff"/>
 <rect x="330" y="20" width="340" height="76" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
-<text x="500.0" y="55.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">What went wrong?</text>
-<text x="500.0" y="75.0" font-size="13.5" fill="#46554c" text-anchor="middle">undo only the part at fault</text>
+<text x="500.0" y="55.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">Identify the fault</text>
+<text x="500.0" y="75.0" font-size="13.5" fill="#46554c" text-anchor="middle">reverse only the affected part</text>
 <rect x="20" y="140" width="290" height="90" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
 <text x="165.0" y="173.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Code</text>
 <text x="165.0" y="193.0" font-size="13.5" fill="#46554c" text-anchor="middle">broken on every page</text>

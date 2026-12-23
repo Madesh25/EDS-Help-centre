@@ -1,7 +1,7 @@
 ---
 title: 2. Solution overview
 sidebar_position: 2
-description: How Edge Delivery Services fits together, and how a change travels through it.
+description: Platform architecture, authoring approaches, page loading and project lifecycle.
 sidebar_custom_props:
   summary: Architecture, lifecycle
 tags: [Architecture]
@@ -9,7 +9,7 @@ tags: [Architecture]
 
 import DocCardList from '@theme/DocCardList';
 
-Edge Delivery Services (EDS) turns authored content into fast web pages and serves them from a content delivery network (CDN). Content and code are kept apart: authors work in an authoring tool, developers work in GitHub, and EDS brings the two together.
+Edge Delivery Services (EDS) converts authored content into web pages and serves them from a content delivery network (CDN). Content and code are managed separately: authors use an authoring tool, developers use a Git repository, and EDS combines the two at delivery.
 
 <Figure caption="Content, code and visitor paths in Edge Delivery Services.">
 
@@ -17,7 +17,7 @@ Edge Delivery Services (EDS) turns authored content into fast web pages and serv
 
 </Figure>
 
-**Read this section if** you want to understand how EDS works, or need to explain it to someone else. To learn by doing, begin with [Build your first site, end to end](../../start-here/index.md).
+For a complete implementation example, see the [quick start](../../getting-started/index.md).
 
 ## Topics in this section
 

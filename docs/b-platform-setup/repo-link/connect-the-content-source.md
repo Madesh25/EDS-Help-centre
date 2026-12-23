@@ -1,11 +1,11 @@
 ---
 title: Connect the content source
 sidebar_position: 2
-description: Tell EDS where your pages are, for documents or Universal Editor.
+description: Content source configuration for document-based and Universal Editor projects.
 tags: [Content source, Universal Editor, Document-based authoring]
 ---
 
-The content source is the place EDS reads pages from. Follow the part that matches your [authoring approach](../../a-foundation/solution-overview/authoring-approach.md).
+The content source is the location from which EDS reads pages. Follow the procedure for the selected [authoring approach](../../a-foundation/solution-overview/authoring-approach.md).
 
 | Authoring approach | Content source |
 |---|---|
@@ -14,12 +14,12 @@ The content source is the place EDS reads pages from. Follow the part that match
 
 ## Document-based authoring
 
-**Document Authoring (da.live)** is the quickest choice:
+**Document Authoring (da.live)** is the recommended option:
 
 1. [Install AEM Code Sync](./install-aem-code-sync.md) on the repository.
 2. Open [da.live/start](https://da.live/start) and sign in with your Adobe account.
 3. Paste the full address of your GitHub repository and continue.
-4. Choose the demo content if you want sample pages to start from.
+4. Select the demo content if sample pages are required.
 5. Open the `index` page, use the paper plane button, then **Preview**.
 
 **SharePoint or Google Drive:**
@@ -51,13 +51,13 @@ Do these steps **before** you install AEM Code Sync.
 
 After that, the configuration service holds the setting and `fstab.yaml` is no longer used. To change the address later, use [tools.aem.live](https://tools.aem.live/).
 
-AEM also needs a site to edit and permission to publish to EDS. Follow **Create the site in AEM** and **Let AEM publish to EDS** on the Universal Editor tab of [Step 2: Create the site](../../start-here/step-2-create-the-site.md).
+AEM also needs a site to edit and permission to publish to EDS. Follow **Create the site in AEM** and **Authorise AEM to publish to EDS** on the Universal Editor tab of [Site provisioning](../../getting-started/site-provisioning.md).
 
-:::danger[Check the sample address is gone]
-The boilerplate points to Adobe's own demo environment. If you leave it, your site shows Adobe's content, not yours.
+:::danger[Replace the sample URL]
+The boilerplate references an Adobe demonstration environment. If the URL is not replaced, the site displays Adobe content.
 :::
 
-## Learn more
+## References
 
 - [Set up AEM Sites as a content source](https://www.aem.live/developer/ue-tutorial), in Adobe's documentation
 - [Developer tutorial](https://www.aem.live/developer/tutorial), for document-based projects

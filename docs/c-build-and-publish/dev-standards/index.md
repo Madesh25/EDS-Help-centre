@@ -1,7 +1,7 @@
 ---
 title: 9. Dev standards
 sidebar_position: 1
-description: How to build blocks that are correct, accessible, consistent and fast.
+description: Standards for block development, coding, performance and styling.
 sidebar_custom_props:
   summary: Blocks, speed
 tags: [Blocks, Performance]
@@ -9,17 +9,17 @@ tags: [Blocks, Performance]
 
 import DocCardList from '@theme/DocCardList';
 
-EDS uses plain JavaScript and CSS, with no framework and no build step. These standards keep the code simple enough for anyone to pick up, and keep the site fast.
+EDS uses plain JavaScript and CSS, with no framework and no build step. These standards ensure maintainability and performance.
 
-**New to blocks?** Do [Step 4 of the beginner's guide](../../start-here/step-4-build-a-block.md) first. This section goes further.
+For an introductory example, see [Block development](../../getting-started/block-development.md).
 
-## The rules that matter most
+## Core principles
 
-1. Agree the content model before you write code.
-2. Read the HTML that EDS sends before you change it.
-3. Expect authors to leave things out.
+1. Agree the content model before development.
+2. Inspect the delivered HTML before writing decoration code.
+3. Handle missing content.
 4. Start every CSS selector with the block's name.
-5. Load only what the first screen needs, and leave the rest until later.
+5. Load only the resources required for the first screen, and defer the rest.
 6. Never edit `scripts/aem.js`.
 7. Never commit a secret. Files in the repository can be public.
 

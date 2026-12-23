@@ -1,7 +1,7 @@
 ---
 title: Key terms
 sidebar_position: 1
-description: Plain explanations of the words used in this help centre.
+description: Definitions of the terms used in this help centre.
 tags: [Glossary]
 ---
 
@@ -28,7 +28,7 @@ tags: [Glossary]
 | **Content source** | The place EDS reads pages from: a document folder or an AEM author environment. |
 | **Sidekick** | A browser extension that authors use to preview, publish and unpublish pages. |
 | **Sheet** | A spreadsheet that EDS turns into data, such as the list of redirects. |
-| **Snapshot** | A frozen set of pages that can be reviewed and published together. |
+| **Snapshot** | A fixed set of pages that is reviewed and published together. |
 | **Preview** | The site on `.aem.page`. It shows previewed content, for checking. |
 | **Live** | The site on `.aem.live`. It shows published content, and your CDN reads from it. |
 
@@ -39,7 +39,10 @@ tags: [Glossary]
 | **EDS** | Edge Delivery Services: Adobe's service that turns authored content into fast HTML and serves it from a CDN. |
 | **AEM** | Adobe Experience Manager, Adobe's content management product. |
 | **AEM CLI** | The command-line tool that runs your site locally, with `aem up`. |
-| **AEM Code Sync** | A GitHub app that sends code from every branch to EDS on each push. |
+| **AEM Code Sync** | A GitHub app that synchronises code from every branch to EDS on each push. |
+| **Bring your own Git (BYO Git)** | A Cloud Manager feature that connects EDS to repositories outside github.com, such as Azure DevOps. |
+| **CI/CD** | Continuous integration and continuous delivery: automated validation of every change, and automated release of approved changes. |
+| **Quality gate** | A check that must pass before a change can be merged. |
 | **Boilerplate** | Adobe's starter repository for a new project. |
 | **Decorate** | To turn the simple HTML that EDS sends into the finished markup. Each block has a `decorate` function. |
 | **CDN** | Content delivery network: servers around the world that keep copies of your pages close to visitors. |
@@ -49,10 +52,10 @@ tags: [Glossary]
 | **Worker** | A small program that Cloudflare runs for each request. |
 | **Site token** | A secret that lets your CDN read a protected EDS site. |
 | **Origin** | The server a CDN fetches pages from. For EDS, this is the live site. |
-| **Push invalidation** | Clearing your CDN's old copy as soon as a page is published. |
-| **Configuration service** | Where Adobe keeps your site's settings. You change them with the tools at tools.aem.live. |
-| **Linting** | An automatic check for mistakes and untidy code. |
-| **Pull request** | A request to add your branch's changes to `main`, reviewed by someone else first. |
+| **Push invalidation** | Automatic removal of outdated content from the CDN cache when a page is published. |
+| **Configuration service** | The Adobe service that stores site settings, managed at tools.aem.live. |
+| **Linting** | Automated analysis of code for errors and style violations. |
+| **Pull request** | A request to merge a branch into `main` after peer review. |
 
 ## Design, speed and measurement
 
@@ -61,7 +64,7 @@ tags: [Glossary]
 | **Design tokens** | Named design values, such as colours, type sizes and spacing, shared between design tools and CSS. |
 | **Core Web Vitals** | Google's three measures of page experience: LCP, CLS and INP. |
 | **LCP** | Largest Contentful Paint: how long the main content takes to appear. |
-| **CLS** | Cumulative Layout Shift: how much the page jumps around while loading. |
+| **CLS** | Cumulative Layout Shift: the amount of unexpected layout movement while the page loads. |
 | **INP** | Interaction to Next Paint: how quickly the page responds to a click or tap. |
 | **Operational Telemetry** | Built-in, privacy-friendly measurement of real visits. Also called RUM, or real-user monitoring. |
 | **Data layer** | A JavaScript list, such as `window.dataLayer`, that holds analytics events. |

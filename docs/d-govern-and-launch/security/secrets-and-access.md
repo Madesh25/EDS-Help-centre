@@ -1,27 +1,27 @@
 ---
 title: Secrets, files and access
 sidebar_position: 1
-description: Keep private things out of the code, and control who can change the site.
+description: Secret management, public file control and access reviews.
 tags: [Secrets, Security, Access]
 ---
 
-## Keep secrets out of the code
+## Secret management
 
-A **secret** is anything that gives access, such as a password, token or private key. Everything your JavaScript uses is sent to the visitor's browser, so nothing in it is private. This is true even if the GitHub repository is private.
+A **secret** is anything that gives access, such as a password, token or private key. Everything your JavaScript uses is sent to the visitor's browser, so nothing in it is private. This applies even if the repository is private.
 
 - Never put a secret in a block, a script, a sheet or a page.
 - If a feature needs one, such as a form or a paid service, call a small service of your own that holds it.
 - In GitHub, open the repository's security settings and turn on **secret scanning** and **push protection**, if your plan has them.
 
-**A secret has been committed?** Deleting it isn't enough, because Git keeps old versions.
+**If a secret is committed,** deleting it is not sufficient, because it remains in the Git history.
 
-1. Cancel it straight away at the service it belongs to, and create a new one.
+1. Revoke it immediately at the issuing service, and create a replacement.
 2. Remove it from the code.
-3. Tell your security team, and check whether anyone used it.
+3. Notify the security team and review access logs for misuse.
 
-## Choose which files are public
+## Public file control
 
-EDS can serve every file in the repository. List anything that visitors don't need in `.hlxignore`, such as notes, tests and build settings:
+EDS can serve every file in the repository. List anything that visitors do not need in `.hlxignore`, such as notes, tests and build settings:
 
 ```text title=".hlxignore"
 .*
@@ -33,21 +33,21 @@ test/*
 
 After merging, open one of those files on your live address, such as `/package.json`. You should see "page not found".
 
-This file keeps things tidy. It isn't a place to rely on for hiding secrets.
+`.hlxignore` is not a security control and must not be used to hide secrets.
 
 ## Control access
 
-Check who can use each of these:
+Review access to the following systems:
 
-| System | What someone could do with it |
+| System | Risk of unauthorised access |
 |---|---|
-| GitHub | Change the live code |
+| GitHub or Azure DevOps | Change the live code |
 | Content folder or AEM | Change pages |
 | Site tools (tools.aem.live) | Change settings and access |
 | CDN and DNS | Take the site offline, or send visitors elsewhere |
 | Tag manager | Run any code on every page |
 
-Every three months:
+Perform an access review every three months:
 
 1. List the people with access to each system.
 2. Remove anyone who has left or changed role.

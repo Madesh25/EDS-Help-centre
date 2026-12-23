@@ -1,11 +1,11 @@
 ---
-title: Check the connection
+title: Verify the connection
 sidebar_position: 3
-description: Confirm that code and content reach the preview site, and fix common problems.
+description: Validation of code and content synchronisation.
 tags: [Preview, Troubleshooting]
 ---
 
-Check the connection before anyone starts building, so that later problems are easier to trace.
+Verify the connection before development starts.
 
 ## Steps
 
@@ -16,8 +16,8 @@ Check the connection before anyone starts building, so that later problems are e
    https://main--<repo>--<owner>.aem.page/
    ```
 
-3. Check the **content**: the text and images are your own.
-4. Check the **code**: the page has fonts, colours and layout, not plain unstyled text.
+3. **Content:** confirm that the project text and images are displayed.
+4. **Code:** confirm that fonts, colours and layout are applied.
 5. Install the AEM Sidekick browser extension for every author.
 
 <Figure caption="A new site created from the document-based boilerplate, as it first appears.">
@@ -26,16 +26,16 @@ Check the connection before anyone starts building, so that later problems are e
 
 </Figure>
 
-## If something is wrong
+## Troubleshooting
 
-| What you see | Likely cause | What to do |
+| Symptom | Likely cause | Resolution |
 |---|---|---|
 | Page not found (404) | The page has not been previewed, or the path is wrong | Preview the page and check the address. |
 | Text without styling | The code has not reached EDS | Check that AEM Code Sync has access to the repository, then push a small change. |
 | Styling without content, or Adobe's sample content | The content source is wrong | Check the address in [Connect the content source](./connect-the-content-source.md). |
 | Header or footer is empty | The navigation or footer page has not been previewed | Preview `/nav` and `/footer`. |
-| The branch address does not open | The name is too long or has characters that aren't allowed | See [Name your branches](../code-repository/branches.md#name-your-branches). |
+| The branch address does not open | The name is too long or has characters that are not allowed | See [Branch naming](../code-repository/branches.md#branch-naming). |
 
 ## Next step
 
-Set up environments, redirects and other site features. See [EDS configuration](../eds-configuration/index.md).
+[EDS configuration](../eds-configuration/index.md).

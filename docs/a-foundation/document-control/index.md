@@ -9,23 +9,23 @@ tags: [SOP, Scope]
 
 This standard operating procedure (SOP) describes a repeatable way to build, run and change a website on AEM Edge Delivery Services (EDS).
 
-After reading it, you should understand:
+It defines:
 
-- how the platform fits together: where content lives, where code lives and how pages are delivered
-- which roles take part, and what each one does
-- how a change moves from a requirement to production
-- the rules and checklists that keep a site fast, accessible, easy to author and safe to release
+- the platform architecture: where content and code are stored, and how pages are delivered
+- project roles and responsibilities
+- the path of a change from requirement to production
+- standards and checklists for performance, accessibility, authoring and release quality
 
-**New to EDS?** Begin with [Build your first site, end to end](../../start-here/index.md), then come back here.
+For a complete implementation example, see the [quick start](../../getting-started/index.md).
 
-## What is covered
+## Scope
 
 - Setting up a new EDS project
 - Designing content models, building blocks and styling pages
 - Authoring, previewing and publishing content
 - Analytics, testing, launch on a custom domain, monitoring and rollback
 
-## What is not covered
+## Out of scope
 
 - Licensing and provisioning of Adobe products
 - Setting up analytics reports and the marketing tools themselves
@@ -33,17 +33,18 @@ After reading it, you should understand:
 
 ## Placeholders
 
-| Placeholder | Replace it with |
+| Placeholder | Value |
 |---|---|
-| `<owner>` | Your GitHub organisation or user name |
-| `<repo>` | Your repository name |
-| `<branch>` | The branch you are working on |
-| `example.com` | Your own domain |
+| `<owner>` | GitHub organisation or user name |
+| `<repo>` | Repository name |
+| `<branch>` | Branch name |
+| `example.com` | Production domain |
 
 ## Revision history
 
 | Version | Date | Change |
 |---|---|---|
+| 1.1 | 23 December 2026 | CI/CD section added for GitHub and Azure DevOps. Editorial revision. |
 | 1.0 | 22 December 2026 | First public version |
 
 Review the SOP after each major release. To suggest a change, open a pull request.

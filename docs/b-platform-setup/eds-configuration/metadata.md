@@ -1,20 +1,20 @@
 ---
 title: Page metadata
 sidebar_position: 3
-description: Set titles, descriptions and other page details, for one page or for many.
+description: Page-level and bulk metadata configuration.
 tags: [Metadata, SEO]
 ---
 
-**Metadata** is information about a page that visitors don't see on the page itself. Search engines, social networks and your own blocks use it.
+**Metadata** describes a page to search engines, social networks and site code. It is not displayed on the page.
 
-## Two ways to set it
+## Configuration levels
 
-| Way | Use it for |
+| Level | Use |
 |---|---|
-| On the page | Details that are different for each page, such as the title and description |
-| In the `metadata` sheet | Details shared by many pages, such as a template or a theme |
+| On the page | Values unique to a page, such as the title and description |
+| In the `metadata` sheet | Values shared by several pages, such as a template or a theme |
 
-If both set the same property, the page wins.
+Page-level values take precedence.
 
 <Figure caption="More specific settings replace broader ones.">
 
@@ -22,7 +22,7 @@ If both set the same property, the page wins.
 
 </Figure>
 
-## Set it on one page
+## Configure page-level metadata
 
 - **Documents:** add a table at the end of the page. Its first row says **Metadata**. Each row after that has a name and a value:
 
@@ -34,7 +34,7 @@ If both set the same property, the page wins.
 
 - **Universal Editor:** open the page's properties and fill in the fields.
 
-## Set it for many pages
+## Configure bulk metadata
 
 1. In the site's top folder, create a sheet called `metadata`.
 2. Name the first column `URL`. Add one column for each property.
@@ -46,7 +46,7 @@ If both set the same property, the page wins.
    | `/blog/**` | `article` | |
    | `/fragments/**` | | `noindex` |
 
-4. **Put broad rows at the top and specific rows below.** EDS reads from top to bottom, and later rows win.
+4. **Put broad rows at the top and specific rows below.** EDS reads from top to bottom, and later rows take precedence.
 5. For AEM Sites, also [map the sheet's path](#aem-sites-map-the-sheets-path).
 6. Preview the sheet, check a page, then publish it.
 
@@ -65,19 +65,19 @@ In AEM Sites, a sheet is a spreadsheet page made from a template in the Sites co
 - Newer sites keep path mappings in the configuration service.
 - Older sites keep them in a file called `paths.json`, in the repository.
 
-See Adobe's guides to [spreadsheets in AEM](https://www.aem.live/docs/authoring-tabular-data) and [path mapping](https://www.aem.live/developer/authoring-path-mapping). You need the same step for `redirects` and `placeholders`. Don't add `.json` to the address, because EDS adds it for you.
+See Adobe's guides to [spreadsheets in AEM](https://www.aem.live/docs/authoring-tabular-data) and [path mapping](https://www.aem.live/developer/authoring-path-mapping). You need the same step for `redirects` and `placeholders`. Do not add `.json` to the address, because EDS adds it for you.
 
-## Check it worked
+## Verification
 
 1. Open `https://main--<repo>--<owner>.aem.page/metadata.json`. Your rows should be there.
 2. Open a page, press `Ctrl + U` to see its source, and look for your value in a `<meta>` tag.
 
-## If something is wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Symptom | Resolution |
 |---|---|
-| `metadata.json` isn't found | Check the sheet's name and folder, and preview it. In AEM, check the path mapping. |
-| The value isn't on the page | Check the `URL` pattern. |
+| `metadata.json` is not found | Check the sheet's name and folder, and preview it. In AEM, check the path mapping. |
+| The value is not on the page | Check the `URL` pattern. |
 | The wrong value appears | A lower row or the page itself has replaced it. |
 | It works on preview but not live | Publish the sheet. |
 

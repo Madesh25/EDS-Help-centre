@@ -16,7 +16,7 @@
 <text x="805.0" y="77.0" font-size="13.5" fill="#46554c" text-anchor="middle">EDS pages</text>
 <rect x="640" y="120" width="330" height="80" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
 <text x="805.0" y="157.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">AEM Publish, through Dispatcher</text>
-<text x="805.0" y="177.0" font-size="13.5" fill="#46554c" text-anchor="middle">only if you also have older AEM pages</text>
+<text x="805.0" y="177.0" font-size="13.5" fill="#46554c" text-anchor="middle">only where AEM Publish pages remain</text>
 <polyline points="190,105 256,105" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
 <polyline points="530,105 585,105 585,60 636,60" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
 <polyline points="530,105 585,105 585,160 636,160" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>

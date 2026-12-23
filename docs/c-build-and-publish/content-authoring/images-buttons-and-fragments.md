@@ -1,15 +1,15 @@
 ---
 title: Images, buttons and shared content
 sidebar_position: 2
-description: Everyday tasks for authors, from image descriptions to reusable content.
+description: Image requirements, button formatting, icons and reusable content.
 tags: [Images, Fragments, Pages, Icons]
 ---
 
 ## Images
 
-1. Use a large, good-quality original. EDS makes smaller copies for each screen.
+1. Use a high-resolution original. EDS generates optimised sizes for each device.
 2. Keep the file well below 20 MB. Larger ones can stop the page from publishing.
-3. Add **alt text**, a short description for people who can't see the image:
+3. Add **alt text**, a short description for people who cannot see the image:
 
    | Image | Alt text |
    |---|---|
@@ -17,8 +17,8 @@ tags: [Images, Fragments, Pages, Icons]
    | A chart | The main point: "Sales rose from 40 to 65 between May and July" |
    | Pure decoration | Leave it empty |
 
-4. Don't put important words inside an image. They can't be read aloud, translated or searched.
-5. Check that you have the right to use it.
+4. Avoid text in images. It is not accessible, translatable or searchable.
+5. Confirm usage rights.
 
 ## Buttons
 
@@ -31,9 +31,9 @@ Put the link **on a line of its own**, then format it:
 | ***Bold and italic*** | Accent button |
 | No formatting | An ordinary link |
 
-This is how the boilerplate works. Your project may use different styles, so check with a developer.
+These are the boilerplate conventions. Project-specific conventions may differ.
 
-Write what happens next: "Compare savings accounts", not "Click here".
+Use descriptive labels, such as "Compare savings accounts", rather than "Click here".
 
 ## Links to part of a page
 
@@ -42,39 +42,39 @@ Every heading has an ID made from its text, in lower case with hyphens. "How to 
 - On the same page, link to `#how-to-apply`.
 - From another page, link to `/savings#how-to-apply`.
 
-If someone changes the heading, the link stops working, so check these links after an edit.
+Changing a heading changes its ID, so validate these links after editing.
 
 ## Icons
 
-Type the icon's name between colons, such as `:search:`. EDS replaces it with the matching picture from the `icons` folder. Ask a developer for the list of names.
+Type the icon's name between colons, such as `:search:`. EDS replaces it with the matching picture from the `icons` folder. The development team maintains the list of available icons.
 
-## Fragments: write once, use on many pages
+## Fragments
 
-Use a fragment for anything you would otherwise copy, such as a disclaimer or a promotion.
+Use a fragment for content shared by several pages, such as a disclaimer or a promotion.
 
 1. Create a page for it in a folder called `fragments`.
 2. Write the content as usual, then preview and publish it.
 3. On each page that needs it, add the **Fragment** block and give it the fragment's address. In a document, you can put the link on its own line instead, if your project supports it.
-4. Preview the page. You should see the fragment's content.
+4. Preview the page and confirm that the fragment is displayed.
 
-To change it everywhere, edit the fragment and publish it once. See [Publish shared content](../publishing/publish-shared-content.md).
+Publishing an edited fragment updates every page that uses it. See [Publish shared content](../publishing/publish-shared-content.md).
 
-## Change many pages at once
+## Bulk changes
 
-| You want to change | Use |
+| Content | Managed in |
 |---|---|
-| Titles, templates or settings for a group of pages | The [metadata sheet](../../b-platform-setup/eds-configuration/metadata.md#set-it-for-many-pages) |
+| Titles, templates or settings for a group of pages | The [metadata sheet](../../b-platform-setup/eds-configuration/metadata.md#configure-bulk-metadata) |
 | Old addresses | The [redirects sheet](../../b-platform-setup/eds-configuration/redirects-and-placeholders.md) |
 | Button labels and short text inside blocks | The [placeholders sheet](../../b-platform-setup/eds-configuration/redirects-and-placeholders.md#placeholders) |
 
-## If something is wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Symptom | Resolution |
 |---|---|
 | A button shows as an ordinary link | It must be alone on its line, and bold or italic. |
 | An icon shows as text, such as `:serch:` | Check the spelling, then ask a developer whether the icon exists. |
 | The fragment is missing | Publish the fragment, then check its address. |
-| A link to a heading doesn't work | Copy the ID from the page itself: right-click the heading, then **Inspect**. |
+| A link to a heading does not work | Copy the ID from the page itself: right-click the heading, then **Inspect**. |
 
 ## Next step
 

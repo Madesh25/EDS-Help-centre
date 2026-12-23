@@ -1,11 +1,11 @@
 ---
 title: Install AEM Code Sync
 sidebar_position: 1
-description: Add the GitHub app that sends your code to EDS on every push.
+description: Installation of the GitHub app that synchronises code to EDS.
 tags: [AEM Code Sync, Repository]
 ---
 
-AEM Code Sync is a GitHub app. Each time someone pushes to a branch, it copies the code to EDS. There is no build or deployment pipeline to run.
+AEM Code Sync is a GitHub app. It synchronises code to EDS on every push to any branch. No separate deployment pipeline is required.
 
 ## Steps
 
@@ -15,17 +15,17 @@ AEM Code Sync is a GitHub app. Each time someone pushes to a branch, it copies t
 4. Select your site's repository, then **Save**.
 5. If a setup page opens, check the content source, add the people who will administer the site, and save.
 
-:::warning[Don't choose "All repositories"]
-The app publishes the code it can read. Give it access only to EDS site repositories.
+:::warning[Restrict repository access]
+The app publishes all code that it can read. Do not select **All repositories**.
 :::
 
-## If you can't install the app
+## Approval requirements
 
-Your organisation may allow only its owners to install apps. GitHub then sends them a request, and the app starts working after they approve it.
+Where app installation is restricted to organisation owners, GitHub sends them an approval request. Synchronisation starts after approval.
 
-## Check it worked
+## Verification
 
 1. Create a branch with a short name, such as `test-sync`, and push a small change to it.
 2. Open `https://test-sync--<repo>--<owner>.aem.page/styles/styles.css`.
-3. You should see your stylesheet. If you get a 404, check that the app has access to this repository.
+3. Confirm that the stylesheet is displayed. A 404 response indicates that the app has no access to the repository.
 4. Delete the test branch.

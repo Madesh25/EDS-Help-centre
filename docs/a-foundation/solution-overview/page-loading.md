@@ -1,11 +1,11 @@
 ---
-title: How a page loads
+title: Page loading sequence
 sidebar_position: 2
-description: The eager, lazy and delayed phases that keep pages fast.
+description: The eager, lazy and delayed loading phases.
 tags: [Performance, Core Web Vitals]
 ---
 
-EDS pages load in three phases. The first screen appears quickly because everything else waits its turn.
+EDS pages load in three phases, which prioritise the content visible on the first screen.
 
 <Figure caption="The eager, lazy and delayed loading phases.">
 
@@ -13,7 +13,7 @@ EDS pages load in three phases. The first screen appears quickly because everyth
 
 </Figure>
 
-## Step by step
+## Sequence
 
 1. EDS returns the page as plain semantic HTML: sections, default content and block markup.
 2. `head.html` loads `scripts/aem.js`, `scripts/scripts.js` and `styles/styles.css`.
@@ -23,14 +23,14 @@ EDS pages load in three phases. The first screen appears quickly because everyth
 
 In the eager and lazy phases, each block's JavaScript receives its HTML and turns it into the finished markup.
 
-:::note[Which file holds the delayed scripts?]
-It depends on your boilerplate: `delayed.js` or `consented.js`. See [Late-loading scripts](../../b-platform-setup/code-repository/repository-layout.md#late-loading-scripts).
+:::note[Delayed script location]
+The file depends on the boilerplate: `delayed.js` or `consented.js`. See [Late-loading scripts](../../b-platform-setup/code-repository/repository-layout.md#late-loading-scripts).
 :::
 
-## Where should my code go?
+## Phase assignment
 
-| What you are adding | Phase |
+| Code type | Phase |
 |---|---|
 | Styles for the first section | Eager |
-| A block further down the page | Lazy. EDS does this for you. |
+| A block further down the page | Lazy, handled automatically by EDS |
 | Analytics, tag manager, chat or adverts | Delayed |

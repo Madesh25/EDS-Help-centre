@@ -1,7 +1,7 @@
 ---
 title: 5. Code repository
 sidebar_position: 1
-description: Create, organise and protect the repository that holds your site's code.
+description: Repository creation, structure, branching and conventions.
 sidebar_custom_props:
   summary: Branches, policies
 tags: [Repository]
@@ -9,11 +9,11 @@ tags: [Repository]
 
 import DocCardList from '@theme/DocCardList';
 
-The code repository holds the JavaScript, CSS, icons, fonts and configuration that decide how your site looks and behaves. Edge Delivery Services (EDS) serves these files as they are, with no build step.
+The code repository holds the JavaScript, CSS, icons, fonts and configuration that define the presentation and behaviour of the site. Edge Delivery Services (EDS) serves these files directly, without a build step.
 
-Pages and authored images are **not** kept here. Authors create them in the authoring tool, and they reach EDS separately.
+Pages and authored images are **not** stored in the repository. They are managed in the authoring tool and delivered to EDS separately.
 
-**Who does this:** a developer creates the repository, and the tech lead sets the branch rules.
+**Responsibility:** a developer creates the repository, and the tech lead sets the branch rules.
 
 ## Topics in this section
 

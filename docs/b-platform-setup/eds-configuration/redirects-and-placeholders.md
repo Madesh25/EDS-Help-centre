@@ -1,13 +1,13 @@
 ---
 title: Redirects and placeholders
 sidebar_position: 4
-description: Send old addresses to new ones, and keep short labels in one place.
+description: URL redirects and centrally managed interface text.
 tags: [Redirects, Placeholders]
 ---
 
 ## Redirects
 
-A redirect sends visitors from an old address to a new one. You need them when you move, rename or remove a page, and when a new site replaces an old one.
+A redirect forwards requests from one URL to another. Redirects are required when a page is moved, renamed or removed, and during site migration.
 
 1. In the site's top folder, create a sheet called `redirects`.
 2. Add two columns called `Source` and `Destination`.
@@ -16,15 +16,15 @@ A redirect sends visitors from an old address to a new one. You need them when y
 
 Good practice:
 
-- Point straight to the final page. Avoid one redirect that leads to another.
-- Send visitors to the closest matching page, not always to the home page.
-- Before a launch, list every address on the old site and decide where each one goes.
+- Redirect to the final page. Avoid one redirect that leads to another.
+- Redirect to the closest equivalent page rather than the home page.
+- Before a launch, map every URL on the existing site to its destination.
 
 Redirects in this sheet match one exact path each. For pattern rules, such as "everything under `/old/`", use your CDN.
 
 ## Placeholders
 
-Placeholders are short pieces of text that blocks use, such as "Read more" on a button. Keeping them in a sheet lets authors change or translate them without a developer.
+Placeholders are reusable interface labels, such as "Read more". Storing them in a sheet allows authors to edit and translate them without a code change.
 
 ### Create the sheet
 
@@ -41,9 +41,9 @@ Placeholders are short pieces of text that blocks use, such as "Read more" on a 
 
 For a site in several languages, put one sheet in each language's folder. Use the same keys and translate the text.
 
-### Use it in a block
+### Use placeholders in a block
 
-The boilerplate doesn't include the function that reads placeholders, so add it once:
+The boilerplate does not include the placeholder function. Add it as follows:
 
 1. Copy [`placeholders.js`](https://github.com/adobe/aem-block-collection/blob/main/scripts/placeholders.js) from Adobe's Block Collection into your `scripts` folder.
 2. Use it in your block:
@@ -58,22 +58,22 @@ The boilerplate doesn't include the function that reads placeholders, so add it 
    }
    ```
 
-`read-more` in the sheet becomes `readMore` in the code. Always include a fallback, as above, in case the sheet can't be loaded.
+`read-more` in the sheet becomes `readMore` in the code. Always include a fallback, as above, in case the sheet cannot be loaded.
 
 For another language, pass its folder: `fetchPlaceholders('/fr')`.
 
-## Check it worked
+## Verification
 
 - [ ] `https://main--<repo>--<owner>.aem.page/redirects.json` shows your redirects.
 - [ ] `https://main--<repo>--<owner>.aem.page/placeholders.json` shows your labels.
 - [ ] An old address leads to the new page.
 
-## If something is wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Symptom | Resolution |
 |---|---|
-| The `.json` address isn't found | Check the sheet's name and folder, and preview it. In AEM, check the path mapping. |
-| A redirect doesn't work | Check the spelling of the column names. If the workbook has several tabs, the redirects must be on the one called `helix-default`. |
+| The `.json` address is not found | Check the sheet's name and folder, and preview it. In AEM, check the path mapping. |
+| A redirect does not work | Check the spelling of the column names. If the workbook has several tabs, the redirects must be on the one called `helix-default`. |
 | A block shows the fallback text | Check the key. In the code, write it without hyphens and with a capital letter after each one. |
 | Labels are right on preview but old on live | Publish the sheet. |
 

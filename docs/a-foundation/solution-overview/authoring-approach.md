@@ -5,7 +5,7 @@ description: Compare document-based authoring with Universal Editor.
 tags: [Universal Editor, Document-based authoring, Boilerplate]
 ---
 
-Decide how authors will work before you create the repository, because each approach has its own boilerplate.
+Select the authoring approach before creating the repository. Each approach uses a different boilerplate.
 
 <Figure caption="Both approaches publish to the same delivery service.">
 
@@ -13,19 +13,19 @@ Decide how authors will work before you create the repository, because each appr
 
 </Figure>
 
-## Compare them
+## Comparison
 
 | | Document-based | Universal Editor |
 |---|---|---|
-| **Where authors work** | Document Authoring (da.live), Google Docs, Word or SharePoint | AEM Sites as a Cloud Service |
-| **How blocks are made** | Tables whose first row is the block name | Components with fields defined in JSON models |
-| **Best for** | A fast start, simple workflows and teams used to documents | Teams already on AEM that need governance, workflows and assets in AEM |
+| **Authoring environment** | Document Authoring (da.live), Google Docs, Word or SharePoint | AEM Sites as a Cloud Service |
+| **Block authoring** | Tables whose first row is the block name | Components with fields defined in JSON models |
+| **Best for** | Rapid delivery, simple workflows and document-oriented teams | Teams already on AEM that need governance, workflows and assets in AEM |
 | **Boilerplate** | `adobe/aem-boilerplate` | `adobe-rnd/aem-boilerplate-xwalk` |
 
-## How to decide
+## Selection criteria
 
 1. If your content, assets or approval workflows are already in AEM, choose **Universal Editor**.
 2. If you have no AEM as a Cloud Service licence, choose **document-based**.
-3. If either would work, try one real page in each with two or three of your authors.
+3. If both are viable, evaluate each with a representative page and two or three authors.
 
-Record the decision and the reason for it. Then go to [Create the repository](../../b-platform-setup/code-repository/create-the-repository.md).
+Record the decision and its rationale, then proceed to [Create the repository](../../b-platform-setup/code-repository/create-the-repository.md).

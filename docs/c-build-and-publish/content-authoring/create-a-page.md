@@ -1,7 +1,7 @@
 ---
 title: Create a page
 sidebar_position: 1
-description: Start a page, structure it, add blocks and fill in its details.
+description: Page creation, structure, blocks and metadata.
 toc_max_heading_level: 2
 tags: [Pages, Blocks, Metadata]
 ---
@@ -11,17 +11,17 @@ import TabItem from '@theme/TabItem';
 
 ## Create the page
 
-The page's folder and name become its web address. `/products/savings-account` is a page called `savings-account` in the `products` folder.
+The folder and page name determine the URL. `/products/savings-account` is a page called `savings-account` in the `products` folder.
 
-- Use lower-case letters, numbers and hyphens. Don't use spaces.
-- Keep it short, and don't include dates that will go out of date.
-- Choose carefully. Changing an address later needs a redirect.
+- Use lower-case letters, numbers and hyphens. Do not use spaces.
+- Use short names and avoid dates.
+- Plan names before creation. A later URL change requires a redirect.
 
 <Tabs groupId="authoring">
 <TabItem value="documents" label="Document-based" default>
 
 1. Open the right folder.
-2. Create a document with the page's name. Copying a similar page is often quicker.
+2. Create a document with the page's name. An existing page can be copied as a starting point.
 
 </TabItem>
 <TabItem value="universal-editor" label="Universal Editor">
@@ -35,8 +35,6 @@ The page's folder and name become its web address. `/products/savings-account` i
 </Tabs>
 
 ## Add the content
-
-Work from top to bottom.
 
 <Tabs groupId="authoring">
 <TabItem value="documents" label="Document-based" default>
@@ -65,32 +63,32 @@ Work from top to bottom.
 </TabItem>
 </Tabs>
 
-Use one main heading (`h1`) on each page. Don't choose a heading level for its size. The levels are an outline that screen readers and search engines rely on.
+Use one main heading (`h1`) on each page. Select heading levels by structure, not appearance. Screen readers and search engines depend on them.
 
-## Fill in the page details
+## Page metadata
 
-Every page needs these:
+The following metadata is required on every page:
 
-| Detail | Good practice |
+| Property | Guideline |
 |---|---|
 | Title | Different on every page, about 50 to 60 characters |
 | Description | One or two sentences, about 150 characters |
 | Image | Shown when someone shares the page |
 
-See [Set it on one page](../../b-platform-setup/eds-configuration/metadata.md#set-it-on-one-page) for where to enter them.
+See [Configure page-level metadata](../../b-platform-setup/eds-configuration/metadata.md#configure-page-level-metadata) for the procedure.
 
-## Check it worked
+## Verification
 
-Preview the page and compare it with your plan. Then go to [Preview and publish a page](../publishing/preview-and-publish.md).
+Preview the page and compare it with the approved design. Then continue to [Preview and publish a page](../publishing/preview-and-publish.md).
 
-## If something is wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Symptom | Resolution |
 |---|---|
 | A block shows as plain text | Check the spelling of its name in the first row. |
-| A block has the wrong content in the wrong place | Compare it with the example page. A row or column may be missing. |
+| A block displays content in the wrong position | Compare it with the example page. A row or column may be missing. |
 | The page has no gaps between sections | Check that `---` is on its own line. |
-| The address isn't what you expected | Rename the document, or change the page's name in AEM. |
+| The address is not what you expected | Rename the document, or change the page's name in AEM. |
 
 ## Next step
 

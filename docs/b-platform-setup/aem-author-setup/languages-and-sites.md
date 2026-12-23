@@ -1,15 +1,15 @@
 ---
 title: Languages and multiple sites
 sidebar_position: 4
-description: Plan the folders and tools for a site in several languages or for several brands.
+description: Folder structure, translation and shared code for multilingual and multi-brand sites.
 tags: [Translation, Planning]
 ---
 
-You can skip this page if you have one site in one language. If you might add more later, choose the folder structure now, because changing addresses after launch means redirects.
+This page applies to sites with more than one language or brand. Define the folder structure before launch, because later URL changes require redirects.
 
 ## Choose a structure
 
-| You need | Use | Example |
+| Requirement | Structure | Example |
 |---|---|---|
 | Several languages | One folder for each language | `/en/`, `/fr/`, `/hi/` |
 | Languages that differ by country | Language folders, with a country folder only where the content differs | `/en/`, `/en/au/` |
@@ -21,7 +21,7 @@ You can skip this page if you have one site in one language. If you might add mo
 2. Put a `nav`, a `footer` and a `placeholders` sheet in each one.
 3. Load the right ones for each language:
    - Set `nav` and `footer` in the [metadata sheet](../eds-configuration/metadata.md), such as `/fr/nav` for `/fr/**`.
-   - Pass the language folder to `fetchPlaceholders`. See [Use it in a block](../eds-configuration/redirects-and-placeholders.md#use-it-in-a-block).
+   - Pass the language folder to `fetchPlaceholders`. See [Use placeholders in a block](../eds-configuration/redirects-and-placeholders.md#use-placeholders-in-a-block).
 4. Set the page's language in `scripts/scripts.js`. The boilerplate sets `document.documentElement.lang` to `en` for every page, so change it to match the folder. Screen readers and search engines depend on it.
 5. Tell search engines which pages are translations of each other, using the `hreflang` settings of the [sitemap](https://www.aem.live/developer/sitemap).
 
@@ -30,15 +30,15 @@ You can skip this page if you have one site in one language. If you might add mo
 - **Document Authoring** has translation projects, which send pages to a translation service and save the results in each language folder. See [Translation projects](https://www.aem.live/docs/ew/authoring/translation-projects).
 - **AEM Sites** has its own translation tools and Multi Site Manager. Ask your AEM administrator.
 
-Machine translation needs a check by someone who speaks the language, especially for prices and legal wording.
+Machine translation requires review by a fluent speaker, particularly for prices and legal content.
 
 ## Share code between sites
 
-One repository can serve several sites, each with its own content, settings and domain. Adobe calls this **repoless**. A block fixed once is fixed everywhere, but a mistake also reaches every site, so test a page on each one before you merge.
+One repository can serve several sites, each with its own content, settings and domain. Adobe calls this **repoless**. Changes apply to all sites that share the repository. Test each site before merging.
 
 See [One codebase, many sites](https://www.aem.live/docs/repoless), or [the version for AEM Sites](https://www.aem.live/developer/repoless-authoring).
 
-## Check it worked
+## Verification
 
 - [ ] Each language has its own menu, footer and labels.
 - [ ] The `<html>` tag has the right `lang` value on every language.

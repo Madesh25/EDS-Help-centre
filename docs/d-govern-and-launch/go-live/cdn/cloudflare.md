@@ -1,13 +1,13 @@
 ---
 title: Cloudflare
 sidebar_position: 3
-description: Put Cloudflare in front of EDS with Adobe's worker.
+description: Cloudflare configuration with Adobe's production worker.
 tags: [CDN, Go-live]
 ---
 
-**Result:** your domain shows the EDS site through Cloudflare.
+**Outcome:** the domain serves the EDS site through Cloudflare.
 
-A **worker** is a small program that Cloudflare runs for each request. Adobe provides one that sends the request to the right EDS site, with the right headers.
+A **worker** is code that Cloudflare runs for each request. Adobe provides one that sends the request to the right EDS site, with the right headers.
 
 <Figure caption="What happens to each request in Cloudflare.">
 
@@ -15,17 +15,17 @@ A **worker** is a small program that Cloudflare runs for each request. Adobe pro
 
 </Figure>
 
-If you use your own CDN, you don't need to add a domain, certificate, `cdn.yaml` or pipeline in Cloud Manager.
+If you use a customer-managed CDN, you do not need to add a domain, certificate, `cdn.yaml` or pipeline in Cloud Manager.
 
-## Before you start
+## Prerequisites
 
-- [ ] A Cloudflare account that belongs to your company, not to one person.
-- [ ] Access to the **registrar**, the company where you bought the domain.
+- [ ] A Cloudflare account owned by the company rather than an individual.
+- [ ] Access to the **registrar**, the company that manages the domain registration.
 - [ ] A list of every DNS record you have now, including the ones for email.
 - [ ] The address of your live site: `main--<site>--<org>.aem.live`. It opens in a browser.
 - [ ] You know your plan. Only the **Enterprise** plan can clear groups of pages when you publish.
 
-Practise with a test address, such as `stage.example.com`, before you use your real one.
+Validate the configuration on a test domain, such as `stage.example.com`, before applying it to production.
 
 ## 1. Add your domain
 
@@ -35,9 +35,9 @@ Skip this step if Cloudflare already manages your domain.
 2. Cloudflare copies your DNS records. **Compare them with your own list**, and add any that are missing.
 3. Cloudflare shows two **nameservers**. These are the servers that hold your DNS records. At your registrar, replace the current ones with these.
 
-**You should see** the domain as **Active**. It can take up to a day.
+**Expected result:** the domain as **Active**. It can take up to a day.
 
-:::danger[This moves all your DNS, not just the website]
+:::danger[This change moves all DNS records]
 If a record is missing, email and other services can stop working. Ask your network team to check the list before you change the nameservers.
 :::
 
@@ -59,15 +59,15 @@ With **DNS only** (grey cloud), visitors skip Cloudflare, so the worker never ru
 
 If `www` already shows your old site, leave it until [launch day](../launch-day.md).
 
-## 3. Turn on secure connections
+## 3. Configure TLS
 
 1. Open **SSL/TLS**, and set the encryption mode to **Full (strict)**.
 2. Under **Edge Certificates**, check that a certificate is **Active** for your domain.
 3. Turn on **Always Use HTTPS**.
 
-Cloudflare's free certificate covers `example.com` and names such as `www.example.com`. It doesn't cover a second level, such as `a.b.example.com`.
+Cloudflare's free certificate covers `example.com` and names such as `www.example.com`. It does not cover a second level, such as `a.b.example.com`.
 
-Don't use **Flexible**. It leaves part of the journey without protection, and can cause endless redirects.
+Do not use **Flexible**. It leaves part of the journey without protection, and can cause endless redirects.
 
 ## 4. Create the worker
 
@@ -76,9 +76,9 @@ Don't use **Flexible**. It leaves part of the journey without protection, and ca
 3. Paste the contents of [Adobe's worker file, `src/index.mjs`](https://github.com/adobe/aem-cloudflare-prod-worker/blob/main/src/index.mjs).
 4. Select **Deploy**.
 
-The worker also blocks `/drafts/`, removes query strings that EDS doesn't use, and removes the header that hides `.aem.live` from search engines.
+The worker also blocks `/drafts/`, removes query strings that EDS does not use, and removes the header that hides `.aem.live` from search engines.
 
-Developers can deploy it from the command line instead. See the [README](https://github.com/adobe/aem-cloudflare-prod-worker). That is better for the long term, because every change is kept in Git.
+Developers can deploy it from the command line instead. See the [README](https://github.com/adobe/aem-cloudflare-prod-worker). Command-line deployment is recommended, because changes are version-controlled.
 
 ## 5. Add the settings
 
@@ -92,27 +92,27 @@ In the worker, open **Settings > Variables and secrets**, and add:
 
 Then deploy again.
 
-## 6. Send visitors to the worker
+## 6. Configure the route
 
 1. In your domain, open **Workers Routes**, and select **Add route**.
 2. Enter the route `stage.example.com/*`, and choose your worker.
 3. Save it. Add `www.example.com/*` when you are ready to launch.
 
-Don't use `*.example.com/*`. It would show your site on every subdomain, including ones that belong to other services.
+Do not use `*.example.com/*`. It would show your site on every subdomain, including ones that belong to other services.
 
-**Turn off the extra address.** Cloudflare also gives the worker an address that ends in `workers.dev`. It is a second public copy of your site, which search engines could find. Turn it off in the worker's domain settings.
+**Disable the `workers.dev` URL.** Cloudflare also gives the worker an address that ends in `workers.dev`. It is a second public copy of your site, which search engines could find. Turn it off in the worker's domain settings.
 
-## Check it worked
+## Verification
 
-- [ ] `https://stage.example.com` shows your site, with a padlock.
+- [ ] `https://stage.example.com` shows your site, with a valid certificate.
 - [ ] `https://stage.example.com/drafts/` shows "Not Found".
 - [ ] The `workers.dev` address no longer opens.
 
 ## Several sites on one Cloudflare account
 
-The simplest way is **one worker for each site**, each with its own settings and route.
+The recommended configuration is **one worker for each site**, each with its own settings and route.
 
-You can also use one worker for two sites. Adobe's code doesn't do this, so you must change it. Add a second variable, such as `ORIGIN_HOSTNAME_EDS`, and replace this line:
+You can also use one worker for two sites. Adobe's code does not do this, so you must change it. Add a second variable, such as `ORIGIN_HOSTNAME_EDS`, and replace this line:
 
 ```js
 url.hostname = env.ORIGIN_HOSTNAME;
@@ -126,14 +126,14 @@ url.hostname = url.hostname === 'shop.example.com'
   : env.ORIGIN_HOSTNAME;
 ```
 
-Then add a DNS record and a route for `shop.example.com`. The worker sends the same token to both sites, so if they have different tokens, use two workers. Remember to add your change again when you update Adobe's code.
+Then add a DNS record and a route for `shop.example.com`. The worker sends the same token to both sites, so if they have different tokens, use two workers. Reapply the change after each update of Adobe's code.
 
-## If something is wrong
+## Troubleshooting
 
-| What you see | What to do |
+| Symptom | Resolution |
 |---|---|
 | "Invalid ORIGIN_HOSTNAME" | The value must start with `main--` and end with `.aem.live`, without `https://`. |
-| The site opens, but the worker's rules don't apply | Check the route, and that the DNS record is **Proxied**. |
+| The site opens, but the worker's rules do not apply | Check the route, and that the DNS record is **Proxied**. |
 | Error 401 | The live site is protected, and the token is missing or wrong. |
 | Too many redirects | Set the encryption mode to **Full (strict)**. |
 | Scripts fail only on this domain | Turn off Cloudflare features that rewrite pages, such as Rocket Loader. |

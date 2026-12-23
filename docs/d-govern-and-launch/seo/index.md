@@ -1,7 +1,7 @@
 ---
-title: 13. SEO
+title: 14. SEO
 sidebar_position: 1
-description: Help people find your pages through search, and keep the content in good order.
+description: Search engine optimisation and content governance.
 sidebar_custom_props:
   summary: Content governance
 tags: [SEO]
@@ -9,9 +9,9 @@ tags: [SEO]
 
 import DocCardList from '@theme/DocCardList';
 
-Search engine optimisation (SEO) means making pages easy to find and understand. EDS already gives you fast pages and plain HTML, which search engines like. The rest depends on your content and a few site settings.
+Search engine optimisation (SEO) improves the visibility of pages in search results. EDS provides fast pages and semantic HTML. The remaining factors are content quality and site configuration.
 
-**Who does this:** authors look after each page. A developer or SEO specialist looks after the site settings.
+**Responsibility:** authors manage page-level SEO. A developer or SEO specialist manages the site settings.
 
 ## Topics in this section
 
@@ -20,7 +20,7 @@ Search engine optimisation (SEO) means making pages easy to find and understand.
 ## Section checklist
 
 - [ ] Every page has its own title and description, and one `h1`.
-- [ ] Old addresses lead to the right new pages.
+- [ ] Old addresses redirect to the correct pages.
 - [ ] `/robots.txt` and `/sitemap.xml` are right on the production domain.
 - [ ] The sitemap has been sent to search engines.
 - [ ] Every page has an owner and a review date.

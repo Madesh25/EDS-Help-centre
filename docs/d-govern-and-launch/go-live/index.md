@@ -1,7 +1,7 @@
 ---
-title: 15. Go-live
+title: 16. Go-live
 sidebar_position: 3
-description: Check the site, connect your domain and launch with a plan.
+description: Quality checks, domain configuration and launch.
 sidebar_custom_props:
   summary: CDN, cutover
 tags: [Go-live]
@@ -9,7 +9,7 @@ tags: [Go-live]
 
 import DocCardList from '@theme/DocCardList';
 
-This section covers the first launch on your own domain. For everyday changes afterwards, see [Release](../../c-build-and-publish/release/index.md).
+This section covers the initial launch on the production domain. For subsequent changes, see [Release](../../c-build-and-publish/release/index.md).
 
 <Figure caption="The six steps of a launch.">
 
@@ -17,7 +17,7 @@ This section covers the first launch on your own domain. For everyday changes af
 
 </Figure>
 
-**Who does this:** the release manager leads. The developer, testers, authors and the team that runs your domain and network all take part.
+**Responsibility:** the release manager leads. The developer, testers, authors and the team that runs your domain and network all take part.
 
 Start planning at least four weeks ahead. Certificates, network changes and approvals usually take longer than the technical work.
 
@@ -29,6 +29,6 @@ Start planning at least four weeks ahead. Certificates, network changes and appr
 
 - [ ] The quality checks are signed off.
 - [ ] The CDN works on a stage domain, and published changes appear there quickly.
-- [ ] The launch plan has times, names and a way back.
+- [ ] The launch plan includes timings, owners and a rollback procedure.
 - [ ] The go or no-go decision is recorded.
-- [ ] Someone is watching the site for the first few days.
+- [ ] Post-launch monitoring is assigned.
