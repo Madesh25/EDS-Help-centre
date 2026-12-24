@@ -66,6 +66,7 @@ Where a procedure depends on the authoring approach or the source control platfo
 
 | Version | Date | Change |
 |---|---|---|
+| 1.3 | 24 December 2026 | Enterprise reference architecture added. |
 | 1.2 | 24 December 2026 | Sections rearranged in delivery order. Adobe, AEM and source control account setup added. |
 | 1.1 | 23 December 2026 | CI/CD section added for GitHub and Azure DevOps. Azure DevOps steps added to setup, review and rollback procedures. Editorial revision. |
 | 1.0 | 22 December 2026 | First public version |

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" width="1100" height="430" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>API request flow</title>
+<desc>A block in the browser calls the same domain. The CDN routes the call to the API gateway, the backend for frontend and the business services, without passing through Adobe.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1100" height="430" rx="12" fill="#fff"/>
+<rect x="20" y="70" width="172" height="105" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="106.0" y="119.5" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">EDS block</text>
+<text x="106.0" y="139.5" font-size="13.5" fill="#fff" text-anchor="middle">in the browser</text>
+<circle cx="106" cy="40" r="15" fill="#14663b"/>
+<text x="106" y="45.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<polyline points="192,122 238,122" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="242" y="70" width="172" height="105" rx="9" fill="#fdf2e8" stroke="#c57a2c" stroke-width="1.8"/>
+<text x="328.0" y="110.5" font-size="16" fill="#8f5313" text-anchor="middle" font-weight="700">CDN and WAF</text>
+<text x="328.0" y="130.5" font-size="13.5" fill="#46554c" text-anchor="middle">route /services/*,</text>
+<text x="328.0" y="148.5" font-size="13.5" fill="#46554c" text-anchor="middle">no cache</text>
+<circle cx="328" cy="40" r="15" fill="#14663b"/>
+<text x="328" y="45.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<polyline points="414,122 460,122" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="464" y="70" width="172" height="105" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="550.0" y="110.5" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">API gateway</text>
+<text x="550.0" y="130.5" font-size="13.5" fill="#46554c" text-anchor="middle">rate, size and</text>
+<text x="550.0" y="148.5" font-size="13.5" fill="#46554c" text-anchor="middle">schema limits</text>
+<circle cx="550" cy="40" r="15" fill="#14663b"/>
+<text x="550" y="45.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<polyline points="636,122 682,122" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="686" y="70" width="172" height="105" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="772.0" y="110.5" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">BFF</text>
+<text x="772.0" y="130.5" font-size="13.5" fill="#46554c" text-anchor="middle">backend for frontend,</text>
+<text x="772.0" y="148.5" font-size="13.5" fill="#46554c" text-anchor="middle">runs the journey</text>
+<circle cx="772" cy="40" r="15" fill="#14663b"/>
+<text x="772" y="45.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<rect x="908" y="40" width="172" height="75" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="994.0" y="74.5" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">Session service</text>
+<text x="994.0" y="94.5" font-size="13.5" fill="#46554c" text-anchor="middle">stored state</text>
+<rect x="908" y="140" width="172" height="75" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="994.0" y="174.5" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">Core service</text>
+<text x="994.0" y="194.5" font-size="13.5" fill="#46554c" text-anchor="middle">integrations</text>
+<circle cx="1080" cy="40" r="15" fill="#14663b"/>
+<text x="1080" y="45.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+<circle cx="1080" cy="140" r="15" fill="#14663b"/>
+<text x="1080" y="145.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">6</text>
+<polyline points="858,110 880,110 880,78 904,78" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="858,135 880,135 880,178 904,178" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="686" y="280" width="172" height="75" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="772.0" y="314.5" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Identity</text>
+<text x="772.0" y="334.5" font-size="13.5" fill="#46554c" text-anchor="middle">service tokens</text>
+<rect x="908" y="280" width="172" height="75" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="994.0" y="314.5" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Business systems</text>
+<text x="994.0" y="334.5" font-size="13.5" fill="#46554c" text-anchor="middle">CRM, OTP, leads</text>
+<polyline points="994,215 994,276" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="950,215 950,245 772,245 772,276" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="20" y="280" width="394" height="100" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8" stroke-dasharray="7 5"/>
+<text x="217.0" y="318.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">EDS and Adobe</text>
+<text x="217.0" y="338.0" font-size="13.5" fill="#46554c" text-anchor="middle">serve the page and the block code only.</text>
+<text x="217.0" y="356.0" font-size="13.5" fill="#46554c" text-anchor="middle">API data does not pass through Adobe.</text>
+<polyline points="106,280 106,179" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="132" y="235" font-size="13" fill="#14663b" text-anchor="middle" font-weight="700">page</text>
+</svg>

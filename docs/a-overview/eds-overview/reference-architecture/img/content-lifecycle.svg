@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 360" width="1100" height="360" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>Content lifecycle</title>
+<desc>An author edits in the production AEM author, submits for approval, and an approver publishes to EDS.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1100" height="360" rx="12" fill="#fff"/>
+<rect x="20" y="70" width="172" height="105" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="106.0" y="110.5" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">Maker</text>
+<text x="106.0" y="130.5" font-size="13.5" fill="#46554c" text-anchor="middle">edits in</text>
+<text x="106.0" y="148.5" font-size="13.5" fill="#46554c" text-anchor="middle">Universal Editor</text>
+<circle cx="106" cy="40" r="15" fill="#14663b"/>
+<text x="106" y="45.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<polyline points="192,122 238,122" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="242" y="70" width="172" height="105" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="328.0" y="110.5" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">Preview</text>
+<text x="328.0" y="130.5" font-size="13.5" fill="#46554c" text-anchor="middle">checks the page</text>
+<text x="328.0" y="148.5" font-size="13.5" fill="#46554c" text-anchor="middle">on .aem.page</text>
+<circle cx="328" cy="40" r="15" fill="#14663b"/>
+<text x="328" y="45.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<polyline points="414,122 460,122" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="464" y="70" width="172" height="105" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="550.0" y="110.5" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">Submit</text>
+<text x="550.0" y="130.5" font-size="13.5" fill="#46554c" text-anchor="middle">starts the</text>
+<text x="550.0" y="148.5" font-size="13.5" fill="#46554c" text-anchor="middle">approval workflow</text>
+<circle cx="550" cy="40" r="15" fill="#14663b"/>
+<text x="550" y="45.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<polyline points="636,122 682,122" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="686" y="70" width="172" height="105" rx="9" fill="#fdf2e8" stroke="#c57a2c" stroke-width="1.8"/>
+<text x="772.0" y="110.5" font-size="16" fill="#8f5313" text-anchor="middle" font-weight="700">Checker</text>
+<text x="772.0" y="130.5" font-size="13.5" fill="#46554c" text-anchor="middle">reviews the</text>
+<text x="772.0" y="148.5" font-size="13.5" fill="#46554c" text-anchor="middle">preview</text>
+<circle cx="772" cy="40" r="15" fill="#14663b"/>
+<text x="772" y="45.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<polyline points="858,122 904,122" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="908" y="70" width="172" height="105" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="994.0" y="110.5" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Publish</text>
+<text x="994.0" y="130.5" font-size="13.5" fill="#46554c" text-anchor="middle">approved version</text>
+<text x="994.0" y="148.5" font-size="13.5" fill="#46554c" text-anchor="middle">only</text>
+<circle cx="994" cy="40" r="15" fill="#14663b"/>
+<text x="994" y="45.5" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+<polyline points="772,175 772,212 106,212 106,179" fill="none" stroke="#c43d3d" stroke-width="2.4" marker-end="url(#r)"/>
+<text x="440" y="204" font-size="13" fill="#c43d3d" text-anchor="middle" font-weight="700">changes requested</text>
+<rect x="797" y="255" width="283" height="80" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="938.5" y="292.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">EDS live site</text>
+<text x="938.5" y="312.0" font-size="13.5" fill="#46554c" text-anchor="middle">.aem.live</text>
+<polyline points="994,175 994,251" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="464" y="255" width="250" height="80" rx="9" fill="#fdf2e8" stroke="#c57a2c" stroke-width="1.8"/>
+<text x="589.0" y="292.0" font-size="16" fill="#8f5313" text-anchor="middle" font-weight="700">CDN</text>
+<text x="589.0" y="312.0" font-size="13.5" fill="#46554c" text-anchor="middle">cached copy is cleared</text>
+<polyline points="797,295 718,295" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="130" y="255" width="250" height="80" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="255.0" y="292.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">www.example.com</text>
+<text x="255.0" y="312.0" font-size="13.5" fill="#fff" text-anchor="middle">updated page</text>
+<polyline points="464,295 384,295" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+</svg>

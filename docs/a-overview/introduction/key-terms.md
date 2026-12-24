@@ -28,6 +28,7 @@ tags: [Glossary]
 | **Content source** | The place EDS reads pages from: a document folder or an AEM author environment. |
 | **Sidekick** | A browser extension that authors use to preview, publish and unpublish pages. |
 | **Sheet** | A spreadsheet that EDS turns into data, such as the list of redirects. |
+| **Maker-checker** | A control in which the person who creates a change cannot approve it. |
 | **Snapshot** | A fixed set of pages that is reviewed and published together. |
 | **Preview** | The site on `.aem.page`. It shows previewed content, for checking. |
 | **Live** | The site on `.aem.live`. It shows published content, and your CDN reads from it. |
@@ -45,6 +46,11 @@ tags: [Glossary]
 | **Quality gate** | A check that must pass before a change can be merged. |
 | **Boilerplate** | Adobe's starter repository for a new project. |
 | **Decorate** | To turn the simple HTML that EDS sends into the finished markup. Each block has a `decorate` function. |
+| **API gateway** | The entry point to business services. It applies limits and checks before a request reaches them. |
+| **Backend for frontend (BFF)** | A service built for one user interface, which calls other systems on its behalf. |
+| **Dispatcher** | The web server in front of AEM publish, which caches pages and filters requests. EDS does not use it. |
+| **Repoless** | Several EDS sites that share one code repository. |
+| **Trust boundary** | A point where traffic passes between areas with different owners or levels of security. |
 | **CDN** | Content delivery network: servers around the world that keep copies of your pages close to visitors. |
 | **PoP** | Point of presence: one of a CDN's locations. |
 | **TTL** | Time to live: how long a stored copy stays fresh. |

@@ -41,7 +41,7 @@ Where stricter control is required, use one of the following:
 
 - **Limit who can publish.** Ask the site administrator to give authors a role that can preview but not publish, and approvers one that can publish.
 - **Use snapshots for a group of pages.** A snapshot captures a fixed set of pages for review. Approving it publishes them all together. See Adobe's [Snapshots and reviews](https://www.aem.live/docs/snapshots-reviews).
-- **Use AEM workflows**, if your pages are kept in AEM Sites. Ask your AEM administrator.
+- **Use AEM workflows**, if your pages are kept in AEM Sites. See [Enforce the approval](../../a-overview/eds-overview/reference-architecture/delivery-lifecycles.md#enforce-the-approval).
 
 ## Schedule publication
 

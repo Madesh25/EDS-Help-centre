@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 330" width="1100" height="330" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>Code lifecycle</title>
+<desc>A change is promoted from a feature branch through dev and uat to main. Each step needs a pull request.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1100" height="330" rx="12" fill="#fff"/>
+<rect x="20" y="90" width="205" height="110" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="122.5" y="142.0" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">Feature branch</text>
+<text x="122.5" y="162.0" font-size="13.5" fill="#46554c" text-anchor="middle">one change</text>
+<polyline points="225,145 301,145" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="305" y="90" width="205" height="110" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="407.5" y="133.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">dev branch</text>
+<text x="407.5" y="153.0" font-size="13.5" fill="#46554c" text-anchor="middle">development site</text>
+<text x="407.5" y="171.0" font-size="13.5" fill="#46554c" text-anchor="middle">integration tests</text>
+<polyline points="510,145 586,145" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="590" y="90" width="205" height="110" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="692.5" y="133.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">uat branch</text>
+<text x="692.5" y="153.0" font-size="13.5" fill="#46554c" text-anchor="middle">UAT site</text>
+<text x="692.5" y="171.0" font-size="13.5" fill="#46554c" text-anchor="middle">business tests</text>
+<polyline points="795,145 871,145" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="875" y="90" width="205" height="110" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="977.5" y="133.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">main branch</text>
+<text x="977.5" y="153.0" font-size="13.5" fill="#fff" text-anchor="middle">production site</text>
+<text x="977.5" y="171.0" font-size="13.5" fill="#fff" text-anchor="middle">live to visitors</text>
+<text x="265" y="132" font-size="13" fill="#14663b" text-anchor="middle" font-weight="700">review</text>
+<text x="550" y="132" font-size="13" fill="#14663b" text-anchor="middle" font-weight="700">promote</text>
+<text x="835" y="132" font-size="13" fill="#14663b" text-anchor="middle" font-weight="700">approve</text>
+<text x="550" y="45" font-size="17" fill="#14663b" text-anchor="middle" font-weight="700">One repository, one codebase</text>
+<rect x="305" y="240" width="775" height="56" rx="9" fill="#fdf2e8" stroke="#c57a2c" stroke-width="1.8"/>
+<text x="692" y="274" font-size="14" fill="#8f5313" text-anchor="middle" font-weight="700">Each site has its own content source, access rules and settings</text>
+<polyline points="407,240 407,204" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="692,240 692,204" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="977,240 977,204" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+</svg>
