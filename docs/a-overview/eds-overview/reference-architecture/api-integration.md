@@ -88,6 +88,10 @@ Set the API address for each environment in one shared script, not in each block
 | The session is lost between steps | Check the cookie's domain, path and `SameSite` value. |
 | "Blocked by Content Security Policy" | The project has added connection rules to the policy, and the API is on another domain. Prefer a relative address to extending the policy. |
 
+## Next step
+
+[Code and content lifecycles](./delivery-lifecycles.md)
+
 ## Related sections
 
 - [Secrets, files and access](../../../g-cdn-and-go-live/security/secrets-and-access.md)

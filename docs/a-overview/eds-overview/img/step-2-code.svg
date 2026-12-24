@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>Step 2, code</title>
+<desc>A developer pushes a branch, a pull request is checked and approved, and the merge to main releases the code to the code bus.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1000" height="250" rx="12" fill="#fff"/>
+<rect x="20" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="95" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">1  Content</text>
+<rect x="182" y="16" width="150" height="34" rx="17" fill="#14663b" stroke="#14663b" stroke-width="1.5"/>
+<text x="257" y="38" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="700">2  Code</text>
+<rect x="344" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="419" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">3  Settings</text>
+<rect x="506" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="581" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">4  EDS sites</text>
+<rect x="668" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="743" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">5  CDN</text>
+<rect x="830" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="905" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">6  Browser</text>
+<rect x="20" y="95" width="160" height="115" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="100.0" y="149.5" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">Developer</text>
+<text x="100.0" y="169.5" font-size="13.5" fill="#fff" text-anchor="middle">writes a block</text>
+<polyline points="180,152 216,152" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="220" y="95" width="160" height="115" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="300.0" y="140.5" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">Feature branch</text>
+<text x="300.0" y="160.5" font-size="13.5" fill="#46554c" text-anchor="middle">own preview</text>
+<text x="300.0" y="178.5" font-size="13.5" fill="#46554c" text-anchor="middle">address</text>
+<polyline points="380,152 416,152" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="420" y="95" width="160" height="115" rx="9" fill="#fdf2e8" stroke="#c57a2c" stroke-width="1.8"/>
+<text x="500.0" y="140.5" font-size="16" fill="#8f5313" text-anchor="middle" font-weight="700">Pull request</text>
+<text x="500.0" y="160.5" font-size="13.5" fill="#46554c" text-anchor="middle">automated checks</text>
+<text x="500.0" y="178.5" font-size="13.5" fill="#46554c" text-anchor="middle">and review</text>
+<polyline points="580,152 616,152" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="620" y="95" width="160" height="115" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="700.0" y="149.5" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">main</text>
+<text x="700.0" y="169.5" font-size="13.5" fill="#46554c" text-anchor="middle">approved code</text>
+<polyline points="780,152 816,152" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="820" y="95" width="160" height="115" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="900.0" y="140.5" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Code bus</text>
+<text x="900.0" y="160.5" font-size="13.5" fill="#46554c" text-anchor="middle">one copy for</text>
+<text x="900.0" y="178.5" font-size="13.5" fill="#46554c" text-anchor="middle">each branch</text>
+</svg>

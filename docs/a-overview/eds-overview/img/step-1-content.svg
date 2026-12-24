@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>Step 1, content</title>
+<desc>An author previews and publishes a page from the authoring tool. Each action stores a separate copy in EDS.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1000" height="300" rx="12" fill="#fff"/>
+<rect x="20" y="16" width="150" height="34" rx="17" fill="#14663b" stroke="#14663b" stroke-width="1.5"/>
+<text x="95" y="38" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="700">1  Content</text>
+<rect x="182" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="257" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">2  Code</text>
+<rect x="344" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="419" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">3  Settings</text>
+<rect x="506" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="581" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">4  EDS sites</text>
+<rect x="668" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="743" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">5  CDN</text>
+<rect x="830" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="905" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">6  Browser</text>
+<rect x="20" y="130" width="150" height="100" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="95.0" y="177.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">Author</text>
+<text x="95.0" y="197.0" font-size="13.5" fill="#fff" text-anchor="middle">writes the page</text>
+<rect x="260" y="130" width="210" height="100" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="365.0" y="168.0" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">Authoring tool</text>
+<text x="365.0" y="188.0" font-size="13.5" fill="#46554c" text-anchor="middle">Universal Editor or</text>
+<text x="365.0" y="206.0" font-size="13.5" fill="#46554c" text-anchor="middle">Document Authoring</text>
+<rect x="620" y="72" width="360" height="216" rx="14" fill="#e8f5ee" stroke="#1a7a48" stroke-width="2"/>
+<text x="800.0" y="98" font-size="17" fill="#14663b" text-anchor="middle" font-weight="700">Content and media bus</text>
+<rect x="650" y="112" width="300" height="70" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="800.0" y="144.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">Previewed copy</text>
+<text x="800.0" y="164.0" font-size="13.5" fill="#46554c" text-anchor="middle">for checking</text>
+<rect x="650" y="202" width="300" height="70" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="800.0" y="234.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">Published copy</text>
+<text x="800.0" y="254.0" font-size="13.5" fill="#46554c" text-anchor="middle">for visitors</text>
+<polyline points="170,180 256,180" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="470,165 530,165 530,147 646,147" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="575" y="138" font-size="13" fill="#14663b" text-anchor="middle" font-weight="700">Preview</text>
+<polyline points="470,195 530,195 530,237 646,237" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="575" y="228" font-size="13" fill="#14663b" text-anchor="middle" font-weight="700">Publish</text>
+</svg>
