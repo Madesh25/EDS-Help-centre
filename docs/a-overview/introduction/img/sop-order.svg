@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>Order of the SOP</title>
+<desc>Eight parts: overview, AEM, Azure DevOps and GitHub, EDS configuration, development, content, CDN and go-live, operations.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1000" height="400" rx="12" fill="#fff"/>
+<rect x="20" y="40" width="219" height="110" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="129.5" y="83.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">A. Overview</text>
+<text x="129.5" y="103.0" font-size="13.5" fill="#46554c" text-anchor="middle">concepts, roles,</text>
+<text x="129.5" y="121.0" font-size="13.5" fill="#46554c" text-anchor="middle">planning</text>
+<polyline points="239,95 263,95" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="267" y="40" width="219" height="110" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="376.5" y="83.0" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">B. AEM</text>
+<text x="376.5" y="103.0" font-size="13.5" fill="#46554c" text-anchor="middle">Adobe account,</text>
+<text x="376.5" y="121.0" font-size="13.5" fill="#46554c" text-anchor="middle">environments, access</text>
+<polyline points="486,95 510,95" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="514" y="40" width="219" height="110" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="623.5" y="83.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">C. Repository</text>
+<text x="623.5" y="103.0" font-size="13.5" fill="#46554c" text-anchor="middle">Azure DevOps, GitHub,</text>
+<text x="623.5" y="121.0" font-size="13.5" fill="#46554c" text-anchor="middle">CI/CD</text>
+<polyline points="733,95 757,95" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="761" y="40" width="219" height="110" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="870.5" y="83.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">D. EDS configuration</text>
+<text x="870.5" y="103.0" font-size="13.5" fill="#46554c" text-anchor="middle">connect code and</text>
+<text x="870.5" y="121.0" font-size="13.5" fill="#46554c" text-anchor="middle">content, settings</text>
+<rect x="20" y="220" width="219" height="110" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="129.5" y="263.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">E. Development</text>
+<text x="129.5" y="283.0" font-size="13.5" fill="#46554c" text-anchor="middle">blocks, standards,</text>
+<text x="129.5" y="301.0" font-size="13.5" fill="#46554c" text-anchor="middle">release</text>
+<polyline points="239,275 263,275" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="267" y="220" width="219" height="110" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="376.5" y="263.0" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">F. Content</text>
+<text x="376.5" y="283.0" font-size="13.5" fill="#46554c" text-anchor="middle">authoring,</text>
+<text x="376.5" y="301.0" font-size="13.5" fill="#46554c" text-anchor="middle">publishing, SEO</text>
+<polyline points="486,275 510,275" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="514" y="220" width="219" height="110" rx="9" fill="#fdf2e8" stroke="#c57a2c" stroke-width="1.8"/>
+<text x="623.5" y="263.0" font-size="16" fill="#8f5313" text-anchor="middle" font-weight="700">G. CDN and go-live</text>
+<text x="623.5" y="283.0" font-size="13.5" fill="#46554c" text-anchor="middle">security, domain,</text>
+<text x="623.5" y="301.0" font-size="13.5" fill="#46554c" text-anchor="middle">launch</text>
+<polyline points="733,275 757,275" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="761" y="220" width="219" height="110" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="870.5" y="263.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">H. Operations</text>
+<text x="870.5" y="283.0" font-size="13.5" fill="#fff" text-anchor="middle">monitoring, incidents,</text>
+<text x="870.5" y="301.0" font-size="13.5" fill="#fff" text-anchor="middle">training</text>
+<polyline points="870,150 870,185 129,185 129,216" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+</svg>

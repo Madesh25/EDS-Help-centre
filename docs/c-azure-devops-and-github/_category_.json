@@ -1,0 +1,10 @@
+{
+  "label": "C. Azure DevOps and GitHub",
+  "position": 3,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "slug": "/c-azure-devops-and-github",
+    "description": "Accounts, tools, code repository, branches and CI/CD."
+  }
+}

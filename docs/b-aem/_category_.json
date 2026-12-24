@@ -1,0 +1,10 @@
+{
+  "label": "B. AEM",
+  "position": 2,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "slug": "/b-aem",
+    "description": "Adobe account, Cloud Manager, AEM environments, access and authoring setup."
+  }
+}

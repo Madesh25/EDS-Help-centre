@@ -1,0 +1,10 @@
+{
+  "label": "G. CDN and go-live",
+  "position": 7,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "slug": "/g-cdn-and-go-live",
+    "description": "Security, CDN configuration and launch."
+  }
+}
