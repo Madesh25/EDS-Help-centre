@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>Adobe hierarchy</title>
+<desc>An organisation contains programs. A program contains environments and Edge Delivery sites.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1000" height="400" rx="12" fill="#fff"/>
+<rect x="20" y="20" width="960" height="360" rx="14" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="2"/>
+<text x="500.0" y="46" font-size="17" fill="#1f5290" text-anchor="middle" font-weight="700">Adobe organisation: users and licences, in the Admin Console</text>
+<rect x="50" y="65" width="900" height="290" rx="14" fill="#e8f5ee" stroke="#1a7a48" stroke-width="2"/>
+<text x="500.0" y="91" font-size="17" fill="#14663b" text-anchor="middle" font-weight="700">Program: solutions and roles, in Cloud Manager</text>
+<rect x="85" y="115" width="250" height="90" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="210.0" y="157.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">Development</text>
+<text x="210.0" y="177.0" font-size="13.5" fill="#46554c" text-anchor="middle">AEM author environment</text>
+<rect x="375" y="115" width="250" height="90" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="500.0" y="157.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">Stage</text>
+<text x="500.0" y="177.0" font-size="13.5" fill="#46554c" text-anchor="middle">AEM author environment</text>
+<rect x="665" y="115" width="250" height="90" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="790.0" y="157.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">Production</text>
+<text x="790.0" y="177.0" font-size="13.5" fill="#46554c" text-anchor="middle">AEM author environment</text>
+<rect x="85" y="245" width="830" height="80" rx="9" fill="#fdf2e8" stroke="#c57a2c" stroke-width="1.8"/>
+<text x="500.0" y="282.0" font-size="16" fill="#8f5313" text-anchor="middle" font-weight="700">Edge Delivery site</text>
+<text x="500.0" y="302.0" font-size="13.5" fill="#46554c" text-anchor="middle">reads code from Git and content from the AEM author environment</text>
+</svg>

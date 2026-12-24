@@ -1,0 +1,10 @@
+{
+  "label": "A. Overview",
+  "position": 1,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "slug": "/a-overview",
+    "description": "Purpose of this SOP, platform architecture, roles and planning."
+  }
+}

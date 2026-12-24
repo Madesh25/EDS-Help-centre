@@ -4,11 +4,9 @@ import {useDocsSidebar} from '@docusaurus/plugin-content-docs/client';
 import Heading from '@theme/Heading';
 import styles from './styles.module.css';
 
-/** Draws the SOP outline (stages and their sections) from the contents tree. */
+/** Draws the SOP outline (parts and their sections) from the contents tree. */
 export default function StageMap() {
-  const stages = useDocsSidebar().items.filter(
-    (item) => item.type === 'category' && !item.customProps?.guide,
-  );
+  const stages = useDocsSidebar().items.filter((item) => item.type === 'category');
   return (
     <ol className={styles.stages}>
       {stages.map((stage) => (

@@ -1,0 +1,10 @@
+{
+  "label": "D. EDS configuration",
+  "position": 4,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "slug": "/d-eds-configuration",
+    "description": "Connection of code and content to EDS, and site-wide settings."
+  }
+}
