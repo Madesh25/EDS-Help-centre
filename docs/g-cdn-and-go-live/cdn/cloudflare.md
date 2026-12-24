@@ -102,6 +102,8 @@ Do not use `*.example.com/*`. It would show your site on every subdomain, includ
 
 **Disable the `workers.dev` URL.** Cloudflare also gives the worker an address that ends in `workers.dev`. It is a second public copy of your site, which search engines could find. Turn it off in the worker's domain settings.
 
+If only part of the site has moved to EDS, add one route for each EDS path instead. See [Path routing during a migration](../../a-overview/eds-overview/reference-architecture/index.md#path-routing-during-a-migration).
+
 ## Verification
 
 - [ ] `https://stage.example.com` shows your site, with a valid certificate.

@@ -1,6 +1,6 @@
 ---
 title: Page loading sequence
-sidebar_position: 3
+sidebar_position: 4
 description: The eager, lazy and delayed loading phases.
 tags: [Performance, Core Web Vitals]
 ---

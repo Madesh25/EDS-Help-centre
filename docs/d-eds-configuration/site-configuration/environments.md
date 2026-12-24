@@ -31,7 +31,7 @@ EDS environments are provisioned automatically. Each URL represents a specific c
 
 ## Separate stage site
 
-A stage site is not normally required. Branch previews cover code testing, and the preview site covers content validation. A stage site is appropriate for rehearsing CDN or domain changes, or where company policy requires one.
+A stage site is not normally required. Branch previews cover code testing, and the preview site covers content validation. A stage site is appropriate for rehearsing CDN or domain changes, or where company policy requires one. See [One codebase, several sites](../../a-overview/eds-overview/reference-architecture/delivery-lifecycles.md#one-codebase-several-sites).
 
 ## Verification
 

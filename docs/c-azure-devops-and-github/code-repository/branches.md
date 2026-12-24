@@ -30,7 +30,7 @@ Each branch has a dedicated preview URL:
 https://<branch>--<repo>--<owner>.aem.page
 ```
 
-Larger teams can add integration branches, for example `feature` → `develop` → `uat` → `main`. Each integration branch adds a merge to every change, so add them only where required.
+Larger teams can add integration branches, for example `feature` → `develop` → `uat` → `main`. Each integration branch adds a merge to every change, so add them only where required. See [Select a branch model](../../a-overview/eds-overview/reference-architecture/delivery-lifecycles.md#select-a-branch-model).
 
 ## Branch naming
 

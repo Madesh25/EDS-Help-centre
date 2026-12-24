@@ -1,6 +1,6 @@
 ---
 title: End-to-end lifecycle
-sidebar_position: 4
+sidebar_position: 5
 description: The eleven delivery phases, with owners and outputs.
 tags: [Lifecycle, Roles]
 ---

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>Path routing at the CDN</title>
+<desc>One domain, three origins. The CDN selects the origin by path, and everything unmatched goes to the existing site.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1000" height="430" rx="12" fill="#fff"/>
+<rect x="20" y="170" width="170" height="90" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="105.0" y="212.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">Visitor</text>
+<text x="105.0" y="232.0" font-size="13.5" fill="#fff" text-anchor="middle">www.example.com</text>
+<rect x="260" y="150" width="190" height="130" rx="9" fill="#fdf2e8" stroke="#c57a2c" stroke-width="1.8"/>
+<text x="355.0" y="194.0" font-size="16" fill="#8f5313" text-anchor="middle" font-weight="700">CDN</text>
+<text x="355.0" y="214.0" font-size="13.5" fill="#46554c" text-anchor="middle">checks the path,</text>
+<text x="355.0" y="232.0" font-size="13.5" fill="#46554c" text-anchor="middle">most specific</text>
+<text x="355.0" y="250.0" font-size="13.5" fill="#46554c" text-anchor="middle">rule first</text>
+<polyline points="190,215 256,215" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="770" y="30" width="210" height="95" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="875.0" y="74.5" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">API platform</text>
+<text x="875.0" y="94.5" font-size="13.5" fill="#46554c" text-anchor="middle">never cached</text>
+<polyline points="450,215 490,215 490,77 766,77" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="630" y="68" font-size="13" fill="#14663b" text-anchor="middle" font-weight="700">/services/*</text>
+<rect x="770" y="165" width="210" height="95" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="875.0" y="209.5" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">EDS live site</text>
+<text x="875.0" y="229.5" font-size="13.5" fill="#46554c" text-anchor="middle">pages, code and media</text>
+<polyline points="450,215 490,215 490,212 766,212" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="630" y="203" font-size="13" fill="#14663b" text-anchor="middle" font-weight="700">/blogs/*, /blocks/*, /scripts/* …</text>
+<rect x="770" y="300" width="210" height="95" rx="9" fill="#fdecec" stroke="#c43d3d" stroke-width="1.8"/>
+<text x="875.0" y="344.5" font-size="16" fill="#a02c2c" text-anchor="middle" font-weight="700">Existing AEM platform</text>
+<text x="875.0" y="364.5" font-size="13.5" fill="#46554c" text-anchor="middle">until the page is migrated</text>
+<polyline points="450,215 490,215 490,347 766,347" fill="none" stroke="#c43d3d" stroke-width="2.4" marker-end="url(#r)"/>
+<text x="630" y="338" font-size="13" fill="#c43d3d" text-anchor="middle" font-weight="700">all other paths</text>
+</svg>

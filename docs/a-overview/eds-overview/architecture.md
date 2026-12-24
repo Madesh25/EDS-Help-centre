@@ -48,6 +48,10 @@ EDS receives content, code and configuration through independent routes. Each is
 Merging code does not publish content, and publishing content does not release code. Release code first, then publish the content that uses it.
 :::
 
+## Related sections
+
+[Reference architecture](./reference-architecture/index.md) shows EDS with an existing website, a customer-managed CDN and business APIs.
+
 ## References
 
 - [Architecture](https://www.aem.live/docs/architecture), in Adobe's documentation

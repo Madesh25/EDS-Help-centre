@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 960" width="1200" height="960" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>Network zones and trust boundaries</title>
+<desc>Public traffic enters through the CDN only, and is routed to three separate zones: Adobe cloud, the company data centre and the company cloud.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1200" height="960" rx="12" fill="#fff"/>
+<rect x="20" y="20" width="1160" height="100" rx="12" fill="#fdecec" fill-opacity=".45" stroke="#c43d3d" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="38" y="48" font-size="16" fill="#a02c2c" text-anchor="start" font-weight="700">Internet (untrusted)</text>
+<rect x="480" y="38" width="240" height="66" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="600.0" y="68.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">Visitor</text>
+<text x="600.0" y="88.0" font-size="13.5" fill="#fff" text-anchor="middle">browser</text>
+<rect x="20" y="160" width="1160" height="130" rx="12" fill="#fdf2e8" fill-opacity=".45" stroke="#c57a2c" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="38" y="188" font-size="16" fill="#8f5313" text-anchor="start" font-weight="700">Edge: the only public entry point</text>
+<rect x="60" y="205" width="300" height="66" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="210.0" y="243.5" font-size="15" fill="#2b3a32" text-anchor="middle" font-weight="700">TLS, WAF, DDoS, bots, rate limits</text>
+<rect x="480" y="205" width="240" height="66" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="600.0" y="235.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">Path routing</text>
+<text x="600.0" y="255.0" font-size="13.5" fill="#46554c" text-anchor="middle">host rewrite per origin</text>
+<rect x="840" y="205" width="300" height="66" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="990.0" y="235.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">Cache</text>
+<text x="990.0" y="255.0" font-size="13.5" fill="#46554c" text-anchor="middle">pages and assets, never APIs</text>
+<polyline points="600,104 600,140 340,140 340,201" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="360,238 476,238" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="720,238 836,238" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="20" y="350" width="360" height="350" rx="12" fill="#e8f5ee" fill-opacity=".45" stroke="#1a7a48" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="38" y="378" font-size="16" fill="#14663b" text-anchor="start" font-weight="700">Adobe cloud</text>
+<rect x="60" y="405" width="280" height="80" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="200.0" y="442.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">Edge Delivery Services</text>
+<text x="200.0" y="462.0" font-size="13.5" fill="#46554c" text-anchor="middle">live site, behind Adobe CDN</text>
+<rect x="60" y="580" width="280" height="80" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="200.0" y="617.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">AEM author (cloud)</text>
+<text x="200.0" y="637.0" font-size="13.5" fill="#46554c" text-anchor="middle">Universal Editor</text>
+<polyline points="200,580 200,489" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="240" y="540" font-size="13" fill="#14663b" text-anchor="middle" font-weight="700">publish</text>
+<rect x="410" y="350" width="370" height="450" rx="12" fill="#ffffff" fill-opacity=".45" stroke="#8aa397" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="428" y="378" font-size="16" fill="#2b3a32" text-anchor="start" font-weight="700">Company data centre</text>
+<rect x="430" y="390" width="330" height="180" rx="12" fill="#fdecec" fill-opacity=".45" stroke="#c43d3d" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="448" y="418" font-size="16" fill="#a02c2c" text-anchor="start" font-weight="700">Perimeter zone</text>
+<rect x="450" y="430" width="290" height="50" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="595.0" y="460.5" font-size="15" fill="#2b3a32" text-anchor="middle" font-weight="700">Firewall, load balancer</text>
+<rect x="450" y="502" width="290" height="50" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="595.0" y="532.5" font-size="15" fill="#2b3a32" text-anchor="middle" font-weight="700">Dispatchers</text>
+<polyline points="595,480 595,498" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="430" y="590" width="330" height="195" rx="12" fill="#e8f5ee" fill-opacity=".45" stroke="#1a7a48" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="448" y="618" font-size="16" fill="#14663b" text-anchor="start" font-weight="700">Internal zone</text>
+<rect x="450" y="630" width="290" height="50" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="595.0" y="660.5" font-size="15" fill="#2b3a32" text-anchor="middle" font-weight="700">AEM publish (existing)</text>
+<rect x="450" y="712" width="135" height="55" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="517.5" y="745.0" font-size="15" fill="#2b3a32" text-anchor="middle" font-weight="700">AEM author</text>
+<rect x="605" y="712" width="135" height="55" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="672.5" y="745.0" font-size="15" fill="#2b3a32" text-anchor="middle" font-weight="700">Database</text>
+<polyline points="595,552 595,626" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="517,712 517,684" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="672,680 672,708" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="810" y="350" width="370" height="450" rx="12" fill="#eaf2fc" fill-opacity=".45" stroke="#2a6cb8" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="828" y="378" font-size="16" fill="#1f5290" text-anchor="start" font-weight="700">Company cloud</text>
+<rect x="850" y="395" width="290" height="60" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="995.0" y="430.5" font-size="15" fill="#2b3a32" text-anchor="middle" font-weight="700">Load balancer, firewall</text>
+<rect x="850" y="480" width="290" height="60" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="995.0" y="506.5" font-size="15" fill="#2b3a32" text-anchor="middle" font-weight="700">API gateway</text>
+<text x="995.0" y="526.5" font-size="13.5" fill="#46554c" text-anchor="middle">limits, validation</text>
+<rect x="850" y="570" width="290" height="60" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="995.0" y="596.5" font-size="15" fill="#2b3a32" text-anchor="middle" font-weight="700">Backend for frontend</text>
+<text x="995.0" y="616.5" font-size="13.5" fill="#46554c" text-anchor="middle">the only exposed service</text>
+<rect x="850" y="660" width="290" height="60" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="995.0" y="686.5" font-size="15" fill="#2b3a32" text-anchor="middle" font-weight="700">Session and core services</text>
+<text x="995.0" y="706.5" font-size="13.5" fill="#46554c" text-anchor="middle">internal only</text>
+<polyline points="995,455 995,476" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="995,540 995,566" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="995,630 995,656" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="560,271 560,318 290,318 290,401" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="420" y="311" font-size="13" fill="#14663b" text-anchor="middle" font-weight="700">EDS paths</text>
+<polyline points="600,271 600,426" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="660" y="335" font-size="13" fill="#14663b" text-anchor="middle" font-weight="700">existing paths</text>
+<polyline points="640,271 640,318 995,318 995,391" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="860" y="311" font-size="13" fill="#14663b" text-anchor="middle" font-weight="700">/services/*</text>
+<rect x="20" y="840" width="360" height="100" rx="12" fill="#eaf2fc" fill-opacity=".45" stroke="#2a6cb8" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="38" y="868" font-size="16" fill="#1f5290" text-anchor="start" font-weight="700">Corporate network</text>
+<rect x="195" y="858" width="170" height="64" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="280.0" y="887.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">Authors</text>
+<text x="280.0" y="907.0" font-size="13.5" fill="#46554c" text-anchor="middle">single sign-on</text>
+<polyline points="220,858 220,664" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<polyline points="365,890 517,890 517,771" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="440" y="882" font-size="13" fill="#14663b" text-anchor="middle" font-weight="700">existing AEM</text>
+<rect x="810" y="840" width="370" height="100" rx="12" fill="#fdf2e8" fill-opacity=".45" stroke="#c57a2c" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="828" y="868" font-size="16" fill="#8f5313" text-anchor="start" font-weight="700">Downstream</text>
+<rect x="985" y="858" width="180" height="64" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="1075.0" y="887.0" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">Business systems</text>
+<text x="1075.0" y="907.0" font-size="13.5" fill="#46554c" text-anchor="middle">CRM, identity</text>
+<polyline points="1060,720 1060,854" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+</svg>
