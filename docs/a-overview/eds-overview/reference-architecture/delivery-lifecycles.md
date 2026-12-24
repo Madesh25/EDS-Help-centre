@@ -1,6 +1,6 @@
 ---
 title: Code and content lifecycles
-sidebar_position: 1
+sidebar_position: 4
 description: Code promotion through environments, and content approval with separate maker and checker roles.
 tags: [Architecture, Release, Publish, Environments]
 ---
@@ -111,4 +111,4 @@ See [Release](../../../e-development/release/index.md).
 
 ## Next step
 
-[Network and trust boundaries](./network-and-trust-boundaries.md)
+[Project planning](../../project-planning/index.md)

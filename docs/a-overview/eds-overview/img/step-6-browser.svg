@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>Step 6, browser</title>
+<desc>The browser receives HTML, then loads the first section, the remaining blocks, and finally analytics and marketing scripts.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1000" height="240" rx="12" fill="#fff"/>
+<rect x="20" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="95" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">1  Content</text>
+<rect x="182" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="257" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">2  Code</text>
+<rect x="344" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="419" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">3  Settings</text>
+<rect x="506" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="581" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">4  EDS sites</text>
+<rect x="668" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="743" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">5  CDN</text>
+<rect x="830" y="16" width="150" height="34" rx="17" fill="#14663b" stroke="#14663b" stroke-width="1.5"/>
+<text x="905" y="38" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="700">6  Browser</text>
+<rect x="20" y="90" width="204" height="115" rx="9" fill="#ffffff" stroke="#8aa397" stroke-width="1.8"/>
+<text x="122.0" y="135.5" font-size="16" fill="#2b3a32" text-anchor="middle" font-weight="700">HTML arrives</text>
+<text x="122.0" y="155.5" font-size="13.5" fill="#46554c" text-anchor="middle">text and images,</text>
+<text x="122.0" y="173.5" font-size="13.5" fill="#46554c" text-anchor="middle">ready to read</text>
+<polyline points="224,147 268,147" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="272" y="90" width="204" height="115" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="374.0" y="135.5" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">Eager</text>
+<text x="374.0" y="155.5" font-size="13.5" fill="#46554c" text-anchor="middle">first section and</text>
+<text x="374.0" y="173.5" font-size="13.5" fill="#46554c" text-anchor="middle">main image</text>
+<polyline points="476,147 520,147" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="524" y="90" width="204" height="115" rx="9" fill="#eaf2fc" stroke="#2a6cb8" stroke-width="1.8"/>
+<text x="626.0" y="135.5" font-size="16" fill="#1f5290" text-anchor="middle" font-weight="700">Lazy</text>
+<text x="626.0" y="155.5" font-size="13.5" fill="#46554c" text-anchor="middle">header, footer and</text>
+<text x="626.0" y="173.5" font-size="13.5" fill="#46554c" text-anchor="middle">remaining blocks</text>
+<polyline points="728,147 772,147" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<rect x="776" y="90" width="204" height="115" rx="9" fill="#fdf2e8" stroke="#c57a2c" stroke-width="1.8"/>
+<text x="878.0" y="135.5" font-size="16" fill="#8f5313" text-anchor="middle" font-weight="700">Delayed</text>
+<text x="878.0" y="155.5" font-size="13.5" fill="#46554c" text-anchor="middle">analytics and</text>
+<text x="878.0" y="173.5" font-size="13.5" fill="#46554c" text-anchor="middle">marketing scripts</text>
+</svg>

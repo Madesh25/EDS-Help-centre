@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" font-family="Inter,'Segoe UI',Arial,sans-serif">
+<title>Step 5, CDN</title>
+<desc>The visitor asks the CDN for a page. If the CDN has a stored copy it answers at once. If not, it fetches the page from the live site and stores it.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#14663b"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#c43d3d"/></marker></defs>
+<rect width="1000" height="300" rx="12" fill="#fff"/>
+<rect x="20" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="95" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">1  Content</text>
+<rect x="182" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="257" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">2  Code</text>
+<rect x="344" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="419" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">3  Settings</text>
+<rect x="506" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="581" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">4  EDS sites</text>
+<rect x="668" y="16" width="150" height="34" rx="17" fill="#14663b" stroke="#14663b" stroke-width="1.5"/>
+<text x="743" y="38" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="700">5  CDN</text>
+<rect x="830" y="16" width="150" height="34" rx="17" fill="#f1f5f2" stroke="#c4d3ca" stroke-width="1.5"/>
+<text x="905" y="38" font-size="14.5" fill="#4a5a52" text-anchor="middle">6  Browser</text>
+<rect x="20" y="125" width="160" height="100" rx="9" fill="#14663b" stroke="#14663b" stroke-width="1.8"/>
+<text x="100.0" y="172.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">Visitor</text>
+<text x="100.0" y="192.0" font-size="13.5" fill="#fff" text-anchor="middle">www.example.com</text>
+<rect x="400" y="125" width="210" height="100" rx="9" fill="#fdf2e8" stroke="#c57a2c" stroke-width="1.8"/>
+<text x="505.0" y="163.0" font-size="16" fill="#8f5313" text-anchor="middle" font-weight="700">CDN</text>
+<text x="505.0" y="183.0" font-size="13.5" fill="#46554c" text-anchor="middle">security checks, then</text>
+<text x="505.0" y="201.0" font-size="13.5" fill="#46554c" text-anchor="middle">looks for a stored copy</text>
+<rect x="810" y="125" width="170" height="100" rx="9" fill="#e8f5ee" stroke="#1a7a48" stroke-width="1.8"/>
+<text x="895.0" y="172.0" font-size="16" fill="#14663b" text-anchor="middle" font-weight="700">EDS live site</text>
+<text x="895.0" y="192.0" font-size="13.5" fill="#46554c" text-anchor="middle">.aem.live</text>
+<polyline points="180,155 396,155" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="288" y="145" font-size="13" fill="#14663b" text-anchor="middle" font-weight="700">1  request</text>
+<polyline points="400,200 184,200" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="288" y="222" font-size="13" fill="#14663b" text-anchor="middle" font-weight="700">4  page</text>
+<polyline points="610,155 806,155" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="708" y="145" font-size="13" fill="#14663b" text-anchor="middle" font-weight="700">2  only if no copy</text>
+<polyline points="810,200 614,200" fill="none" stroke="#14663b" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="710" y="222" font-size="13" fill="#14663b" text-anchor="middle" font-weight="700">3  page, then stored</text>
+<text x="500" y="275" font-size="14" fill="#46554c" text-anchor="middle">With a stored copy, the CDN answers directly and steps 2 and 3 are skipped.</text>
+</svg>

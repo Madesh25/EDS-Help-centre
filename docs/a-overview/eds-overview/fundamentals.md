@@ -59,3 +59,7 @@ EDS resolves code by name. A block called **Notice** loads `blocks/notice/notice
 :::warning[Code and content are released independently]
 Previewing or publishing a page does not release code, and merging code does not publish content.
 :::
+
+## Next step
+
+[Architecture](./architecture.md)
