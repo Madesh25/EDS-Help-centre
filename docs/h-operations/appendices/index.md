@@ -1,6 +1,6 @@
 ---
-title: 22. Appendices
-sidebar_position: 5
+title: 23. Appendices
+sidebar_position: 6
 description: Reference for commands, URLs, tools and templates.
 sidebar_custom_props:
   summary: Commands, links
@@ -62,6 +62,7 @@ Run these in the repository folder.
 | Azure pipeline and branch policies | [CI/CD with Azure DevOps](../../c-azure-devops-and-github/ci-cd/azure-devops.md) |
 | GitHub workflow and ruleset | [CI/CD with GitHub](../../c-azure-devops-and-github/ci-cd/github.md) |
 | Definition of done | [Change control](../change-control/index.md#definition-of-done) |
+| Audit findings log and report | [Record the results](../project-audit/record-the-results.md) |
 
 ## Adobe's documentation
 
