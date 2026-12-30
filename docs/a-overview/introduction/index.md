@@ -66,6 +66,7 @@ Where a procedure depends on the authoring approach or the source control platfo
 
 | Version | Date | Change |
 |---|---|---|
+| 1.5 | 30 December 2026 | Project audit section added. Appendices renumbered. |
 | 1.4 | 24 December 2026 | Architecture reorganised in reading order, with a complete picture. |
 | 1.3 | 24 December 2026 | Enterprise reference architecture added. |
 | 1.2 | 24 December 2026 | Sections rearranged in delivery order. Adobe, AEM and source control account setup added. |

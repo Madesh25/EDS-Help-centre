@@ -34,7 +34,7 @@ The sections follow the order in which a project is delivered. All are written.
 | E. Development | 10. Block development, 11. Release |
 | F. Content | 12. Content authoring, 13. Publishing, 14. SEO |
 | G. CDN and go-live | 15. Security, 16. CDN, 17. Go-live |
-| H. Operations | 18. Monitoring, 19. Incidents, 20. Change control, 21. Training, 22. Appendices |
+| H. Operations | 18. Monitoring, 19. Incidents, 20. Change control, 21. Training, 22. Project audit, 23. Appendices |
 
 ### Before you rely on this SOP
 
@@ -47,6 +47,7 @@ The Word SOP doesn't cover these points, so the pages contain suggestions. Confi
 - **17. Go-live:** who decides, and what would make you go back
 - **19. Incidents:** severity levels, response times and the Adobe support route
 - **20. Change control:** who approves each type of change, and quiet periods
+- **22. Project audit:** the severity levels, and the checks that the project requires
 
 Also follow the steps once on a real EDS site, and correct any button names that differ.
 

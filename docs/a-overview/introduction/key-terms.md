@@ -43,6 +43,7 @@ tags: [Glossary]
 | **AEM Code Sync** | A GitHub app that synchronises code from every branch to EDS on each push. |
 | **Bring your own Git (BYO Git)** | A Cloud Manager feature that connects EDS to repositories outside github.com, such as Azure DevOps. |
 | **CI/CD** | Continuous integration and continuous delivery: automated validation of every change, and automated release of approved changes. |
+| **Project audit** | A manual review that records which setup work is complete, with evidence. |
 | **Quality gate** | A check that must pass before a change can be merged. |
 | **Boilerplate** | Adobe's starter repository for a new project. |
 | **Decorate** | To turn the simple HTML that EDS sends into the finished markup. Each block has a `decorate` function. |
